@@ -1,0 +1,33 @@
+<p>Dear Team,</p>
+
+<p>
+The <strong>Delivery Order (DO)</strong>
+<strong>{{ doc.name }}</strong> has been
+<strong>returned and recorded</strong>.
+</p>
+
+<p><strong>Return Details:</strong></p>
+<ul>
+  <li><strong>Customer:</strong> {{ doc.customer }}</li>
+  <li><strong>Posting Date:</strong> {{ doc.posting_date }}</li>
+  <li><strong>Return Against:</strong> {{ doc.return_against or "Original DO" }}</li>
+</ul>
+
+<p>
+<a href="{{ frappe.utils.get_url() }}/app/delivery-note/{{ doc.name }}"
+   style="background:#dc2626;color:#fff;
+          padding:8px 14px;
+          text-decoration:none;
+          border-radius:4px;">
+  View Returned DO
+</a>
+</p>
+
+<p>
+Please review and take necessary corrective or inventory actions.
+</p>
+
+<p>
+Regards,<br>
+<strong>Procurement System</strong>
+</p>

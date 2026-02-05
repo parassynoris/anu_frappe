@@ -1,0 +1,36 @@
+{
+ "attach_files": "",
+ "attach_print": 0,
+ "channel": "Email",
+ "condition": "doc.workflow_state == \"Pending Admin Approval\"\r\n",
+ "creation": "2026-01-06 11:02:04.719777",
+ "days_in_advance": 0,
+ "docstatus": 0,
+ "doctype": "Notification",
+ "document_type": "Material Request",
+ "enabled": 1,
+ "event": "Value Change",
+ "idx": 0,
+ "is_standard": 1,
+ "message": "<p><!DOCTYPE html>\n<html>\n<head>\n  <meta charset=\"UTF-8\">\n  <title>ANU Notification: PR Number {{ doc.name }}</title>\n</head></p>\n\n<p><body style=\"margin:0;padding:0;background:#f5f5f5;font-family:Arial, Helvetica, sans-serif;\"></p>\n\n<table width=\"100%\" cellpadding=\"0\" cellspacing=\"0\" style=\"background:#f5f5f5;padding:20px 0;\">\n  <tr>\n    <td align=\"center\">\n\n      <!-- MAIN CONTAINER -->\n      <table width=\"700\" cellpadding=\"0\" cellspacing=\"0\" style=\"background:#ffffff;border:1px solid #ddd;\">\n\n        <!-- HEADER -->\n        <tr>\n          <td style=\"padding:15px 20px;border-bottom:2px solid #f2a900;\">\n            <b style=\"font-size:14px;color:#333;\">\n              ANU Notification: PR Number : {{ doc.name }}\n            </b>\n          </td>\n        </tr>\n\n        <!-- MESSAGE -->\n        <tr>\n          <td style=\"padding:20px;font-size:13px;color:#333;\">\n            <p>Dear Sir/Madam,</p>\n            <p><b>Procurement Requisition has been approved by CFAO.</b></p>\n          </td>\n        </tr>\n\n        <!-- SUMMARY SECTION -->\n        <tr>\n          <td style=\"padding:10px 20px;\">\n            <table width=\"100%\" cellpadding=\"0\" cellspacing=\"0\">\n              <tr align=\"center\" style=\"font-size:12px;color:#555;\">\n                <td width=\"33%\">\n                  <b>Solution Name</b><br>\n                  Procurement and Inventory\n                </td>\n                <td width=\"33%\">\n                  <b>Transaction Date</b><br>\n                  {{ doc.transaction_date }}\n                </td>\n                <td width=\"33%\">\n                  <b>Entity Name</b><br>\n                  Procurement Requisition\n                </td>\n              </tr>\n            </table>\n          </td>\n        </tr>\n\n        <!-- PR DETAILS -->\n        <tr>\n          <td style=\"padding:20px;\">\n            <table width=\"100%\" cellpadding=\"6\" cellspacing=\"0\"\n                   style=\"border:1px solid #ccc;font-size:12px;color:#333;\">\n\n              <tr style=\"background:#f7f7f7;\">\n                <td colspan=\"2\"><b>Procurement Requisition Details</b></td>\n              </tr>\n\n              <tr>\n                <td width=\"50%\">\n                  <b>PR Number:</b> {{ doc.name }}\n                </td>\n                <td width=\"50%\">\n                  <b>Requested By:</b> {{ doc.owner }}\n                </td>\n              </tr>\n\n              <tr>\n                <td>\n                  <b>Source Site:</b> Anant National University\n                </td>\n                <td>\n                  <b>Delivery Site:</b> Anant National University\n                </td>\n              </tr>\n\n              <tr>\n                <td>\n                  <b>WF Status:</b> {{ doc.workflow_state }}\n                </td>\n                <td></td>\n              </tr>\n\n            </table>\n\n            <p style=\"margin-top:10px;font-size:12px;\">\n              For Preconfigured report :\n              <a href=\"{{ frappe.utils.get_url() }}/app/material-request/{{ doc.name }}\" style=\"color:#7a1fa2;\">Click here</a>\n            </p>\n          </td>\n        </tr>\n\n        <!-- NOTE -->\n        <tr>\n          <td style=\"padding:15px 20px;font-size:11px;color:#b36b00;\">\n            <b>Note :</b> Please ensure you have the individual's explicit consent before entering his or her personal data.\n            This consent is required for the collection and use of personal data for identified purposes.\n          </td>\n        </tr>\n\n        <!-- FOOTER -->\n        <tr>\n          <td style=\"padding:15px 20px;border-top:1px solid #ddd;font-size:11px;color:#555;\">\n            <b>To Contact ANU Procurement</b><br>\n            Email: purchase@anu.edu.in\n          </td>\n        </tr>\n\n        <!-- POWERED BY -->\n        <tr>\n          <td align=\"right\" style=\"padding:10px 20px;font-size:11px;color:#777;\">\n            Powered by <b>ANU</b>\n          </td>\n        </tr>\n\n      </table>\n      <!-- END MAIN CONTAINER -->\n\n    </td>\n  </tr>\n</table>\n\n</body>\n</html>\n",
+ "message_type": "HTML",
+ "modified": "2026-01-27 15:03:23.499807",
+ "modified_by": "Administrator",
+ "module": "synoris",
+ "name": "PR Approved by CFAO Email",
+ "owner": "Administrator",
+ "recipients": [
+  {
+   "receiver_by_role": "Procurement"
+  },
+  {
+   "receiver_by_role": "Purchase Manager"
+  }
+ ],
+ "send_system_notification": 1,
+ "send_to_all_assignees": 0,
+ "sender": "Synoris",
+ "sender_email": "synoris.sales@gmail.com",
+ "subject": "ANU Notification: PR {{ doc.name }} Approved by CFAO",
+ "value_changed": "workflow_state"
+}

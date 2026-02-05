@@ -1,0 +1,28 @@
+<p>Dear Procurement Team,</p>
+
+<p>
+The <strong>Supplier Quotation</strong>
+<strong>{{ doc.name }}</strong> has been
+<strong>approved</strong>.
+</p>
+
+<p><strong>Quotation Details:</strong></p>
+<ul>
+  <li><strong>Supplier:</strong> {{ doc.supplier }}</li>
+  <li><strong>Quotation Date:</strong> {{ doc.transaction_date }}</li>
+  <li><strong>Total Amount:</strong> {{ doc.grand_total }}</li>
+</ul>
+
+<p>
+<a href="{{ frappe.utils.get_url() }}/app/supplier-quotation/{{ doc.name }}"
+   style="background:#2563eb;color:#fff;
+          padding:8px 14px;text-decoration:none;
+          border-radius:4px;">
+  View Supplier Quotation
+</a>
+</p>
+
+<p>
+Regards,<br>
+<strong>Procurement System</strong>
+</p>

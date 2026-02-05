@@ -1,0 +1,34 @@
+<p>Dear Procurement & Stores Team,</p>
+
+<p>
+The <strong>Goods Receive Note (GRN)</strong>
+<strong>{{ doc.name }}</strong> has been
+<strong>successfully created and submitted</strong>.
+</p>
+
+<p><strong>GRN Details:</strong></p>
+<ul>
+  <li><strong>Supplier:</strong> {{ doc.supplier }}</li>
+  <li><strong>Posting Date:</strong> {{ doc.grn_date }}</li>
+  <li><strong>Purchase Order:</strong> {{ doc.purchase_order or "N/A" }}</li>
+  <li><strong>Total Accepted Quantity:</strong>{{doc.items| map(attribute="qty")| sum}}</li>
+</ul>
+
+<p>
+<a href="{{ frappe.utils.get_url() }}/app/goods-receive-note/{{ doc.name }}"
+   style="background:#16a34a;color:#fff;
+          padding:8px 14px;
+          text-decoration:none;
+          border-radius:4px;">
+  View GRN
+</a>
+</p>
+
+<p>
+Please proceed with inventory and procurement actions.
+</p>
+
+<p>
+Regards,<br>
+<strong>Procurement System</strong>
+</p>

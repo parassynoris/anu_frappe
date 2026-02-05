@@ -1,0 +1,6038 @@
+[
+ {
+  "completed_by": "Administrator",
+  "completed_by_role": "PR Creator",
+  "docstatus": 0,
+  "doctype": "Workflow Action",
+  "modified": "2026-01-27 13:07:04.917556",
+  "name": "bq9a95leum",
+  "permitted_roles": [
+   {
+    "parent": "bq9a95leum",
+    "parentfield": "permitted_roles",
+    "parenttype": "Workflow Action",
+    "role": "PR Creator"
+   }
+  ],
+  "reference_doctype": "Material Request",
+  "reference_name": "PR/26-27/000003",
+  "status": "Completed",
+  "user": null,
+  "workflow_state": "Draft"
+ },
+ {
+  "completed_by": "Administrator",
+  "completed_by_role": "HOD",
+  "docstatus": 0,
+  "doctype": "Workflow Action",
+  "modified": "2026-01-27 13:07:11.734978",
+  "name": "bsdijjagu3",
+  "permitted_roles": [
+   {
+    "parent": "bsdijjagu3",
+    "parentfield": "permitted_roles",
+    "parenttype": "Workflow Action",
+    "role": "HOD"
+   }
+  ],
+  "reference_doctype": "Material Request",
+  "reference_name": "PR/26-27/000003",
+  "status": "Completed",
+  "user": null,
+  "workflow_state": "Pending HOD Approval"
+ },
+ {
+  "completed_by": "Administrator",
+  "completed_by_role": "CFAO",
+  "docstatus": 0,
+  "doctype": "Workflow Action",
+  "modified": "2026-01-27 13:07:14.723915",
+  "name": "btb8s91mds",
+  "permitted_roles": [
+   {
+    "parent": "btb8s91mds",
+    "parentfield": "permitted_roles",
+    "parenttype": "Workflow Action",
+    "role": "CFAO"
+   }
+  ],
+  "reference_doctype": "Material Request",
+  "reference_name": "PR/26-27/000003",
+  "status": "Completed",
+  "user": null,
+  "workflow_state": "Pending CFAO Approval"
+ },
+ {
+  "completed_by": null,
+  "completed_by_role": null,
+  "docstatus": 0,
+  "doctype": "Workflow Action",
+  "modified": "2026-01-27 13:07:17.748453",
+  "name": "bu9gaujqgn",
+  "permitted_roles": [
+   {
+    "parent": "bu9gaujqgn",
+    "parentfield": "permitted_roles",
+    "parenttype": "Workflow Action",
+    "role": "Admin"
+   }
+  ],
+  "reference_doctype": "Material Request",
+  "reference_name": "PR/26-27/000003",
+  "status": "Open",
+  "user": null,
+  "workflow_state": "Approved"
+ },
+ {
+  "completed_by": "Administrator",
+  "completed_by_role": "Purchase User",
+  "docstatus": 0,
+  "doctype": "Workflow Action",
+  "modified": "2026-01-27 13:07:52.061201",
+  "name": "c90f6pg3nr",
+  "permitted_roles": [
+   {
+    "parent": "c90f6pg3nr",
+    "parentfield": "permitted_roles",
+    "parenttype": "Workflow Action",
+    "role": "Purchase User"
+   }
+  ],
+  "reference_doctype": "Purchase Order",
+  "reference_name": "PO/26-27/0002",
+  "status": "Completed",
+  "user": null,
+  "workflow_state": "Draft"
+ },
+ {
+  "completed_by": "Administrator",
+  "completed_by_role": "CFAO",
+  "docstatus": 0,
+  "doctype": "Workflow Action",
+  "modified": "2026-01-27 13:07:59.000686",
+  "name": "cb6rn7i1f4",
+  "permitted_roles": [
+   {
+    "parent": "cb6rn7i1f4",
+    "parentfield": "permitted_roles",
+    "parenttype": "Workflow Action",
+    "role": "CFAO"
+   }
+  ],
+  "reference_doctype": "Purchase Order",
+  "reference_name": "PO/26-27/0002",
+  "status": "Completed",
+  "user": null,
+  "workflow_state": "Pending CFAO Approval"
+ },
+ {
+  "completed_by": null,
+  "completed_by_role": null,
+  "docstatus": 0,
+  "doctype": "Workflow Action",
+  "modified": "2026-01-27 13:08:02.679866",
+  "name": "ccab7klt2g",
+  "permitted_roles": [
+   {
+    "parent": "ccab7klt2g",
+    "parentfield": "permitted_roles",
+    "parenttype": "Workflow Action",
+    "role": "Admin"
+   }
+  ],
+  "reference_doctype": "Purchase Order",
+  "reference_name": "PO/26-27/0002",
+  "status": "Open",
+  "user": null,
+  "workflow_state": "Completed"
+ },
+ {
+  "completed_by": "Administrator",
+  "completed_by_role": "PR Creator",
+  "docstatus": 0,
+  "doctype": "Workflow Action",
+  "modified": "2026-01-20 18:58:16.860319",
+  "name": "7b8tth5ock",
+  "permitted_roles": [
+   {
+    "parent": "7b8tth5ock",
+    "parentfield": "permitted_roles",
+    "parenttype": "Workflow Action",
+    "role": "PR Creator"
+   }
+  ],
+  "reference_doctype": "Material Request",
+  "reference_name": "PR/26-27/000031",
+  "status": "Completed",
+  "user": null,
+  "workflow_state": "Draft"
+ },
+ {
+  "completed_by": "Administrator",
+  "completed_by_role": "HOD",
+  "docstatus": 0,
+  "doctype": "Workflow Action",
+  "modified": "2026-01-20 18:58:27.285915",
+  "name": "7eg2qm2vnv",
+  "permitted_roles": [
+   {
+    "parent": "7eg2qm2vnv",
+    "parentfield": "permitted_roles",
+    "parenttype": "Workflow Action",
+    "role": "HOD"
+   }
+  ],
+  "reference_doctype": "Material Request",
+  "reference_name": "PR/26-27/000031",
+  "status": "Completed",
+  "user": null,
+  "workflow_state": "Pending HOD Approval"
+ },
+ {
+  "completed_by": "Administrator",
+  "completed_by_role": "CFAO",
+  "docstatus": 0,
+  "doctype": "Workflow Action",
+  "modified": "2026-01-20 18:58:34.532681",
+  "name": "7gpuppk9ft",
+  "permitted_roles": [
+   {
+    "parent": "7gpuppk9ft",
+    "parentfield": "permitted_roles",
+    "parenttype": "Workflow Action",
+    "role": "CFAO"
+   }
+  ],
+  "reference_doctype": "Material Request",
+  "reference_name": "PR/26-27/000031",
+  "status": "Completed",
+  "user": null,
+  "workflow_state": "Pending CFAO Approval"
+ },
+ {
+  "completed_by": null,
+  "completed_by_role": null,
+  "docstatus": 0,
+  "doctype": "Workflow Action",
+  "modified": "2026-01-20 18:58:37.870333",
+  "name": "7hqt5nalnt",
+  "permitted_roles": [
+   {
+    "parent": "7hqt5nalnt",
+    "parentfield": "permitted_roles",
+    "parenttype": "Workflow Action",
+    "role": "Admin"
+   }
+  ],
+  "reference_doctype": "Material Request",
+  "reference_name": "PR/26-27/000031",
+  "status": "Open",
+  "user": null,
+  "workflow_state": "Approved"
+ },
+ {
+  "completed_by": "Administrator",
+  "completed_by_role": "CFAO",
+  "docstatus": 0,
+  "doctype": "Workflow Action",
+  "modified": "2026-01-21 14:57:51.724548",
+  "name": "67d8kvit1v",
+  "permitted_roles": [
+   {
+    "parent": "67d8kvit1v",
+    "parentfield": "permitted_roles",
+    "parenttype": "Workflow Action",
+    "role": "CFAO"
+   }
+  ],
+  "reference_doctype": "Purchase Order",
+  "reference_name": "PO/26-27/0019",
+  "status": "Completed",
+  "user": null,
+  "workflow_state": "Pending CFAO Approval"
+ },
+ {
+  "completed_by": null,
+  "completed_by_role": null,
+  "docstatus": 0,
+  "doctype": "Workflow Action",
+  "modified": "2026-01-21 14:57:56.582274",
+  "name": "68ti84ptll",
+  "permitted_roles": [
+   {
+    "parent": "68ti84ptll",
+    "parentfield": "permitted_roles",
+    "parenttype": "Workflow Action",
+    "role": "Admin"
+   }
+  ],
+  "reference_doctype": "Purchase Order",
+  "reference_name": "PO/26-27/0019",
+  "status": "Open",
+  "user": null,
+  "workflow_state": "Completed"
+ },
+ {
+  "completed_by": "Administrator",
+  "completed_by_role": "PR Creator",
+  "docstatus": 0,
+  "doctype": "Workflow Action",
+  "modified": "2026-01-22 12:27:40.915895",
+  "name": "pvh2ekcias",
+  "permitted_roles": [
+   {
+    "parent": "pvh2ekcias",
+    "parentfield": "permitted_roles",
+    "parenttype": "Workflow Action",
+    "role": "PR Creator"
+   }
+  ],
+  "reference_doctype": "Material Request",
+  "reference_name": "PR/26-27/000001",
+  "status": "Completed",
+  "user": null,
+  "workflow_state": "Draft"
+ },
+ {
+  "completed_by": "Administrator",
+  "completed_by_role": "HOD",
+  "docstatus": 0,
+  "doctype": "Workflow Action",
+  "modified": "2026-01-22 12:28:14.981629",
+  "name": "qa5ind9lrs",
+  "permitted_roles": [
+   {
+    "parent": "qa5ind9lrs",
+    "parentfield": "permitted_roles",
+    "parenttype": "Workflow Action",
+    "role": "HOD"
+   }
+  ],
+  "reference_doctype": "Material Request",
+  "reference_name": "PR/26-27/000001",
+  "status": "Completed",
+  "user": null,
+  "workflow_state": "Pending HOD Approval"
+ },
+ {
+  "completed_by": "Administrator",
+  "completed_by_role": "CFAO",
+  "docstatus": 0,
+  "doctype": "Workflow Action",
+  "modified": "2026-01-22 12:28:20.762655",
+  "name": "qbvb57eagf",
+  "permitted_roles": [
+   {
+    "parent": "qbvb57eagf",
+    "parentfield": "permitted_roles",
+    "parenttype": "Workflow Action",
+    "role": "CFAO"
+   }
+  ],
+  "reference_doctype": "Material Request",
+  "reference_name": "PR/26-27/000001",
+  "status": "Completed",
+  "user": null,
+  "workflow_state": "Pending CFAO Approval"
+ },
+ {
+  "completed_by": null,
+  "completed_by_role": null,
+  "docstatus": 0,
+  "doctype": "Workflow Action",
+  "modified": "2026-01-22 12:28:38.202768",
+  "name": "qheggnb31g",
+  "permitted_roles": [
+   {
+    "parent": "qheggnb31g",
+    "parentfield": "permitted_roles",
+    "parenttype": "Workflow Action",
+    "role": "Admin"
+   }
+  ],
+  "reference_doctype": "Material Request",
+  "reference_name": "PR/26-27/000001",
+  "status": "Open",
+  "user": null,
+  "workflow_state": "Approved"
+ },
+ {
+  "completed_by": "Administrator",
+  "completed_by_role": "Purchase User",
+  "docstatus": 0,
+  "doctype": "Workflow Action",
+  "modified": "2026-01-22 12:29:40.245939",
+  "name": "r4qhh40qta",
+  "permitted_roles": [
+   {
+    "parent": "r4qhh40qta",
+    "parentfield": "permitted_roles",
+    "parenttype": "Workflow Action",
+    "role": "Purchase User"
+   }
+  ],
+  "reference_doctype": "Purchase Order",
+  "reference_name": "PO/26-27/0001",
+  "status": "Completed",
+  "user": null,
+  "workflow_state": "Draft"
+ },
+ {
+  "completed_by": "Administrator",
+  "completed_by_role": "CFAO",
+  "docstatus": 0,
+  "doctype": "Workflow Action",
+  "modified": "2026-01-22 12:49:57.971443",
+  "name": "71bkcrlsrk",
+  "permitted_roles": [
+   {
+    "parent": "71bkcrlsrk",
+    "parentfield": "permitted_roles",
+    "parenttype": "Workflow Action",
+    "role": "CFAO"
+   }
+  ],
+  "reference_doctype": "Purchase Order",
+  "reference_name": "PO/26-27/0001",
+  "status": "Completed",
+  "user": null,
+  "workflow_state": "Pending CFAO Approval"
+ },
+ {
+  "completed_by": null,
+  "completed_by_role": null,
+  "docstatus": 0,
+  "doctype": "Workflow Action",
+  "modified": "2026-01-22 12:50:01.295991",
+  "name": "72clp48kcm",
+  "permitted_roles": [
+   {
+    "parent": "72clp48kcm",
+    "parentfield": "permitted_roles",
+    "parenttype": "Workflow Action",
+    "role": "Admin"
+   }
+  ],
+  "reference_doctype": "Purchase Order",
+  "reference_name": "PO/26-27/0001",
+  "status": "Open",
+  "user": null,
+  "workflow_state": "Completed"
+ },
+ {
+  "completed_by": "Administrator",
+  "completed_by_role": "HOD",
+  "docstatus": 0,
+  "doctype": "Workflow Action",
+  "modified": "2026-01-23 12:18:35.811901",
+  "name": "0d6lfkfn7b",
+  "permitted_roles": [
+   {
+    "parent": "0d6lfkfn7b",
+    "parentfield": "permitted_roles",
+    "parenttype": "Workflow Action",
+    "role": "HOD"
+   }
+  ],
+  "reference_doctype": "Material Request",
+  "reference_name": "PR/26-27/000028",
+  "status": "Completed",
+  "user": null,
+  "workflow_state": "Pending HOD Approval"
+ },
+ {
+  "completed_by": null,
+  "completed_by_role": null,
+  "docstatus": 0,
+  "doctype": "Workflow Action",
+  "modified": "2026-01-23 12:25:02.462258",
+  "name": "460vchjl7j",
+  "permitted_roles": [
+   {
+    "parent": "460vchjl7j",
+    "parentfield": "permitted_roles",
+    "parenttype": "Workflow Action",
+    "role": "HOD"
+   }
+  ],
+  "reference_doctype": "Material Request",
+  "reference_name": "PR/26-27/000028",
+  "status": "Open",
+  "user": null,
+  "workflow_state": "Rejected by HOD"
+ },
+ {
+  "completed_by": "mayank.nandwani@synoris.co.in",
+  "completed_by_role": "PR Creator",
+  "docstatus": 0,
+  "doctype": "Workflow Action",
+  "modified": "2026-01-23 13:38:39.465965",
+  "name": "faai3m7ajh",
+  "permitted_roles": [
+   {
+    "parent": "faai3m7ajh",
+    "parentfield": "permitted_roles",
+    "parenttype": "Workflow Action",
+    "role": "PR Creator"
+   }
+  ],
+  "reference_doctype": "Material Request",
+  "reference_name": "PR/26-27/000002",
+  "status": "Completed",
+  "user": null,
+  "workflow_state": "Draft"
+ },
+ {
+  "completed_by": "Administrator",
+  "completed_by_role": "HOD",
+  "docstatus": 0,
+  "doctype": "Workflow Action",
+  "modified": "2026-01-23 13:38:46.734155",
+  "name": "fcj4lc6431",
+  "permitted_roles": [
+   {
+    "parent": "fcj4lc6431",
+    "parentfield": "permitted_roles",
+    "parenttype": "Workflow Action",
+    "role": "HOD"
+   }
+  ],
+  "reference_doctype": "Material Request",
+  "reference_name": "PR/26-27/000002",
+  "status": "Completed",
+  "user": null,
+  "workflow_state": "Pending HOD Approval"
+ },
+ {
+  "completed_by": "Administrator",
+  "completed_by_role": "CFAO",
+  "docstatus": 0,
+  "doctype": "Workflow Action",
+  "modified": "2026-01-27 20:50:23.086353",
+  "name": "r96llmov3g",
+  "permitted_roles": [
+   {
+    "parent": "r96llmov3g",
+    "parentfield": "permitted_roles",
+    "parenttype": "Workflow Action",
+    "role": "CFAO"
+   }
+  ],
+  "reference_doctype": "Material Request",
+  "reference_name": "PR/26-27/000002",
+  "status": "Completed",
+  "user": null,
+  "workflow_state": "Pending CFAO Approval"
+ },
+ {
+  "completed_by": null,
+  "completed_by_role": null,
+  "docstatus": 0,
+  "doctype": "Workflow Action",
+  "modified": "2026-01-27 20:50:28.915874",
+  "name": "rb108m23ad",
+  "permitted_roles": [
+   {
+    "parent": "rb108m23ad",
+    "parentfield": "permitted_roles",
+    "parenttype": "Workflow Action",
+    "role": "Admin"
+   }
+  ],
+  "reference_doctype": "Material Request",
+  "reference_name": "PR/26-27/000002",
+  "status": "Open",
+  "user": null,
+  "workflow_state": "Approved"
+ },
+ {
+  "completed_by": "Administrator",
+  "completed_by_role": "Purchase User",
+  "docstatus": 0,
+  "doctype": "Workflow Action",
+  "modified": "2026-01-27 20:52:20.708987",
+  "name": "sdv5q5n3fh",
+  "permitted_roles": [
+   {
+    "parent": "sdv5q5n3fh",
+    "parentfield": "permitted_roles",
+    "parenttype": "Workflow Action",
+    "role": "Purchase User"
+   }
+  ],
+  "reference_doctype": "Purchase Order",
+  "reference_name": "PO/26-27/0021",
+  "status": "Completed",
+  "user": null,
+  "workflow_state": "Draft"
+ },
+ {
+  "completed_by": "Administrator",
+  "completed_by_role": "CFAO",
+  "docstatus": 0,
+  "doctype": "Workflow Action",
+  "modified": "2026-01-27 20:52:23.789002",
+  "name": "seuf6dfbs4",
+  "permitted_roles": [
+   {
+    "parent": "seuf6dfbs4",
+    "parentfield": "permitted_roles",
+    "parenttype": "Workflow Action",
+    "role": "CFAO"
+   }
+  ],
+  "reference_doctype": "Purchase Order",
+  "reference_name": "PO/26-27/0021",
+  "status": "Completed",
+  "user": null,
+  "workflow_state": "Pending CFAO Approval"
+ },
+ {
+  "completed_by": null,
+  "completed_by_role": null,
+  "docstatus": 0,
+  "doctype": "Workflow Action",
+  "modified": "2026-01-27 20:52:27.974255",
+  "name": "sg7einrnms",
+  "permitted_roles": [
+   {
+    "parent": "sg7einrnms",
+    "parentfield": "permitted_roles",
+    "parenttype": "Workflow Action",
+    "role": "Admin"
+   }
+  ],
+  "reference_doctype": "Purchase Order",
+  "reference_name": "PO/26-27/0021",
+  "status": "Open",
+  "user": null,
+  "workflow_state": "Completed"
+ },
+ {
+  "completed_by": "Administrator",
+  "completed_by_role": "HOD",
+  "docstatus": 0,
+  "doctype": "Workflow Action",
+  "modified": "2026-01-28 00:41:31.364344",
+  "name": "2n1p4b75oh",
+  "permitted_roles": [
+   {
+    "parent": "2n1p4b75oh",
+    "parentfield": "permitted_roles",
+    "parenttype": "Workflow Action",
+    "role": "HOD"
+   }
+  ],
+  "reference_doctype": "Material Request",
+  "reference_name": "PR/26-27/000036",
+  "status": "Completed",
+  "user": null,
+  "workflow_state": "Draft"
+ },
+ {
+  "completed_by": "Administrator",
+  "completed_by_role": "HOD",
+  "docstatus": 0,
+  "doctype": "Workflow Action",
+  "modified": "2026-01-28 00:41:39.918211",
+  "name": "2pnql6g9gp",
+  "permitted_roles": [
+   {
+    "parent": "2pnql6g9gp",
+    "parentfield": "permitted_roles",
+    "parenttype": "Workflow Action",
+    "role": "HOD"
+   }
+  ],
+  "reference_doctype": "Material Request",
+  "reference_name": "PR/26-27/000036",
+  "status": "Completed",
+  "user": null,
+  "workflow_state": "Pending HOD Approval"
+ },
+ {
+  "completed_by": "Administrator",
+  "completed_by_role": "CFAO",
+  "docstatus": 0,
+  "doctype": "Workflow Action",
+  "modified": "2026-01-28 00:41:46.986006",
+  "name": "2rt7frndpe",
+  "permitted_roles": [
+   {
+    "parent": "2rt7frndpe",
+    "parentfield": "permitted_roles",
+    "parenttype": "Workflow Action",
+    "role": "CFAO"
+   }
+  ],
+  "reference_doctype": "Material Request",
+  "reference_name": "PR/26-27/000036",
+  "status": "Completed",
+  "user": null,
+  "workflow_state": "Pending CFAO Approval"
+ },
+ {
+  "completed_by": null,
+  "completed_by_role": null,
+  "docstatus": 0,
+  "doctype": "Workflow Action",
+  "modified": "2026-01-28 00:41:52.714958",
+  "name": "2tno5pl9up",
+  "permitted_roles": [
+   {
+    "parent": "2tno5pl9up",
+    "parentfield": "permitted_roles",
+    "parenttype": "Workflow Action",
+    "role": "Admin"
+   }
+  ],
+  "reference_doctype": "Material Request",
+  "reference_name": "PR/26-27/000036",
+  "status": "Open",
+  "user": null,
+  "workflow_state": "Approved"
+ },
+ {
+  "completed_by": "Administrator",
+  "completed_by_role": "Purchase User",
+  "docstatus": 0,
+  "doctype": "Workflow Action",
+  "modified": "2026-01-28 00:43:26.201898",
+  "name": "3qud0t459c",
+  "permitted_roles": [
+   {
+    "parent": "3qud0t459c",
+    "parentfield": "permitted_roles",
+    "parenttype": "Workflow Action",
+    "role": "Purchase User"
+   }
+  ],
+  "reference_doctype": "Purchase Order",
+  "reference_name": "PO/26-27/0022",
+  "status": "Completed",
+  "user": null,
+  "workflow_state": "Draft"
+ },
+ {
+  "completed_by": "Administrator",
+  "completed_by_role": "HOD",
+  "docstatus": 0,
+  "doctype": "Workflow Action",
+  "modified": "2026-01-28 10:44:58.681946",
+  "name": "49q1n65ktv",
+  "permitted_roles": [
+   {
+    "parent": "49q1n65ktv",
+    "parentfield": "permitted_roles",
+    "parenttype": "Workflow Action",
+    "role": "HOD"
+   }
+  ],
+  "reference_doctype": "Material Request",
+  "reference_name": "PR/26-27/000027",
+  "status": "Completed",
+  "user": null,
+  "workflow_state": "Pending HOD Approval"
+ },
+ {
+  "completed_by": null,
+  "completed_by_role": null,
+  "docstatus": 0,
+  "doctype": "Workflow Action",
+  "modified": "2026-01-28 10:45:04.360805",
+  "name": "4bj6ane59t",
+  "permitted_roles": [
+   {
+    "parent": "4bj6ane59t",
+    "parentfield": "permitted_roles",
+    "parenttype": "Workflow Action",
+    "role": "HOD"
+   }
+  ],
+  "reference_doctype": "Material Request",
+  "reference_name": "PR/26-27/000027",
+  "status": "Open",
+  "user": null,
+  "workflow_state": "Rejected by HOD"
+ },
+ {
+  "completed_by": "Administrator",
+  "completed_by_role": "HOD",
+  "docstatus": 0,
+  "doctype": "Workflow Action",
+  "modified": "2026-01-28 10:46:57.462273",
+  "name": "5eut8hv923",
+  "permitted_roles": [
+   {
+    "parent": "5eut8hv923",
+    "parentfield": "permitted_roles",
+    "parenttype": "Workflow Action",
+    "role": "HOD"
+   }
+  ],
+  "reference_doctype": "Material Request",
+  "reference_name": "PR/26-27/000026",
+  "status": "Completed",
+  "user": null,
+  "workflow_state": "Pending HOD Approval"
+ },
+ {
+  "completed_by": null,
+  "completed_by_role": null,
+  "docstatus": 0,
+  "doctype": "Workflow Action",
+  "modified": "2026-01-28 10:47:02.947762",
+  "name": "5glqn9n72e",
+  "permitted_roles": [
+   {
+    "parent": "5glqn9n72e",
+    "parentfield": "permitted_roles",
+    "parenttype": "Workflow Action",
+    "role": "HOD"
+   }
+  ],
+  "reference_doctype": "Material Request",
+  "reference_name": "PR/26-27/000026",
+  "status": "Open",
+  "user": null,
+  "workflow_state": "Rejected by HOD"
+ },
+ {
+  "completed_by": "Administrator",
+  "completed_by_role": "CFAO",
+  "docstatus": 0,
+  "doctype": "Workflow Action",
+  "modified": "2026-01-29 12:13:11.990690",
+  "name": "3o0o41p9vu",
+  "permitted_roles": [
+   {
+    "parent": "3o0o41p9vu",
+    "parentfield": "permitted_roles",
+    "parenttype": "Workflow Action",
+    "role": "CFAO"
+   }
+  ],
+  "reference_doctype": "Purchase Order",
+  "reference_name": "PO/26-27/0022",
+  "status": "Completed",
+  "user": null,
+  "workflow_state": "Pending CFAO Approval"
+ },
+ {
+  "completed_by": null,
+  "completed_by_role": null,
+  "docstatus": 0,
+  "doctype": "Workflow Action",
+  "modified": "2026-01-29 12:13:15.934505",
+  "name": "3p7nif55q8",
+  "permitted_roles": [
+   {
+    "parent": "3p7nif55q8",
+    "parentfield": "permitted_roles",
+    "parenttype": "Workflow Action",
+    "role": "Admin"
+   }
+  ],
+  "reference_doctype": "Purchase Order",
+  "reference_name": "PO/26-27/0022",
+  "status": "Open",
+  "user": null,
+  "workflow_state": "Completed"
+ },
+ {
+  "completed_by": "Administrator",
+  "completed_by_role": "HOD",
+  "docstatus": 0,
+  "doctype": "Workflow Action",
+  "modified": "2026-01-29 12:36:11.812120",
+  "name": "h76i4jbe22",
+  "permitted_roles": [
+   {
+    "parent": "h76i4jbe22",
+    "parentfield": "permitted_roles",
+    "parenttype": "Workflow Action",
+    "role": "HOD"
+   }
+  ],
+  "reference_doctype": "Material Request",
+  "reference_name": "PR/26-27/000101",
+  "status": "Completed",
+  "user": null,
+  "workflow_state": "Draft"
+ },
+ {
+  "completed_by": "Administrator",
+  "completed_by_role": "HOD",
+  "docstatus": 0,
+  "doctype": "Workflow Action",
+  "modified": "2026-01-29 12:36:22.504092",
+  "name": "hahc8q86qg",
+  "permitted_roles": [
+   {
+    "parent": "hahc8q86qg",
+    "parentfield": "permitted_roles",
+    "parenttype": "Workflow Action",
+    "role": "HOD"
+   }
+  ],
+  "reference_doctype": "Material Request",
+  "reference_name": "PR/26-27/000101",
+  "status": "Completed",
+  "user": null,
+  "workflow_state": "Pending HOD Approval"
+ },
+ {
+  "completed_by": "Administrator",
+  "completed_by_role": "HOD",
+  "docstatus": 0,
+  "doctype": "Workflow Action",
+  "modified": "2026-01-29 12:42:49.760280",
+  "name": "l3ha3jg5fb",
+  "permitted_roles": [
+   {
+    "parent": "l3ha3jg5fb",
+    "parentfield": "permitted_roles",
+    "parenttype": "Workflow Action",
+    "role": "HOD"
+   }
+  ],
+  "reference_doctype": "Material Request",
+  "reference_name": "PR/26-27/000101",
+  "status": "Completed",
+  "user": null,
+  "workflow_state": "Rejected by HOD"
+ },
+ {
+  "completed_by": "Administrator",
+  "completed_by_role": "CFAO",
+  "docstatus": 0,
+  "doctype": "Workflow Action",
+  "modified": "2026-01-29 12:43:39.228654",
+  "name": "lj0qn2lc7r",
+  "permitted_roles": [
+   {
+    "parent": "lj0qn2lc7r",
+    "parentfield": "permitted_roles",
+    "parenttype": "Workflow Action",
+    "role": "CFAO"
+   }
+  ],
+  "reference_doctype": "Material Request",
+  "reference_name": "PR/26-27/000101",
+  "status": "Completed",
+  "user": null,
+  "workflow_state": "Pending CFAO Approval"
+ },
+ {
+  "completed_by": null,
+  "completed_by_role": null,
+  "docstatus": 0,
+  "doctype": "Workflow Action",
+  "modified": "2026-01-29 12:43:57.060704",
+  "name": "loiapp8i0f",
+  "permitted_roles": [
+   {
+    "parent": "loiapp8i0f",
+    "parentfield": "permitted_roles",
+    "parenttype": "Workflow Action",
+    "role": "HOD"
+   }
+  ],
+  "reference_doctype": "Material Request",
+  "reference_name": "PR/26-27/000101",
+  "status": "Open",
+  "user": null,
+  "workflow_state": "Rejected by CFAO"
+ },
+ {
+  "completed_by": "Administrator",
+  "completed_by_role": "HOD",
+  "docstatus": 0,
+  "doctype": "Workflow Action",
+  "modified": "2026-01-29 18:50:56.771196",
+  "name": "cpngtoq40h",
+  "permitted_roles": [
+   {
+    "parent": "cpngtoq40h",
+    "parentfield": "permitted_roles",
+    "parenttype": "Workflow Action",
+    "role": "HOD"
+   }
+  ],
+  "reference_doctype": "Material Request",
+  "reference_name": "PR/26-27/000102",
+  "status": "Completed",
+  "user": null,
+  "workflow_state": "Draft"
+ },
+ {
+  "completed_by": "Administrator",
+  "completed_by_role": "HOD",
+  "docstatus": 0,
+  "doctype": "Workflow Action",
+  "modified": "2026-01-29 18:51:05.986526",
+  "name": "csjfh9o13r",
+  "permitted_roles": [
+   {
+    "parent": "csjfh9o13r",
+    "parentfield": "permitted_roles",
+    "parenttype": "Workflow Action",
+    "role": "HOD"
+   }
+  ],
+  "reference_doctype": "Material Request",
+  "reference_name": "PR/26-27/000102",
+  "status": "Completed",
+  "user": null,
+  "workflow_state": "Pending HOD Approval"
+ },
+ {
+  "completed_by": "Administrator",
+  "completed_by_role": "CFAO",
+  "docstatus": 0,
+  "doctype": "Workflow Action",
+  "modified": "2026-01-29 18:51:09.884461",
+  "name": "ctqfue0g11",
+  "permitted_roles": [
+   {
+    "parent": "ctqfue0g11",
+    "parentfield": "permitted_roles",
+    "parenttype": "Workflow Action",
+    "role": "CFAO"
+   }
+  ],
+  "reference_doctype": "Material Request",
+  "reference_name": "PR/26-27/000102",
+  "status": "Completed",
+  "user": null,
+  "workflow_state": "Pending CFAO Approval"
+ },
+ {
+  "completed_by": null,
+  "completed_by_role": null,
+  "docstatus": 0,
+  "doctype": "Workflow Action",
+  "modified": "2026-01-29 18:51:13.671345",
+  "name": "cv0uc8maa1",
+  "permitted_roles": [
+   {
+    "parent": "cv0uc8maa1",
+    "parentfield": "permitted_roles",
+    "parenttype": "Workflow Action",
+    "role": "Admin"
+   }
+  ],
+  "reference_doctype": "Material Request",
+  "reference_name": "PR/26-27/000102",
+  "status": "Open",
+  "user": null,
+  "workflow_state": "Approved"
+ },
+ {
+  "completed_by": "Administrator",
+  "completed_by_role": "Purchase User",
+  "docstatus": 0,
+  "doctype": "Workflow Action",
+  "modified": "2026-01-29 18:52:21.028922",
+  "name": "dk2v9r90dd",
+  "permitted_roles": [
+   {
+    "parent": "dk2v9r90dd",
+    "parentfield": "permitted_roles",
+    "parenttype": "Workflow Action",
+    "role": "Purchase User"
+   }
+  ],
+  "reference_doctype": "Purchase Order",
+  "reference_name": "PO/26-27/0023",
+  "status": "Completed",
+  "user": null,
+  "workflow_state": "Draft"
+ },
+ {
+  "completed_by": "Administrator",
+  "completed_by_role": "CFAO",
+  "docstatus": 0,
+  "doctype": "Workflow Action",
+  "modified": "2026-01-29 18:52:24.641962",
+  "name": "dl6io6ncpv",
+  "permitted_roles": [
+   {
+    "parent": "dl6io6ncpv",
+    "parentfield": "permitted_roles",
+    "parenttype": "Workflow Action",
+    "role": "CFAO"
+   }
+  ],
+  "reference_doctype": "Purchase Order",
+  "reference_name": "PO/26-27/0023",
+  "status": "Completed",
+  "user": null,
+  "workflow_state": "Pending CFAO Approval"
+ },
+ {
+  "completed_by": null,
+  "completed_by_role": null,
+  "docstatus": 0,
+  "doctype": "Workflow Action",
+  "modified": "2026-01-29 18:52:27.504585",
+  "name": "dm38c8p1hd",
+  "permitted_roles": [
+   {
+    "parent": "dm38c8p1hd",
+    "parentfield": "permitted_roles",
+    "parenttype": "Workflow Action",
+    "role": "Admin"
+   }
+  ],
+  "reference_doctype": "Purchase Order",
+  "reference_name": "PO/26-27/0023",
+  "status": "Open",
+  "user": null,
+  "workflow_state": "Completed"
+ },
+ {
+  "completed_by": "Administrator",
+  "completed_by_role": "HOD",
+  "docstatus": 0,
+  "doctype": "Workflow Action",
+  "modified": "2025-12-30 18:48:04.829157",
+  "name": "ak0qbhtm7h",
+  "permitted_roles": [
+   {
+    "parent": "ak0qbhtm7h",
+    "parentfield": "permitted_roles",
+    "parenttype": "Workflow Action",
+    "role": "HOD"
+   }
+  ],
+  "reference_doctype": "Material Request",
+  "reference_name": "PR/25-26/000005",
+  "status": "Completed",
+  "user": null,
+  "workflow_state": "Pending HOD Approval"
+ },
+ {
+  "completed_by": "Administrator",
+  "completed_by_role": "CFAO",
+  "docstatus": 0,
+  "doctype": "Workflow Action",
+  "modified": "2025-12-30 18:48:08.541540",
+  "name": "al5mb8mqio",
+  "permitted_roles": [
+   {
+    "parent": "al5mb8mqio",
+    "parentfield": "permitted_roles",
+    "parenttype": "Workflow Action",
+    "role": "CFAO"
+   }
+  ],
+  "reference_doctype": "Material Request",
+  "reference_name": "PR/25-26/000005",
+  "status": "Completed",
+  "user": null,
+  "workflow_state": "Pending CFAO Approval"
+ },
+ {
+  "completed_by": "Administrator",
+  "completed_by_role": "Procurement",
+  "docstatus": 0,
+  "doctype": "Workflow Action",
+  "modified": "2025-12-30 18:48:14.487235",
+  "name": "an1fjqol0b",
+  "permitted_roles": [
+   {
+    "parent": "an1fjqol0b",
+    "parentfield": "permitted_roles",
+    "parenttype": "Workflow Action",
+    "role": "Procurement"
+   }
+  ],
+  "reference_doctype": "Material Request",
+  "reference_name": "PR/25-26/000005",
+  "status": "Completed",
+  "user": null,
+  "workflow_state": "Pending Procurement"
+ },
+ {
+  "completed_by": "Administrator",
+  "completed_by_role": "Purchase User",
+  "docstatus": 0,
+  "doctype": "Workflow Action",
+  "modified": "2025-12-30 18:48:54.634793",
+  "name": "b3icf047mo",
+  "permitted_roles": [
+   {
+    "parent": "b3icf047mo",
+    "parentfield": "permitted_roles",
+    "parenttype": "Workflow Action",
+    "role": "Purchase User"
+   }
+  ],
+  "reference_doctype": "Purchase Order",
+  "reference_name": "PO/25-26/0011",
+  "status": "Completed",
+  "user": null,
+  "workflow_state": "Draft"
+ },
+ {
+  "completed_by": "Administrator",
+  "completed_by_role": "CFAO",
+  "docstatus": 0,
+  "doctype": "Workflow Action",
+  "modified": "2025-12-30 18:49:14.923656",
+  "name": "b9tuv8fa51",
+  "permitted_roles": [
+   {
+    "parent": "b9tuv8fa51",
+    "parentfield": "permitted_roles",
+    "parenttype": "Workflow Action",
+    "role": "CFAO"
+   }
+  ],
+  "reference_doctype": "Purchase Order",
+  "reference_name": "PO/25-26/0011",
+  "status": "Completed",
+  "user": null,
+  "workflow_state": "Pending CFAO Approval"
+ },
+ {
+  "completed_by": "Administrator",
+  "completed_by_role": "PR Creator",
+  "docstatus": 0,
+  "doctype": "Workflow Action",
+  "modified": "2025-12-30 18:50:20.465256",
+  "name": "buc7sljiia",
+  "permitted_roles": [
+   {
+    "parent": "buc7sljiia",
+    "parentfield": "permitted_roles",
+    "parenttype": "Workflow Action",
+    "role": "PR Creator"
+   }
+  ],
+  "reference_doctype": "Material Request",
+  "reference_name": "PR/25-26/000006",
+  "status": "Completed",
+  "user": null,
+  "workflow_state": "Draft"
+ },
+ {
+  "completed_by": "Administrator",
+  "completed_by_role": "PR Creator",
+  "docstatus": 0,
+  "doctype": "Workflow Action",
+  "modified": "2025-12-31 17:21:02.095924",
+  "name": "3btmf0fpei",
+  "permitted_roles": [
+   {
+    "parent": "3btmf0fpei",
+    "parentfield": "permitted_roles",
+    "parenttype": "Workflow Action",
+    "role": "PR Creator"
+   }
+  ],
+  "reference_doctype": "Material Request",
+  "reference_name": "PR/25-26/000007",
+  "status": "Completed",
+  "user": null,
+  "workflow_state": "Draft"
+ },
+ {
+  "completed_by": "Administrator",
+  "completed_by_role": "HOD",
+  "docstatus": 0,
+  "doctype": "Workflow Action",
+  "modified": "2025-12-31 17:21:07.655631",
+  "name": "3dkrlfro36",
+  "permitted_roles": [
+   {
+    "parent": "3dkrlfro36",
+    "parentfield": "permitted_roles",
+    "parenttype": "Workflow Action",
+    "role": "HOD"
+   }
+  ],
+  "reference_doctype": "Material Request",
+  "reference_name": "PR/25-26/000007",
+  "status": "Completed",
+  "user": null,
+  "workflow_state": "Pending HOD Approval"
+ },
+ {
+  "completed_by": "Administrator",
+  "completed_by_role": "CFAO",
+  "docstatus": 0,
+  "doctype": "Workflow Action",
+  "modified": "2025-12-31 17:21:11.496200",
+  "name": "3erf8t3l79",
+  "permitted_roles": [
+   {
+    "parent": "3erf8t3l79",
+    "parentfield": "permitted_roles",
+    "parenttype": "Workflow Action",
+    "role": "CFAO"
+   }
+  ],
+  "reference_doctype": "Material Request",
+  "reference_name": "PR/25-26/000007",
+  "status": "Completed",
+  "user": null,
+  "workflow_state": "Pending CFAO Approval"
+ },
+ {
+  "completed_by": "Administrator",
+  "completed_by_role": "Procurement",
+  "docstatus": 0,
+  "doctype": "Workflow Action",
+  "modified": "2025-12-31 17:21:14.317546",
+  "name": "3fnqif5km8",
+  "permitted_roles": [
+   {
+    "parent": "3fnqif5km8",
+    "parentfield": "permitted_roles",
+    "parenttype": "Workflow Action",
+    "role": "Procurement"
+   }
+  ],
+  "reference_doctype": "Material Request",
+  "reference_name": "PR/25-26/000007",
+  "status": "Completed",
+  "user": null,
+  "workflow_state": "Pending Procurement"
+ },
+ {
+  "completed_by": "Administrator",
+  "completed_by_role": "PR Creator",
+  "docstatus": 0,
+  "doctype": "Workflow Action",
+  "modified": "2025-12-31 17:23:16.390664",
+  "name": "4lrqjmveoo",
+  "permitted_roles": [
+   {
+    "parent": "4lrqjmveoo",
+    "parentfield": "permitted_roles",
+    "parenttype": "Workflow Action",
+    "role": "PR Creator"
+   }
+  ],
+  "reference_doctype": "Material Request",
+  "reference_name": "PR/25-26/000008",
+  "status": "Completed",
+  "user": null,
+  "workflow_state": "Draft"
+ },
+ {
+  "completed_by": "Administrator",
+  "completed_by_role": "HOD",
+  "docstatus": 0,
+  "doctype": "Workflow Action",
+  "modified": "2025-12-31 17:23:20.435963",
+  "name": "4n432p7kt7",
+  "permitted_roles": [
+   {
+    "parent": "4n432p7kt7",
+    "parentfield": "permitted_roles",
+    "parenttype": "Workflow Action",
+    "role": "HOD"
+   }
+  ],
+  "reference_doctype": "Material Request",
+  "reference_name": "PR/25-26/000008",
+  "status": "Completed",
+  "user": null,
+  "workflow_state": "Pending HOD Approval"
+ },
+ {
+  "completed_by": "Administrator",
+  "completed_by_role": "CFAO",
+  "docstatus": 0,
+  "doctype": "Workflow Action",
+  "modified": "2025-12-31 17:23:22.716765",
+  "name": "4nrtqmllu1",
+  "permitted_roles": [
+   {
+    "parent": "4nrtqmllu1",
+    "parentfield": "permitted_roles",
+    "parenttype": "Workflow Action",
+    "role": "CFAO"
+   }
+  ],
+  "reference_doctype": "Material Request",
+  "reference_name": "PR/25-26/000008",
+  "status": "Completed",
+  "user": null,
+  "workflow_state": "Pending CFAO Approval"
+ },
+ {
+  "completed_by": "Administrator",
+  "completed_by_role": "Procurement",
+  "docstatus": 0,
+  "doctype": "Workflow Action",
+  "modified": "2025-12-31 17:23:24.463717",
+  "name": "4oc68mhugg",
+  "permitted_roles": [
+   {
+    "parent": "4oc68mhugg",
+    "parentfield": "permitted_roles",
+    "parenttype": "Workflow Action",
+    "role": "Procurement"
+   }
+  ],
+  "reference_doctype": "Material Request",
+  "reference_name": "PR/25-26/000008",
+  "status": "Completed",
+  "user": null,
+  "workflow_state": "Pending Procurement"
+ },
+ {
+  "completed_by": "Administrator",
+  "completed_by_role": "PR Creator",
+  "docstatus": 0,
+  "doctype": "Workflow Action",
+  "modified": "2025-12-31 17:29:23.084984",
+  "name": "88e07491ld",
+  "permitted_roles": [
+   {
+    "parent": "88e07491ld",
+    "parentfield": "permitted_roles",
+    "parenttype": "Workflow Action",
+    "role": "PR Creator"
+   }
+  ],
+  "reference_doctype": "Material Request",
+  "reference_name": "PR/25-26/000009",
+  "status": "Completed",
+  "user": null,
+  "workflow_state": "Draft"
+ },
+ {
+  "completed_by": "Administrator",
+  "completed_by_role": "HOD",
+  "docstatus": 0,
+  "doctype": "Workflow Action",
+  "modified": "2025-12-31 17:29:30.754933",
+  "name": "8arq8vcfoi",
+  "permitted_roles": [
+   {
+    "parent": "8arq8vcfoi",
+    "parentfield": "permitted_roles",
+    "parenttype": "Workflow Action",
+    "role": "HOD"
+   }
+  ],
+  "reference_doctype": "Material Request",
+  "reference_name": "PR/25-26/000009",
+  "status": "Completed",
+  "user": null,
+  "workflow_state": "Pending HOD Approval"
+ },
+ {
+  "completed_by": "Administrator",
+  "completed_by_role": "CFAO",
+  "docstatus": 0,
+  "doctype": "Workflow Action",
+  "modified": "2025-12-31 17:29:33.204940",
+  "name": "8bkc7lmahi",
+  "permitted_roles": [
+   {
+    "parent": "8bkc7lmahi",
+    "parentfield": "permitted_roles",
+    "parenttype": "Workflow Action",
+    "role": "CFAO"
+   }
+  ],
+  "reference_doctype": "Material Request",
+  "reference_name": "PR/25-26/000009",
+  "status": "Completed",
+  "user": null,
+  "workflow_state": "Pending CFAO Approval"
+ },
+ {
+  "completed_by": "Administrator",
+  "completed_by_role": "Procurement",
+  "docstatus": 0,
+  "doctype": "Workflow Action",
+  "modified": "2025-12-31 17:29:35.518695",
+  "name": "8cb9vf69dg",
+  "permitted_roles": [
+   {
+    "parent": "8cb9vf69dg",
+    "parentfield": "permitted_roles",
+    "parenttype": "Workflow Action",
+    "role": "Procurement"
+   }
+  ],
+  "reference_doctype": "Material Request",
+  "reference_name": "PR/25-26/000009",
+  "status": "Completed",
+  "user": null,
+  "workflow_state": "Pending Procurement"
+ },
+ {
+  "completed_by": "Administrator",
+  "completed_by_role": "PR Creator",
+  "docstatus": 0,
+  "doctype": "Workflow Action",
+  "modified": "2025-12-31 17:32:03.907645",
+  "name": "9qnsthbkmp",
+  "permitted_roles": [
+   {
+    "parent": "9qnsthbkmp",
+    "parentfield": "permitted_roles",
+    "parenttype": "Workflow Action",
+    "role": "PR Creator"
+   }
+  ],
+  "reference_doctype": "Material Request",
+  "reference_name": "PR/25-26/000010",
+  "status": "Completed",
+  "user": null,
+  "workflow_state": "Draft"
+ },
+ {
+  "completed_by": "Administrator",
+  "completed_by_role": "HOD",
+  "docstatus": 0,
+  "doctype": "Workflow Action",
+  "modified": "2025-12-31 17:32:06.419939",
+  "name": "9rgda2r7o0",
+  "permitted_roles": [
+   {
+    "parent": "9rgda2r7o0",
+    "parentfield": "permitted_roles",
+    "parenttype": "Workflow Action",
+    "role": "HOD"
+   }
+  ],
+  "reference_doctype": "Material Request",
+  "reference_name": "PR/25-26/000010",
+  "status": "Completed",
+  "user": null,
+  "workflow_state": "Pending HOD Approval"
+ },
+ {
+  "completed_by": "Administrator",
+  "completed_by_role": "CFAO",
+  "docstatus": 0,
+  "doctype": "Workflow Action",
+  "modified": "2025-12-31 17:32:08.300787",
+  "name": "9s3gscnotp",
+  "permitted_roles": [
+   {
+    "parent": "9s3gscnotp",
+    "parentfield": "permitted_roles",
+    "parenttype": "Workflow Action",
+    "role": "CFAO"
+   }
+  ],
+  "reference_doctype": "Material Request",
+  "reference_name": "PR/25-26/000010",
+  "status": "Completed",
+  "user": null,
+  "workflow_state": "Pending CFAO Approval"
+ },
+ {
+  "completed_by": "Administrator",
+  "completed_by_role": "Procurement",
+  "docstatus": 0,
+  "doctype": "Workflow Action",
+  "modified": "2025-12-31 17:32:10.721007",
+  "name": "9sr8m0qr1d",
+  "permitted_roles": [
+   {
+    "parent": "9sr8m0qr1d",
+    "parentfield": "permitted_roles",
+    "parenttype": "Workflow Action",
+    "role": "Procurement"
+   }
+  ],
+  "reference_doctype": "Material Request",
+  "reference_name": "PR/25-26/000010",
+  "status": "Completed",
+  "user": null,
+  "workflow_state": "Pending Procurement"
+ },
+ {
+  "completed_by": "Administrator",
+  "completed_by_role": "PR Creator",
+  "docstatus": 0,
+  "doctype": "Workflow Action",
+  "modified": "2025-12-31 17:52:56.703511",
+  "name": "m27psactfi",
+  "permitted_roles": [
+   {
+    "parent": "m27psactfi",
+    "parentfield": "permitted_roles",
+    "parenttype": "Workflow Action",
+    "role": "PR Creator"
+   }
+  ],
+  "reference_doctype": "Material Request",
+  "reference_name": "PR/25-26/000011",
+  "status": "Completed",
+  "user": null,
+  "workflow_state": "Draft"
+ },
+ {
+  "completed_by": "Administrator",
+  "completed_by_role": "HOD",
+  "docstatus": 0,
+  "doctype": "Workflow Action",
+  "modified": "2025-12-31 17:53:15.165202",
+  "name": "m7vsf3j5dt",
+  "permitted_roles": [
+   {
+    "parent": "m7vsf3j5dt",
+    "parentfield": "permitted_roles",
+    "parenttype": "Workflow Action",
+    "role": "HOD"
+   }
+  ],
+  "reference_doctype": "Material Request",
+  "reference_name": "PR/25-26/000011",
+  "status": "Completed",
+  "user": null,
+  "workflow_state": "Pending HOD Approval"
+ },
+ {
+  "completed_by": "Administrator",
+  "completed_by_role": "CFAO",
+  "docstatus": 0,
+  "doctype": "Workflow Action",
+  "modified": "2025-12-31 17:53:30.468597",
+  "name": "mcokafih3p",
+  "permitted_roles": [
+   {
+    "parent": "mcokafih3p",
+    "parentfield": "permitted_roles",
+    "parenttype": "Workflow Action",
+    "role": "CFAO"
+   }
+  ],
+  "reference_doctype": "Material Request",
+  "reference_name": "PR/25-26/000011",
+  "status": "Completed",
+  "user": null,
+  "workflow_state": "Pending CFAO Approval"
+ },
+ {
+  "completed_by": "Administrator",
+  "completed_by_role": "Procurement",
+  "docstatus": 0,
+  "doctype": "Workflow Action",
+  "modified": "2025-12-31 17:53:32.596666",
+  "name": "mdev4ih3ia",
+  "permitted_roles": [
+   {
+    "parent": "mdev4ih3ia",
+    "parentfield": "permitted_roles",
+    "parenttype": "Workflow Action",
+    "role": "Procurement"
+   }
+  ],
+  "reference_doctype": "Material Request",
+  "reference_name": "PR/25-26/000011",
+  "status": "Completed",
+  "user": null,
+  "workflow_state": "Pending Procurement"
+ },
+ {
+  "completed_by": "Administrator",
+  "completed_by_role": "PR Creator",
+  "docstatus": 0,
+  "doctype": "Workflow Action",
+  "modified": "2025-12-31 17:56:00.746630",
+  "name": "nrnh1a2ka3",
+  "permitted_roles": [
+   {
+    "parent": "nrnh1a2ka3",
+    "parentfield": "permitted_roles",
+    "parenttype": "Workflow Action",
+    "role": "PR Creator"
+   }
+  ],
+  "reference_doctype": "Material Request",
+  "reference_name": "PR/25-26/000012",
+  "status": "Completed",
+  "user": null,
+  "workflow_state": "Draft"
+ },
+ {
+  "completed_by": "Administrator",
+  "completed_by_role": "HOD",
+  "docstatus": 0,
+  "doctype": "Workflow Action",
+  "modified": "2025-12-31 17:56:04.545631",
+  "name": "nst3vtphfu",
+  "permitted_roles": [
+   {
+    "parent": "nst3vtphfu",
+    "parentfield": "permitted_roles",
+    "parenttype": "Workflow Action",
+    "role": "HOD"
+   }
+  ],
+  "reference_doctype": "Material Request",
+  "reference_name": "PR/25-26/000012",
+  "status": "Completed",
+  "user": null,
+  "workflow_state": "Pending HOD Approval"
+ },
+ {
+  "completed_by": "Administrator",
+  "completed_by_role": "CFAO",
+  "docstatus": 0,
+  "doctype": "Workflow Action",
+  "modified": "2025-12-31 17:56:06.440768",
+  "name": "ntgd4jbtr4",
+  "permitted_roles": [
+   {
+    "parent": "ntgd4jbtr4",
+    "parentfield": "permitted_roles",
+    "parenttype": "Workflow Action",
+    "role": "CFAO"
+   }
+  ],
+  "reference_doctype": "Material Request",
+  "reference_name": "PR/25-26/000012",
+  "status": "Completed",
+  "user": null,
+  "workflow_state": "Pending CFAO Approval"
+ },
+ {
+  "completed_by": "Administrator",
+  "completed_by_role": "Procurement",
+  "docstatus": 0,
+  "doctype": "Workflow Action",
+  "modified": "2025-12-31 17:56:08.321933",
+  "name": "nu30g92ttj",
+  "permitted_roles": [
+   {
+    "parent": "nu30g92ttj",
+    "parentfield": "permitted_roles",
+    "parenttype": "Workflow Action",
+    "role": "Procurement"
+   }
+  ],
+  "reference_doctype": "Material Request",
+  "reference_name": "PR/25-26/000012",
+  "status": "Completed",
+  "user": null,
+  "workflow_state": "Pending Procurement"
+ },
+ {
+  "completed_by": "Administrator",
+  "completed_by_role": "PR Creator",
+  "docstatus": 0,
+  "doctype": "Workflow Action",
+  "modified": "2025-12-31 17:57:57.885079",
+  "name": "p0ais6kuij",
+  "permitted_roles": [
+   {
+    "parent": "p0ais6kuij",
+    "parentfield": "permitted_roles",
+    "parenttype": "Workflow Action",
+    "role": "PR Creator"
+   }
+  ],
+  "reference_doctype": "Material Request",
+  "reference_name": "PR/25-26/000013",
+  "status": "Completed",
+  "user": null,
+  "workflow_state": "Draft"
+ },
+ {
+  "completed_by": "Administrator",
+  "completed_by_role": "HOD",
+  "docstatus": 0,
+  "doctype": "Workflow Action",
+  "modified": "2025-12-31 17:58:06.980190",
+  "name": "p35pr2qsim",
+  "permitted_roles": [
+   {
+    "parent": "p35pr2qsim",
+    "parentfield": "permitted_roles",
+    "parenttype": "Workflow Action",
+    "role": "HOD"
+   }
+  ],
+  "reference_doctype": "Material Request",
+  "reference_name": "PR/25-26/000013",
+  "status": "Completed",
+  "user": null,
+  "workflow_state": "Pending HOD Approval"
+ },
+ {
+  "completed_by": "Administrator",
+  "completed_by_role": "CFAO",
+  "docstatus": 0,
+  "doctype": "Workflow Action",
+  "modified": "2025-12-31 17:58:09.169491",
+  "name": "p3r07kl8nr",
+  "permitted_roles": [
+   {
+    "parent": "p3r07kl8nr",
+    "parentfield": "permitted_roles",
+    "parenttype": "Workflow Action",
+    "role": "CFAO"
+   }
+  ],
+  "reference_doctype": "Material Request",
+  "reference_name": "PR/25-26/000013",
+  "status": "Completed",
+  "user": null,
+  "workflow_state": "Pending CFAO Approval"
+ },
+ {
+  "completed_by": "Administrator",
+  "completed_by_role": "Procurement",
+  "docstatus": 0,
+  "doctype": "Workflow Action",
+  "modified": "2025-12-31 17:58:11.092579",
+  "name": "p4etp16uh8",
+  "permitted_roles": [
+   {
+    "parent": "p4etp16uh8",
+    "parentfield": "permitted_roles",
+    "parenttype": "Workflow Action",
+    "role": "Procurement"
+   }
+  ],
+  "reference_doctype": "Material Request",
+  "reference_name": "PR/25-26/000013",
+  "status": "Completed",
+  "user": null,
+  "workflow_state": "Pending Procurement"
+ },
+ {
+  "completed_by": "Administrator",
+  "completed_by_role": "PR Creator",
+  "docstatus": 0,
+  "doctype": "Workflow Action",
+  "modified": "2025-12-31 18:00:43.828922",
+  "name": "qk6hfne7d3",
+  "permitted_roles": [
+   {
+    "parent": "qk6hfne7d3",
+    "parentfield": "permitted_roles",
+    "parenttype": "Workflow Action",
+    "role": "PR Creator"
+   }
+  ],
+  "reference_doctype": "Material Request",
+  "reference_name": "PR/25-26/000014",
+  "status": "Completed",
+  "user": null,
+  "workflow_state": "Draft"
+ },
+ {
+  "completed_by": "Administrator",
+  "completed_by_role": "HOD",
+  "docstatus": 0,
+  "doctype": "Workflow Action",
+  "modified": "2025-12-31 18:00:47.437800",
+  "name": "qlalqu3ddo",
+  "permitted_roles": [
+   {
+    "parent": "qlalqu3ddo",
+    "parentfield": "permitted_roles",
+    "parenttype": "Workflow Action",
+    "role": "HOD"
+   }
+  ],
+  "reference_doctype": "Material Request",
+  "reference_name": "PR/25-26/000014",
+  "status": "Completed",
+  "user": null,
+  "workflow_state": "Pending HOD Approval"
+ },
+ {
+  "completed_by": "Administrator",
+  "completed_by_role": "CFAO",
+  "docstatus": 0,
+  "doctype": "Workflow Action",
+  "modified": "2025-12-31 18:00:49.529854",
+  "name": "qlv3a7tj1k",
+  "permitted_roles": [
+   {
+    "parent": "qlv3a7tj1k",
+    "parentfield": "permitted_roles",
+    "parenttype": "Workflow Action",
+    "role": "CFAO"
+   }
+  ],
+  "reference_doctype": "Material Request",
+  "reference_name": "PR/25-26/000014",
+  "status": "Completed",
+  "user": null,
+  "workflow_state": "Pending CFAO Approval"
+ },
+ {
+  "completed_by": "Administrator",
+  "completed_by_role": "Procurement",
+  "docstatus": 0,
+  "doctype": "Workflow Action",
+  "modified": "2025-12-31 18:00:51.438495",
+  "name": "qmil395c87",
+  "permitted_roles": [
+   {
+    "parent": "qmil395c87",
+    "parentfield": "permitted_roles",
+    "parenttype": "Workflow Action",
+    "role": "Procurement"
+   }
+  ],
+  "reference_doctype": "Material Request",
+  "reference_name": "PR/25-26/000014",
+  "status": "Completed",
+  "user": null,
+  "workflow_state": "Pending Procurement"
+ },
+ {
+  "completed_by": "Administrator",
+  "completed_by_role": "PR Creator",
+  "docstatus": 0,
+  "doctype": "Workflow Action",
+  "modified": "2025-12-31 18:59:28.080207",
+  "name": "t1gu82uarj",
+  "permitted_roles": [
+   {
+    "parent": "t1gu82uarj",
+    "parentfield": "permitted_roles",
+    "parenttype": "Workflow Action",
+    "role": "PR Creator"
+   }
+  ],
+  "reference_doctype": "Material Request",
+  "reference_name": "PR/25-26/000015",
+  "status": "Completed",
+  "user": null,
+  "workflow_state": "Draft"
+ },
+ {
+  "completed_by": "Administrator",
+  "completed_by_role": "HOD",
+  "docstatus": 0,
+  "doctype": "Workflow Action",
+  "modified": "2025-12-31 18:59:31.356926",
+  "name": "t2hn90vp94",
+  "permitted_roles": [
+   {
+    "parent": "t2hn90vp94",
+    "parentfield": "permitted_roles",
+    "parenttype": "Workflow Action",
+    "role": "HOD"
+   }
+  ],
+  "reference_doctype": "Material Request",
+  "reference_name": "PR/25-26/000015",
+  "status": "Completed",
+  "user": null,
+  "workflow_state": "Pending HOD Approval"
+ },
+ {
+  "completed_by": "Administrator",
+  "completed_by_role": "CFAO",
+  "docstatus": 0,
+  "doctype": "Workflow Action",
+  "modified": "2025-12-31 18:59:34.744053",
+  "name": "t3j6pfrdr8",
+  "permitted_roles": [
+   {
+    "parent": "t3j6pfrdr8",
+    "parentfield": "permitted_roles",
+    "parenttype": "Workflow Action",
+    "role": "CFAO"
+   }
+  ],
+  "reference_doctype": "Material Request",
+  "reference_name": "PR/25-26/000015",
+  "status": "Completed",
+  "user": null,
+  "workflow_state": "Pending CFAO Approval"
+ },
+ {
+  "completed_by": "Administrator",
+  "completed_by_role": "Procurement",
+  "docstatus": 0,
+  "doctype": "Workflow Action",
+  "modified": "2025-12-31 18:59:36.756460",
+  "name": "t471lrvepg",
+  "permitted_roles": [
+   {
+    "parent": "t471lrvepg",
+    "parentfield": "permitted_roles",
+    "parenttype": "Workflow Action",
+    "role": "Procurement"
+   }
+  ],
+  "reference_doctype": "Material Request",
+  "reference_name": "PR/25-26/000015",
+  "status": "Completed",
+  "user": null,
+  "workflow_state": "Pending Procurement"
+ },
+ {
+  "completed_by": "Administrator",
+  "completed_by_role": "PR Creator",
+  "docstatus": 0,
+  "doctype": "Workflow Action",
+  "modified": "2026-01-02 11:46:09.427868",
+  "name": "mkud83gda0",
+  "permitted_roles": [
+   {
+    "parent": "mkud83gda0",
+    "parentfield": "permitted_roles",
+    "parenttype": "Workflow Action",
+    "role": "PR Creator"
+   }
+  ],
+  "reference_doctype": "Material Request",
+  "reference_name": "PR/26-27/000016",
+  "status": "Completed",
+  "user": null,
+  "workflow_state": "Draft"
+ },
+ {
+  "completed_by": "Administrator",
+  "completed_by_role": "HOD",
+  "docstatus": 0,
+  "doctype": "Workflow Action",
+  "modified": "2026-01-02 12:02:54.103543",
+  "name": "0et99f40e4",
+  "permitted_roles": [
+   {
+    "parent": "0et99f40e4",
+    "parentfield": "permitted_roles",
+    "parenttype": "Workflow Action",
+    "role": "HOD"
+   }
+  ],
+  "reference_doctype": "Material Request",
+  "reference_name": "PR/26-27/000016",
+  "status": "Completed",
+  "user": null,
+  "workflow_state": "Pending HOD Approval"
+ },
+ {
+  "completed_by": "Administrator",
+  "completed_by_role": "CFAO",
+  "docstatus": 0,
+  "doctype": "Workflow Action",
+  "modified": "2026-01-02 12:07:36.941839",
+  "name": "379sg02u6q",
+  "permitted_roles": [
+   {
+    "parent": "379sg02u6q",
+    "parentfield": "permitted_roles",
+    "parenttype": "Workflow Action",
+    "role": "CFAO"
+   }
+  ],
+  "reference_doctype": "Material Request",
+  "reference_name": "PR/26-27/000016",
+  "status": "Completed",
+  "user": null,
+  "workflow_state": "Pending CFAO Approval"
+ },
+ {
+  "completed_by": "Administrator",
+  "completed_by_role": "Procurement",
+  "docstatus": 0,
+  "doctype": "Workflow Action",
+  "modified": "2026-01-02 12:07:42.033414",
+  "name": "38sbli8dqa",
+  "permitted_roles": [
+   {
+    "parent": "38sbli8dqa",
+    "parentfield": "permitted_roles",
+    "parenttype": "Workflow Action",
+    "role": "Procurement"
+   }
+  ],
+  "reference_doctype": "Material Request",
+  "reference_name": "PR/26-27/000016",
+  "status": "Completed",
+  "user": null,
+  "workflow_state": "Pending Procurement"
+ },
+ {
+  "completed_by": null,
+  "completed_by_role": null,
+  "docstatus": 0,
+  "doctype": "Workflow Action",
+  "modified": "2026-01-02 15:07:11.497412",
+  "name": "cebihveqfv",
+  "permitted_roles": [
+   {
+    "parent": "cebihveqfv",
+    "parentfield": "permitted_roles",
+    "parenttype": "Workflow Action",
+    "role": "PR Creator"
+   }
+  ],
+  "reference_doctype": "Material Request",
+  "reference_name": "PR/26-27/000017",
+  "status": "Open",
+  "user": null,
+  "workflow_state": "Draft"
+ },
+ {
+  "completed_by": "Administrator",
+  "completed_by_role": "HOD",
+  "docstatus": 0,
+  "doctype": "Workflow Action",
+  "modified": "2026-01-02 15:14:51.341337",
+  "name": "gu19tsmidu",
+  "permitted_roles": [
+   {
+    "parent": "gu19tsmidu",
+    "parentfield": "permitted_roles",
+    "parenttype": "Workflow Action",
+    "role": "HOD"
+   }
+  ],
+  "reference_doctype": "Material Request",
+  "reference_name": "PR/25-26/000006",
+  "status": "Completed",
+  "user": null,
+  "workflow_state": "Pending HOD Approval"
+ },
+ {
+  "completed_by": "Administrator",
+  "completed_by_role": "CFAO",
+  "docstatus": 0,
+  "doctype": "Workflow Action",
+  "modified": "2026-01-02 15:15:20.919178",
+  "name": "h796bgikg6",
+  "permitted_roles": [
+   {
+    "parent": "h796bgikg6",
+    "parentfield": "permitted_roles",
+    "parenttype": "Workflow Action",
+    "role": "CFAO"
+   }
+  ],
+  "reference_doctype": "Material Request",
+  "reference_name": "PR/25-26/000006",
+  "status": "Completed",
+  "user": null,
+  "workflow_state": "Pending CFAO Approval"
+ },
+ {
+  "completed_by": "Administrator",
+  "completed_by_role": "Procurement",
+  "docstatus": 0,
+  "doctype": "Workflow Action",
+  "modified": "2026-01-02 15:15:26.494899",
+  "name": "h911o5gddb",
+  "permitted_roles": [
+   {
+    "parent": "h911o5gddb",
+    "parentfield": "permitted_roles",
+    "parenttype": "Workflow Action",
+    "role": "Procurement"
+   }
+  ],
+  "reference_doctype": "Material Request",
+  "reference_name": "PR/25-26/000006",
+  "status": "Completed",
+  "user": null,
+  "workflow_state": "Pending Procurement"
+ },
+ {
+  "completed_by": "Administrator",
+  "completed_by_role": "PR Creator",
+  "docstatus": 0,
+  "doctype": "Workflow Action",
+  "modified": "2026-01-05 11:22:48.232224",
+  "name": "c728cnvo67",
+  "permitted_roles": [
+   {
+    "parent": "c728cnvo67",
+    "parentfield": "permitted_roles",
+    "parenttype": "Workflow Action",
+    "role": "PR Creator"
+   }
+  ],
+  "reference_doctype": "Material Request",
+  "reference_name": "PR/26-27/000018",
+  "status": "Completed",
+  "user": null,
+  "workflow_state": "Draft"
+ },
+ {
+  "completed_by": "Administrator",
+  "completed_by_role": "HOD",
+  "docstatus": 0,
+  "doctype": "Workflow Action",
+  "modified": "2026-01-05 11:22:54.843148",
+  "name": "c948d7h4ju",
+  "permitted_roles": [
+   {
+    "parent": "c948d7h4ju",
+    "parentfield": "permitted_roles",
+    "parenttype": "Workflow Action",
+    "role": "HOD"
+   }
+  ],
+  "reference_doctype": "Material Request",
+  "reference_name": "PR/26-27/000018",
+  "status": "Completed",
+  "user": null,
+  "workflow_state": "Pending HOD Approval"
+ },
+ {
+  "completed_by": "Administrator",
+  "completed_by_role": "CFAO",
+  "docstatus": 0,
+  "doctype": "Workflow Action",
+  "modified": "2026-01-05 11:22:57.297642",
+  "name": "c9tlkfc89f",
+  "permitted_roles": [
+   {
+    "parent": "c9tlkfc89f",
+    "parentfield": "permitted_roles",
+    "parenttype": "Workflow Action",
+    "role": "CFAO"
+   }
+  ],
+  "reference_doctype": "Material Request",
+  "reference_name": "PR/26-27/000018",
+  "status": "Completed",
+  "user": null,
+  "workflow_state": "Pending CFAO Approval"
+ },
+ {
+  "completed_by": "Administrator",
+  "completed_by_role": "Procurement",
+  "docstatus": 0,
+  "doctype": "Workflow Action",
+  "modified": "2026-01-05 11:22:59.384438",
+  "name": "cahqf0jrro",
+  "permitted_roles": [
+   {
+    "parent": "cahqf0jrro",
+    "parentfield": "permitted_roles",
+    "parenttype": "Workflow Action",
+    "role": "Procurement"
+   }
+  ],
+  "reference_doctype": "Material Request",
+  "reference_name": "PR/26-27/000018",
+  "status": "Completed",
+  "user": null,
+  "workflow_state": "Pending Procurement"
+ },
+ {
+  "completed_by": "Administrator",
+  "completed_by_role": "PR Creator",
+  "docstatus": 0,
+  "doctype": "Workflow Action",
+  "modified": "2026-01-05 11:23:35.000279",
+  "name": "clmjc5ir0u",
+  "permitted_roles": [
+   {
+    "parent": "clmjc5ir0u",
+    "parentfield": "permitted_roles",
+    "parenttype": "Workflow Action",
+    "role": "PR Creator"
+   }
+  ],
+  "reference_doctype": "Supplier Quotation",
+  "reference_name": "SAL-QTN-2026-14",
+  "status": "Completed",
+  "user": null,
+  "workflow_state": "Draft"
+ },
+ {
+  "completed_by": "Administrator",
+  "completed_by_role": "CFAO",
+  "docstatus": 0,
+  "doctype": "Workflow Action",
+  "modified": "2026-01-05 11:23:40.201785",
+  "name": "cnad3ho0i6",
+  "permitted_roles": [
+   {
+    "parent": "cnad3ho0i6",
+    "parentfield": "permitted_roles",
+    "parenttype": "Workflow Action",
+    "role": "CFAO"
+   }
+  ],
+  "reference_doctype": "Supplier Quotation",
+  "reference_name": "SAL-QTN-2026-14",
+  "status": "Completed",
+  "user": null,
+  "workflow_state": "Pending CFAO Approval"
+ },
+ {
+  "completed_by": "Administrator",
+  "completed_by_role": "Purchase User",
+  "docstatus": 0,
+  "doctype": "Workflow Action",
+  "modified": "2026-01-05 11:25:42.219625",
+  "name": "dte4gbsodt",
+  "permitted_roles": [
+   {
+    "parent": "dte4gbsodt",
+    "parentfield": "permitted_roles",
+    "parenttype": "Workflow Action",
+    "role": "Purchase User"
+   }
+  ],
+  "reference_doctype": "Purchase Order",
+  "reference_name": "PO/26-27/0013",
+  "status": "Completed",
+  "user": null,
+  "workflow_state": "Draft"
+ },
+ {
+  "completed_by": "Administrator",
+  "completed_by_role": "CFAO",
+  "docstatus": 0,
+  "doctype": "Workflow Action",
+  "modified": "2026-01-05 11:26:02.127949",
+  "name": "e3lbjf7cf8",
+  "permitted_roles": [
+   {
+    "parent": "e3lbjf7cf8",
+    "parentfield": "permitted_roles",
+    "parenttype": "Workflow Action",
+    "role": "CFAO"
+   }
+  ],
+  "reference_doctype": "Purchase Order",
+  "reference_name": "PO/26-27/0013",
+  "status": "Completed",
+  "user": null,
+  "workflow_state": "Pending CFAO Approval"
+ },
+ {
+  "completed_by": "Administrator",
+  "completed_by_role": "PR Creator",
+  "docstatus": 0,
+  "doctype": "Workflow Action",
+  "modified": "2026-01-05 11:40:53.855875",
+  "name": "mqafre98ek",
+  "permitted_roles": [
+   {
+    "parent": "mqafre98ek",
+    "parentfield": "permitted_roles",
+    "parenttype": "Workflow Action",
+    "role": "PR Creator"
+   }
+  ],
+  "reference_doctype": "Material Request",
+  "reference_name": "PR/26-27/000019",
+  "status": "Completed",
+  "user": null,
+  "workflow_state": "Draft"
+ },
+ {
+  "completed_by": "Administrator",
+  "completed_by_role": "HOD",
+  "docstatus": 0,
+  "doctype": "Workflow Action",
+  "modified": "2026-01-05 11:43:04.158721",
+  "name": "o31ihtegau",
+  "permitted_roles": [
+   {
+    "parent": "o31ihtegau",
+    "parentfield": "permitted_roles",
+    "parenttype": "Workflow Action",
+    "role": "HOD"
+   }
+  ],
+  "reference_doctype": "Material Request",
+  "reference_name": "PR/26-27/000019",
+  "status": "Completed",
+  "user": null,
+  "workflow_state": "Pending HOD Approval"
+ },
+ {
+  "completed_by": "Administrator",
+  "completed_by_role": "CFAO",
+  "docstatus": 0,
+  "doctype": "Workflow Action",
+  "modified": "2026-01-05 11:43:06.678973",
+  "name": "o3qp43hjee",
+  "permitted_roles": [
+   {
+    "parent": "o3qp43hjee",
+    "parentfield": "permitted_roles",
+    "parenttype": "Workflow Action",
+    "role": "CFAO"
+   }
+  ],
+  "reference_doctype": "Material Request",
+  "reference_name": "PR/26-27/000019",
+  "status": "Completed",
+  "user": null,
+  "workflow_state": "Pending CFAO Approval"
+ },
+ {
+  "completed_by": "Administrator",
+  "completed_by_role": "Procurement",
+  "docstatus": 0,
+  "doctype": "Workflow Action",
+  "modified": "2026-01-05 11:43:07.863515",
+  "name": "o46ggeoqpi",
+  "permitted_roles": [
+   {
+    "parent": "o46ggeoqpi",
+    "parentfield": "permitted_roles",
+    "parenttype": "Workflow Action",
+    "role": "Procurement"
+   }
+  ],
+  "reference_doctype": "Material Request",
+  "reference_name": "PR/26-27/000019",
+  "status": "Completed",
+  "user": null,
+  "workflow_state": "Pending Procurement"
+ },
+ {
+  "completed_by": "Administrator",
+  "completed_by_role": "PR Creator",
+  "docstatus": 0,
+  "doctype": "Workflow Action",
+  "modified": "2026-01-05 11:43:45.219059",
+  "name": "ofsdv27lmv",
+  "permitted_roles": [
+   {
+    "parent": "ofsdv27lmv",
+    "parentfield": "permitted_roles",
+    "parenttype": "Workflow Action",
+    "role": "PR Creator"
+   }
+  ],
+  "reference_doctype": "Supplier Quotation",
+  "reference_name": "SAL-QTN-2026-15",
+  "status": "Completed",
+  "user": null,
+  "workflow_state": "Draft"
+ },
+ {
+  "completed_by": null,
+  "completed_by_role": null,
+  "docstatus": 0,
+  "doctype": "Workflow Action",
+  "modified": "2026-01-05 11:44:43.987563",
+  "name": "p27jljhfih",
+  "permitted_roles": [
+   {
+    "parent": "p27jljhfih",
+    "parentfield": "permitted_roles",
+    "parenttype": "Workflow Action",
+    "role": "PR Creator"
+   }
+  ],
+  "reference_doctype": "Supplier Quotation",
+  "reference_name": "SAL-QTN-2026-16",
+  "status": "Open",
+  "user": null,
+  "workflow_state": "Draft"
+ },
+ {
+  "completed_by": "Administrator",
+  "completed_by_role": "PR Creator",
+  "docstatus": 0,
+  "doctype": "Workflow Action",
+  "modified": "2026-01-05 11:45:05.436395",
+  "name": "p8uist1cnf",
+  "permitted_roles": [
+   {
+    "parent": "p8uist1cnf",
+    "parentfield": "permitted_roles",
+    "parenttype": "Workflow Action",
+    "role": "PR Creator"
+   }
+  ],
+  "reference_doctype": "Supplier Quotation",
+  "reference_name": "SAL-QTN-2026-17",
+  "status": "Completed",
+  "user": null,
+  "workflow_state": "Draft"
+ },
+ {
+  "completed_by": "Administrator",
+  "completed_by_role": "CFAO",
+  "docstatus": 0,
+  "doctype": "Workflow Action",
+  "modified": "2026-01-05 11:45:15.407429",
+  "name": "pc2mdju0sh",
+  "permitted_roles": [
+   {
+    "parent": "pc2mdju0sh",
+    "parentfield": "permitted_roles",
+    "parenttype": "Workflow Action",
+    "role": "CFAO"
+   }
+  ],
+  "reference_doctype": "Supplier Quotation",
+  "reference_name": "SAL-QTN-2026-17",
+  "status": "Completed",
+  "user": null,
+  "workflow_state": "Pending CFAO Approval"
+ },
+ {
+  "completed_by": "Administrator",
+  "completed_by_role": "PR Creator",
+  "docstatus": 0,
+  "doctype": "Workflow Action",
+  "modified": "2026-01-05 12:01:47.300633",
+  "name": "321hhloump",
+  "permitted_roles": [
+   {
+    "parent": "321hhloump",
+    "parentfield": "permitted_roles",
+    "parenttype": "Workflow Action",
+    "role": "PR Creator"
+   }
+  ],
+  "reference_doctype": "Material Request",
+  "reference_name": "PR/26-27/000020",
+  "status": "Completed",
+  "user": null,
+  "workflow_state": "Draft"
+ },
+ {
+  "completed_by": "Administrator",
+  "completed_by_role": "CFAO",
+  "docstatus": 0,
+  "doctype": "Workflow Action",
+  "modified": "2026-01-05 12:41:08.553094",
+  "name": "q3ts58gvep",
+  "permitted_roles": [
+   {
+    "parent": "q3ts58gvep",
+    "parentfield": "permitted_roles",
+    "parenttype": "Workflow Action",
+    "role": "CFAO"
+   }
+  ],
+  "reference_doctype": "Supplier Quotation",
+  "reference_name": "SAL-QTN-2026-15",
+  "status": "Completed",
+  "user": null,
+  "workflow_state": "Pending CFAO Approval"
+ },
+ {
+  "completed_by": "Administrator",
+  "completed_by_role": "HOD",
+  "docstatus": 0,
+  "doctype": "Workflow Action",
+  "modified": "2026-01-05 12:43:25.348886",
+  "name": "relpiss0pc",
+  "permitted_roles": [
+   {
+    "parent": "relpiss0pc",
+    "parentfield": "permitted_roles",
+    "parenttype": "Workflow Action",
+    "role": "HOD"
+   }
+  ],
+  "reference_doctype": "Material Request",
+  "reference_name": "PR/26-27/000020",
+  "status": "Completed",
+  "user": null,
+  "workflow_state": "Pending HOD Approval"
+ },
+ {
+  "completed_by": "Administrator",
+  "completed_by_role": "CFAO",
+  "docstatus": 0,
+  "doctype": "Workflow Action",
+  "modified": "2026-01-05 12:43:28.066359",
+  "name": "rfgcc3ldoe",
+  "permitted_roles": [
+   {
+    "parent": "rfgcc3ldoe",
+    "parentfield": "permitted_roles",
+    "parenttype": "Workflow Action",
+    "role": "CFAO"
+   }
+  ],
+  "reference_doctype": "Material Request",
+  "reference_name": "PR/26-27/000020",
+  "status": "Completed",
+  "user": null,
+  "workflow_state": "Pending CFAO Approval"
+ },
+ {
+  "completed_by": "Administrator",
+  "completed_by_role": "Procurement",
+  "docstatus": 0,
+  "doctype": "Workflow Action",
+  "modified": "2026-01-05 12:43:30.349547",
+  "name": "rg71mm5nq4",
+  "permitted_roles": [
+   {
+    "parent": "rg71mm5nq4",
+    "parentfield": "permitted_roles",
+    "parenttype": "Workflow Action",
+    "role": "Procurement"
+   }
+  ],
+  "reference_doctype": "Material Request",
+  "reference_name": "PR/26-27/000020",
+  "status": "Completed",
+  "user": null,
+  "workflow_state": "Pending Procurement"
+ },
+ {
+  "completed_by": null,
+  "completed_by_role": null,
+  "docstatus": 0,
+  "doctype": "Workflow Action",
+  "modified": "2026-01-05 17:44:16.928798",
+  "name": "bnpog3rva3",
+  "permitted_roles": [
+   {
+    "parent": "bnpog3rva3",
+    "parentfield": "permitted_roles",
+    "parenttype": "Workflow Action",
+    "role": "PR Creator"
+   }
+  ],
+  "reference_doctype": "Supplier Quotation",
+  "reference_name": "PUR-SQTN-2026-00001",
+  "status": "Open",
+  "user": null,
+  "workflow_state": "Draft"
+ },
+ {
+  "completed_by": null,
+  "completed_by_role": null,
+  "docstatus": 0,
+  "doctype": "Workflow Action",
+  "modified": "2026-01-05 18:04:49.064536",
+  "name": "noqcl8krhn",
+  "permitted_roles": [
+   {
+    "parent": "noqcl8krhn",
+    "parentfield": "permitted_roles",
+    "parenttype": "Workflow Action",
+    "role": "PR Creator"
+   }
+  ],
+  "reference_doctype": "Supplier Quotation",
+  "reference_name": "PUR-SQTN-2026-00002",
+  "status": "Open",
+  "user": null,
+  "workflow_state": "Draft"
+ },
+ {
+  "completed_by": "Administrator",
+  "completed_by_role": "PR Creator",
+  "docstatus": 0,
+  "doctype": "Workflow Action",
+  "modified": "2026-01-07 11:33:25.289017",
+  "name": "9u45aum739",
+  "permitted_roles": [
+   {
+    "parent": "9u45aum739",
+    "parentfield": "permitted_roles",
+    "parenttype": "Workflow Action",
+    "role": "PR Creator"
+   }
+  ],
+  "reference_doctype": "Material Request",
+  "reference_name": "PR/2025-2026/000017",
+  "status": "Completed",
+  "user": null,
+  "workflow_state": "Draft"
+ },
+ {
+  "completed_by": "Administrator",
+  "completed_by_role": "HOD",
+  "docstatus": 0,
+  "doctype": "Workflow Action",
+  "modified": "2026-01-07 11:33:34.763827",
+  "name": "a136r0rth4",
+  "permitted_roles": [
+   {
+    "parent": "a136r0rth4",
+    "parentfield": "permitted_roles",
+    "parenttype": "Workflow Action",
+    "role": "HOD"
+   }
+  ],
+  "reference_doctype": "Material Request",
+  "reference_name": "PR/2025-2026/000017",
+  "status": "Completed",
+  "user": null,
+  "workflow_state": "Pending HOD Approval"
+ },
+ {
+  "completed_by": "Administrator",
+  "completed_by_role": "CFAO",
+  "docstatus": 0,
+  "doctype": "Workflow Action",
+  "modified": "2026-01-07 11:33:37.087598",
+  "name": "a1rctru23d",
+  "permitted_roles": [
+   {
+    "parent": "a1rctru23d",
+    "parentfield": "permitted_roles",
+    "parenttype": "Workflow Action",
+    "role": "CFAO"
+   }
+  ],
+  "reference_doctype": "Material Request",
+  "reference_name": "PR/2025-2026/000017",
+  "status": "Completed",
+  "user": null,
+  "workflow_state": "Pending CFAO Approval"
+ },
+ {
+  "completed_by": "Administrator",
+  "completed_by_role": "Procurement",
+  "docstatus": 0,
+  "doctype": "Workflow Action",
+  "modified": "2026-01-07 11:33:39.861110",
+  "name": "a2m94npngs",
+  "permitted_roles": [
+   {
+    "parent": "a2m94npngs",
+    "parentfield": "permitted_roles",
+    "parenttype": "Workflow Action",
+    "role": "Procurement"
+   }
+  ],
+  "reference_doctype": "Material Request",
+  "reference_name": "PR/2025-2026/000017",
+  "status": "Completed",
+  "user": null,
+  "workflow_state": "Pending Procurement"
+ },
+ {
+  "completed_by": null,
+  "completed_by_role": null,
+  "docstatus": 0,
+  "doctype": "Workflow Action",
+  "modified": "2026-01-07 11:33:41.213147",
+  "name": "a34o7vcctg",
+  "permitted_roles": [
+   {
+    "parent": "a34o7vcctg",
+    "parentfield": "permitted_roles",
+    "parenttype": "Workflow Action",
+    "role": "PR Creator"
+   }
+  ],
+  "reference_doctype": "Material Request",
+  "reference_name": "PR/2025-2026/000017",
+  "status": "Open",
+  "user": null,
+  "workflow_state": "Rejected"
+ },
+ {
+  "completed_by": "Administrator",
+  "completed_by_role": "PR Creator",
+  "docstatus": 0,
+  "doctype": "Workflow Action",
+  "modified": "2026-01-07 11:37:34.761548",
+  "name": "cc3t27j83i",
+  "permitted_roles": [
+   {
+    "parent": "cc3t27j83i",
+    "parentfield": "permitted_roles",
+    "parenttype": "Workflow Action",
+    "role": "PR Creator"
+   }
+  ],
+  "reference_doctype": "Supplier Quotation",
+  "reference_name": "SAL-QTN-2026-00001",
+  "status": "Completed",
+  "user": null,
+  "workflow_state": "Draft"
+ },
+ {
+  "completed_by": "Administrator",
+  "completed_by_role": "CFAO",
+  "docstatus": 0,
+  "doctype": "Workflow Action",
+  "modified": "2026-01-07 11:37:36.930926",
+  "name": "ccp1ef8evc",
+  "permitted_roles": [
+   {
+    "parent": "ccp1ef8evc",
+    "parentfield": "permitted_roles",
+    "parenttype": "Workflow Action",
+    "role": "CFAO"
+   }
+  ],
+  "reference_doctype": "Supplier Quotation",
+  "reference_name": "SAL-QTN-2026-00001",
+  "status": "Completed",
+  "user": null,
+  "workflow_state": "Pending CFAO Approval"
+ },
+ {
+  "completed_by": "Administrator",
+  "completed_by_role": "Purchase User",
+  "docstatus": 0,
+  "doctype": "Workflow Action",
+  "modified": "2026-01-07 11:37:52.064779",
+  "name": "chgqjv270n",
+  "permitted_roles": [
+   {
+    "parent": "chgqjv270n",
+    "parentfield": "permitted_roles",
+    "parenttype": "Workflow Action",
+    "role": "Purchase User"
+   }
+  ],
+  "reference_doctype": "Purchase Order",
+  "reference_name": "PO/2025-2026/0013",
+  "status": "Completed",
+  "user": null,
+  "workflow_state": "Draft"
+ },
+ {
+  "completed_by": "Administrator",
+  "completed_by_role": "CFAO",
+  "docstatus": 0,
+  "doctype": "Workflow Action",
+  "modified": "2026-01-07 11:37:57.683499",
+  "name": "cj8q79bm0l",
+  "permitted_roles": [
+   {
+    "parent": "cj8q79bm0l",
+    "parentfield": "permitted_roles",
+    "parenttype": "Workflow Action",
+    "role": "CFAO"
+   }
+  ],
+  "reference_doctype": "Purchase Order",
+  "reference_name": "PO/2025-2026/0013",
+  "status": "Completed",
+  "user": null,
+  "workflow_state": "Pending CFAO Approval"
+ },
+ {
+  "completed_by": "Administrator",
+  "completed_by_role": "PR Creator",
+  "docstatus": 0,
+  "doctype": "Workflow Action",
+  "modified": "2026-01-07 11:46:43.561365",
+  "name": "hnjfm5k1qs",
+  "permitted_roles": [
+   {
+    "parent": "hnjfm5k1qs",
+    "parentfield": "permitted_roles",
+    "parenttype": "Workflow Action",
+    "role": "PR Creator"
+   }
+  ],
+  "reference_doctype": "Material Request",
+  "reference_name": "PR/2025-2026/000018",
+  "status": "Completed",
+  "user": null,
+  "workflow_state": "Draft"
+ },
+ {
+  "completed_by": "Administrator",
+  "completed_by_role": "HOD",
+  "docstatus": 0,
+  "doctype": "Workflow Action",
+  "modified": "2026-01-07 11:46:45.495147",
+  "name": "ho7h5vd5na",
+  "permitted_roles": [
+   {
+    "parent": "ho7h5vd5na",
+    "parentfield": "permitted_roles",
+    "parenttype": "Workflow Action",
+    "role": "HOD"
+   }
+  ],
+  "reference_doctype": "Material Request",
+  "reference_name": "PR/2025-2026/000018",
+  "status": "Completed",
+  "user": null,
+  "workflow_state": "Pending HOD Approval"
+ },
+ {
+  "completed_by": "Administrator",
+  "completed_by_role": "CFAO",
+  "docstatus": 0,
+  "doctype": "Workflow Action",
+  "modified": "2026-01-07 11:46:47.378535",
+  "name": "hop6otljne",
+  "permitted_roles": [
+   {
+    "parent": "hop6otljne",
+    "parentfield": "permitted_roles",
+    "parenttype": "Workflow Action",
+    "role": "CFAO"
+   }
+  ],
+  "reference_doctype": "Material Request",
+  "reference_name": "PR/2025-2026/000018",
+  "status": "Completed",
+  "user": null,
+  "workflow_state": "Pending CFAO Approval"
+ },
+ {
+  "completed_by": "Administrator",
+  "completed_by_role": "Procurement",
+  "docstatus": 0,
+  "doctype": "Workflow Action",
+  "modified": "2026-01-07 11:46:49.440048",
+  "name": "hpe8bce259",
+  "permitted_roles": [
+   {
+    "parent": "hpe8bce259",
+    "parentfield": "permitted_roles",
+    "parenttype": "Workflow Action",
+    "role": "Procurement"
+   }
+  ],
+  "reference_doctype": "Material Request",
+  "reference_name": "PR/2025-2026/000018",
+  "status": "Completed",
+  "user": null,
+  "workflow_state": "Pending Procurement"
+ },
+ {
+  "completed_by": "Administrator",
+  "completed_by_role": "PR Creator",
+  "docstatus": 0,
+  "doctype": "Workflow Action",
+  "modified": "2026-01-07 11:47:13.877793",
+  "name": "i12i1lrcp6",
+  "permitted_roles": [
+   {
+    "parent": "i12i1lrcp6",
+    "parentfield": "permitted_roles",
+    "parenttype": "Workflow Action",
+    "role": "PR Creator"
+   }
+  ],
+  "reference_doctype": "Supplier Quotation",
+  "reference_name": "SAL-QTN-2026-00002",
+  "status": "Completed",
+  "user": null,
+  "workflow_state": "Draft"
+ },
+ {
+  "completed_by": "Administrator",
+  "completed_by_role": "CFAO",
+  "docstatus": 0,
+  "doctype": "Workflow Action",
+  "modified": "2026-01-07 11:47:17.212876",
+  "name": "i24j236pi7",
+  "permitted_roles": [
+   {
+    "parent": "i24j236pi7",
+    "parentfield": "permitted_roles",
+    "parenttype": "Workflow Action",
+    "role": "CFAO"
+   }
+  ],
+  "reference_doctype": "Supplier Quotation",
+  "reference_name": "SAL-QTN-2026-00002",
+  "status": "Completed",
+  "user": null,
+  "workflow_state": "Pending CFAO Approval"
+ },
+ {
+  "completed_by": null,
+  "completed_by_role": null,
+  "docstatus": 0,
+  "doctype": "Workflow Action",
+  "modified": "2026-01-08 11:51:22.429306",
+  "name": "06om8ub2q6",
+  "permitted_roles": [
+   {
+    "parent": "06om8ub2q6",
+    "parentfield": "permitted_roles",
+    "parenttype": "Workflow Action",
+    "role": "Purchase User"
+   }
+  ],
+  "reference_doctype": "Purchase Order",
+  "reference_name": "PO/2025-2026/0014",
+  "status": "Open",
+  "user": null,
+  "workflow_state": "Draft"
+ },
+ {
+  "completed_by": "Administrator",
+  "completed_by_role": "PR Creator",
+  "docstatus": 0,
+  "doctype": "Workflow Action",
+  "modified": "2026-01-08 18:16:11.332940",
+  "name": "1m1a2ssuaf",
+  "permitted_roles": [
+   {
+    "parent": "1m1a2ssuaf",
+    "parentfield": "permitted_roles",
+    "parenttype": "Workflow Action",
+    "role": "PR Creator"
+   }
+  ],
+  "reference_doctype": "Material Request",
+  "reference_name": "PR/2025-2026/000026",
+  "status": "Completed",
+  "user": null,
+  "workflow_state": "Draft"
+ },
+ {
+  "completed_by": "Administrator",
+  "completed_by_role": "HOD",
+  "docstatus": 0,
+  "doctype": "Workflow Action",
+  "modified": "2026-01-08 18:16:18.432641",
+  "name": "1o8edvl3b9",
+  "permitted_roles": [
+   {
+    "parent": "1o8edvl3b9",
+    "parentfield": "permitted_roles",
+    "parenttype": "Workflow Action",
+    "role": "HOD"
+   }
+  ],
+  "reference_doctype": "Material Request",
+  "reference_name": "PR/2025-2026/000026",
+  "status": "Completed",
+  "user": null,
+  "workflow_state": "Pending HOD Approval"
+ },
+ {
+  "completed_by": null,
+  "completed_by_role": null,
+  "docstatus": 0,
+  "doctype": "Workflow Action",
+  "modified": "2026-01-08 18:16:40.260660",
+  "name": "1v2ahdi7oc",
+  "permitted_roles": [
+   {
+    "parent": "1v2ahdi7oc",
+    "parentfield": "permitted_roles",
+    "parenttype": "Workflow Action",
+    "role": "CFAO"
+   }
+  ],
+  "reference_doctype": "Material Request",
+  "reference_name": "PR/2025-2026/000026",
+  "status": "Open",
+  "user": null,
+  "workflow_state": "Pending CFAO Approval"
+ },
+ {
+  "completed_by": null,
+  "completed_by_role": null,
+  "docstatus": 0,
+  "doctype": "Workflow Action",
+  "modified": "2026-01-08 18:19:36.801012",
+  "name": "3m8g80velq",
+  "permitted_roles": [
+   {
+    "parent": "3m8g80velq",
+    "parentfield": "permitted_roles",
+    "parenttype": "Workflow Action",
+    "role": "PR Creator"
+   }
+  ],
+  "reference_doctype": "Material Request",
+  "reference_name": "PR/2025-2026/000028",
+  "status": "Open",
+  "user": null,
+  "workflow_state": "Draft"
+ },
+ {
+  "completed_by": "Administrator",
+  "completed_by_role": "PR Creator",
+  "docstatus": 0,
+  "doctype": "Workflow Action",
+  "modified": "2026-01-17 10:36:44.797585",
+  "name": "u7grh86cbi",
+  "permitted_roles": [
+   {
+    "parent": "u7grh86cbi",
+    "parentfield": "permitted_roles",
+    "parenttype": "Workflow Action",
+    "role": "PR Creator"
+   }
+  ],
+  "reference_doctype": "Material Request",
+  "reference_name": "PR/26-27/000030",
+  "status": "Completed",
+  "user": null,
+  "workflow_state": "Draft"
+ },
+ {
+  "completed_by": "Administrator",
+  "completed_by_role": "HOD",
+  "docstatus": 0,
+  "doctype": "Workflow Action",
+  "modified": "2026-01-17 10:36:48.506311",
+  "name": "u8lbva6h8q",
+  "permitted_roles": [
+   {
+    "parent": "u8lbva6h8q",
+    "parentfield": "permitted_roles",
+    "parenttype": "Workflow Action",
+    "role": "HOD"
+   }
+  ],
+  "reference_doctype": "Material Request",
+  "reference_name": "PR/26-27/000030",
+  "status": "Completed",
+  "user": null,
+  "workflow_state": "Pending HOD Approval"
+ },
+ {
+  "completed_by": "Administrator",
+  "completed_by_role": "CFAO",
+  "docstatus": 0,
+  "doctype": "Workflow Action",
+  "modified": "2026-01-17 10:36:51.332610",
+  "name": "u9h4qovna9",
+  "permitted_roles": [
+   {
+    "parent": "u9h4qovna9",
+    "parentfield": "permitted_roles",
+    "parenttype": "Workflow Action",
+    "role": "CFAO"
+   }
+  ],
+  "reference_doctype": "Material Request",
+  "reference_name": "PR/26-27/000030",
+  "status": "Completed",
+  "user": null,
+  "workflow_state": "Pending CFAO Approval"
+ },
+ {
+  "completed_by": "Administrator",
+  "completed_by_role": "Purchase User",
+  "docstatus": 0,
+  "doctype": "Workflow Action",
+  "modified": "2026-01-17 10:37:29.477117",
+  "name": "ulepqhj3ir",
+  "permitted_roles": [
+   {
+    "parent": "ulepqhj3ir",
+    "parentfield": "permitted_roles",
+    "parenttype": "Workflow Action",
+    "role": "Purchase User"
+   }
+  ],
+  "reference_doctype": "Purchase Order",
+  "reference_name": "PO/26-27/0017",
+  "status": "Completed",
+  "user": null,
+  "workflow_state": "Draft"
+ },
+ {
+  "completed_by": "Administrator",
+  "completed_by_role": "CFAO",
+  "docstatus": 0,
+  "doctype": "Workflow Action",
+  "modified": "2026-01-17 10:37:33.297685",
+  "name": "uml8176ad2",
+  "permitted_roles": [
+   {
+    "parent": "uml8176ad2",
+    "parentfield": "permitted_roles",
+    "parenttype": "Workflow Action",
+    "role": "CFAO"
+   }
+  ],
+  "reference_doctype": "Purchase Order",
+  "reference_name": "PO/26-27/0017",
+  "status": "Completed",
+  "user": null,
+  "workflow_state": "Pending CFAO Approval"
+ },
+ {
+  "completed_by": "Administrator",
+  "completed_by_role": "Purchase User",
+  "docstatus": 0,
+  "doctype": "Workflow Action",
+  "modified": "2026-01-01 13:28:49.512005",
+  "name": "71vi8ss5kl",
+  "permitted_roles": [
+   {
+    "parent": "71vi8ss5kl",
+    "parentfield": "permitted_roles",
+    "parenttype": "Workflow Action",
+    "role": "Purchase User"
+   },
+   {
+    "parent": "71vi8ss5kl",
+    "parentfield": "permitted_roles",
+    "parenttype": "Workflow Action",
+    "role": "Purchase User"
+   },
+   {
+    "parent": "71vi8ss5kl",
+    "parentfield": "permitted_roles",
+    "parenttype": "Workflow Action",
+    "role": "Purchase User"
+   }
+  ],
+  "reference_doctype": "Purchase Order",
+  "reference_name": "PO/2025-2026/0017",
+  "status": "Completed",
+  "user": null,
+  "workflow_state": "Draft"
+ },
+ {
+  "completed_by": "Administrator",
+  "completed_by_role": "CFAO",
+  "docstatus": 0,
+  "doctype": "Workflow Action",
+  "modified": "2026-01-01 13:28:51.281848",
+  "name": "72ga26iavq",
+  "permitted_roles": [
+   {
+    "parent": "72ga26iavq",
+    "parentfield": "permitted_roles",
+    "parenttype": "Workflow Action",
+    "role": "CFAO"
+   },
+   {
+    "parent": "72ga26iavq",
+    "parentfield": "permitted_roles",
+    "parenttype": "Workflow Action",
+    "role": "CFAO"
+   },
+   {
+    "parent": "72ga26iavq",
+    "parentfield": "permitted_roles",
+    "parenttype": "Workflow Action",
+    "role": "CFAO"
+   }
+  ],
+  "reference_doctype": "Purchase Order",
+  "reference_name": "PO/2025-2026/0017",
+  "status": "Completed",
+  "user": null,
+  "workflow_state": "Pending CFAO Approval"
+ },
+ {
+  "completed_by": "Administrator",
+  "completed_by_role": "Purchase User",
+  "docstatus": 0,
+  "doctype": "Workflow Action",
+  "modified": "2026-01-17 16:25:35.645970",
+  "name": "akcs40eese",
+  "permitted_roles": [
+   {
+    "parent": "akcs40eese",
+    "parentfield": "permitted_roles",
+    "parenttype": "Workflow Action",
+    "role": "Purchase User"
+   }
+  ],
+  "reference_doctype": "Purchase Order",
+  "reference_name": "PO/26-27/0018",
+  "status": "Completed",
+  "user": null,
+  "workflow_state": "Draft"
+ },
+ {
+  "completed_by": "Administrator",
+  "completed_by_role": "CFAO",
+  "docstatus": 0,
+  "doctype": "Workflow Action",
+  "modified": "2026-01-17 16:26:22.529258",
+  "name": "b316gsm2o0",
+  "permitted_roles": [
+   {
+    "parent": "b316gsm2o0",
+    "parentfield": "permitted_roles",
+    "parenttype": "Workflow Action",
+    "role": "CFAO"
+   }
+  ],
+  "reference_doctype": "Purchase Order",
+  "reference_name": "PO/26-27/0018",
+  "status": "Completed",
+  "user": null,
+  "workflow_state": "Pending CFAO Approval"
+ },
+ {
+  "completed_by": "Administrator",
+  "completed_by_role": "Purchase User",
+  "docstatus": 0,
+  "doctype": "Workflow Action",
+  "modified": "2026-01-17 20:41:56.294934",
+  "name": "0qrrqts3tq",
+  "permitted_roles": [
+   {
+    "parent": "0qrrqts3tq",
+    "parentfield": "permitted_roles",
+    "parenttype": "Workflow Action",
+    "role": "Purchase User"
+   }
+  ],
+  "reference_doctype": "Purchase Order",
+  "reference_name": "PO/26-27/0019",
+  "status": "Completed",
+  "user": null,
+  "workflow_state": "Draft"
+ },
+ {
+  "completed_by": "Administrator",
+  "completed_by_role": "PR Creator",
+  "docstatus": 0,
+  "doctype": "Workflow Action",
+  "modified": "2026-01-15 16:16:25.787353",
+  "name": "doh7rdcpvu",
+  "permitted_roles": [
+   {
+    "parent": "doh7rdcpvu",
+    "parentfield": "permitted_roles",
+    "parenttype": "Workflow Action",
+    "role": "PR Creator"
+   }
+  ],
+  "reference_doctype": "Material Request",
+  "reference_name": "PR/2025-2026/000030",
+  "status": "Completed",
+  "user": null,
+  "workflow_state": "Draft"
+ },
+ {
+  "completed_by": "Administrator",
+  "completed_by_role": "HOD",
+  "docstatus": 0,
+  "doctype": "Workflow Action",
+  "modified": "2026-01-15 16:16:28.397559",
+  "name": "dpcirirkpe",
+  "permitted_roles": [
+   {
+    "parent": "dpcirirkpe",
+    "parentfield": "permitted_roles",
+    "parenttype": "Workflow Action",
+    "role": "HOD"
+   }
+  ],
+  "reference_doctype": "Material Request",
+  "reference_name": "PR/2025-2026/000030",
+  "status": "Completed",
+  "user": null,
+  "workflow_state": "Pending HOD Approval"
+ },
+ {
+  "completed_by": "Administrator",
+  "completed_by_role": "CFAO",
+  "docstatus": 0,
+  "doctype": "Workflow Action",
+  "modified": "2026-01-15 16:16:30.250119",
+  "name": "dpuaftdd7q",
+  "permitted_roles": [
+   {
+    "parent": "dpuaftdd7q",
+    "parentfield": "permitted_roles",
+    "parenttype": "Workflow Action",
+    "role": "CFAO"
+   }
+  ],
+  "reference_doctype": "Material Request",
+  "reference_name": "PR/2025-2026/000030",
+  "status": "Completed",
+  "user": null,
+  "workflow_state": "Pending CFAO Approval"
+ },
+ {
+  "completed_by": "Administrator",
+  "completed_by_role": "PR Creator",
+  "docstatus": 0,
+  "doctype": "Workflow Action",
+  "modified": "2025-12-29 11:37:29.766105",
+  "name": "2ihgakt7m2",
+  "permitted_roles": [
+   {
+    "parent": "2ihgakt7m2",
+    "parentfield": "permitted_roles",
+    "parenttype": "Workflow Action",
+    "role": "PR Creator"
+   },
+   {
+    "parent": "2ihgakt7m2",
+    "parentfield": "permitted_roles",
+    "parenttype": "Workflow Action",
+    "role": "PR Creator"
+   }
+  ],
+  "reference_doctype": "Material Request",
+  "reference_name": "PR/2025-2026/000008",
+  "status": "Completed",
+  "user": null,
+  "workflow_state": "Draft"
+ },
+ {
+  "completed_by": "Administrator",
+  "completed_by_role": "HOD",
+  "docstatus": 0,
+  "doctype": "Workflow Action",
+  "modified": "2025-12-29 11:38:46.891448",
+  "name": "3ak4m7qtla",
+  "permitted_roles": [
+   {
+    "parent": "3ak4m7qtla",
+    "parentfield": "permitted_roles",
+    "parenttype": "Workflow Action",
+    "role": "HOD"
+   },
+   {
+    "parent": "3ak4m7qtla",
+    "parentfield": "permitted_roles",
+    "parenttype": "Workflow Action",
+    "role": "HOD"
+   }
+  ],
+  "reference_doctype": "Material Request",
+  "reference_name": "PR/2025-2026/000008",
+  "status": "Completed",
+  "user": null,
+  "workflow_state": "Pending HOD Approval"
+ },
+ {
+  "completed_by": "Administrator",
+  "completed_by_role": "CFAO",
+  "docstatus": 0,
+  "doctype": "Workflow Action",
+  "modified": "2025-12-29 11:38:48.677393",
+  "name": "3b6929atku",
+  "permitted_roles": [
+   {
+    "parent": "3b6929atku",
+    "parentfield": "permitted_roles",
+    "parenttype": "Workflow Action",
+    "role": "CFAO"
+   },
+   {
+    "parent": "3b6929atku",
+    "parentfield": "permitted_roles",
+    "parenttype": "Workflow Action",
+    "role": "CFAO"
+   }
+  ],
+  "reference_doctype": "Material Request",
+  "reference_name": "PR/2025-2026/000008",
+  "status": "Completed",
+  "user": null,
+  "workflow_state": "Pending CFAO Approval"
+ },
+ {
+  "completed_by": "Administrator",
+  "completed_by_role": "Procurement",
+  "docstatus": 0,
+  "doctype": "Workflow Action",
+  "modified": "2025-12-29 11:38:50.824123",
+  "name": "3bsve4dgu5",
+  "permitted_roles": [
+   {
+    "parent": "3bsve4dgu5",
+    "parentfield": "permitted_roles",
+    "parenttype": "Workflow Action",
+    "role": "Procurement"
+   },
+   {
+    "parent": "3bsve4dgu5",
+    "parentfield": "permitted_roles",
+    "parenttype": "Workflow Action",
+    "role": "Procurement"
+   }
+  ],
+  "reference_doctype": "Material Request",
+  "reference_name": "PR/2025-2026/000008",
+  "status": "Completed",
+  "user": null,
+  "workflow_state": "Pending Procurement"
+ },
+ {
+  "completed_by": "Administrator",
+  "completed_by_role": "CFAO",
+  "docstatus": 0,
+  "doctype": "Workflow Action",
+  "modified": "2025-12-29 11:39:13.754052",
+  "name": "3j1h3g1eov",
+  "permitted_roles": [
+   {
+    "parent": "3j1h3g1eov",
+    "parentfield": "permitted_roles",
+    "parenttype": "Workflow Action",
+    "role": "CFAO"
+   },
+   {
+    "parent": "3j1h3g1eov",
+    "parentfield": "permitted_roles",
+    "parenttype": "Workflow Action",
+    "role": "CFAO"
+   }
+  ],
+  "reference_doctype": "Purchase Order",
+  "reference_name": "PO/2025-2026/0011",
+  "status": "Completed",
+  "user": null,
+  "workflow_state": "Pending CFAO Approval"
+ },
+ {
+  "completed_by": "Administrator",
+  "completed_by_role": "Purchase User",
+  "docstatus": 0,
+  "doctype": "Workflow Action",
+  "modified": "2025-12-29 11:39:14.236876",
+  "name": "3j64ubfbp3",
+  "permitted_roles": [
+   {
+    "parent": "3j64ubfbp3",
+    "parentfield": "permitted_roles",
+    "parenttype": "Workflow Action",
+    "role": "Purchase User"
+   },
+   {
+    "parent": "3j64ubfbp3",
+    "parentfield": "permitted_roles",
+    "parenttype": "Workflow Action",
+    "role": "Purchase User"
+   }
+  ],
+  "reference_doctype": "Purchase Order",
+  "reference_name": "PO/2025-2026/0011",
+  "status": "Completed",
+  "user": null,
+  "workflow_state": "Draft"
+ },
+ {
+  "completed_by": "Administrator",
+  "completed_by_role": "PR Creator",
+  "docstatus": 0,
+  "doctype": "Workflow Action",
+  "modified": "2026-01-01 13:21:58.226354",
+  "name": "31e52d225r",
+  "permitted_roles": [
+   {
+    "parent": "31e52d225r",
+    "parentfield": "permitted_roles",
+    "parenttype": "Workflow Action",
+    "role": "PR Creator"
+   },
+   {
+    "parent": "31e52d225r",
+    "parentfield": "permitted_roles",
+    "parenttype": "Workflow Action",
+    "role": "PR Creator"
+   }
+  ],
+  "reference_doctype": "Material Request",
+  "reference_name": "PR/2025-2026/000015",
+  "status": "Completed",
+  "user": null,
+  "workflow_state": "Draft"
+ },
+ {
+  "completed_by": "Administrator",
+  "completed_by_role": "HOD",
+  "docstatus": 0,
+  "doctype": "Workflow Action",
+  "modified": "2026-01-01 13:22:04.314626",
+  "name": "33bq4jup8c",
+  "permitted_roles": [
+   {
+    "parent": "33bq4jup8c",
+    "parentfield": "permitted_roles",
+    "parenttype": "Workflow Action",
+    "role": "HOD"
+   },
+   {
+    "parent": "33bq4jup8c",
+    "parentfield": "permitted_roles",
+    "parenttype": "Workflow Action",
+    "role": "HOD"
+   }
+  ],
+  "reference_doctype": "Material Request",
+  "reference_name": "PR/2025-2026/000015",
+  "status": "Completed",
+  "user": null,
+  "workflow_state": "Pending HOD Approval"
+ },
+ {
+  "completed_by": "Administrator",
+  "completed_by_role": "CFAO",
+  "docstatus": 0,
+  "doctype": "Workflow Action",
+  "modified": "2026-01-01 13:22:06.222163",
+  "name": "33u2aqlsne",
+  "permitted_roles": [
+   {
+    "parent": "33u2aqlsne",
+    "parentfield": "permitted_roles",
+    "parenttype": "Workflow Action",
+    "role": "CFAO"
+   },
+   {
+    "parent": "33u2aqlsne",
+    "parentfield": "permitted_roles",
+    "parenttype": "Workflow Action",
+    "role": "CFAO"
+   }
+  ],
+  "reference_doctype": "Material Request",
+  "reference_name": "PR/2025-2026/000015",
+  "status": "Completed",
+  "user": null,
+  "workflow_state": "Pending CFAO Approval"
+ },
+ {
+  "completed_by": "Administrator",
+  "completed_by_role": "Procurement",
+  "docstatus": 0,
+  "doctype": "Workflow Action",
+  "modified": "2026-01-01 13:22:07.443890",
+  "name": "34a0gv1aij",
+  "permitted_roles": [
+   {
+    "parent": "34a0gv1aij",
+    "parentfield": "permitted_roles",
+    "parenttype": "Workflow Action",
+    "role": "Procurement"
+   },
+   {
+    "parent": "34a0gv1aij",
+    "parentfield": "permitted_roles",
+    "parenttype": "Workflow Action",
+    "role": "Procurement"
+   }
+  ],
+  "reference_doctype": "Material Request",
+  "reference_name": "PR/2025-2026/000015",
+  "status": "Completed",
+  "user": null,
+  "workflow_state": "Pending Procurement"
+ },
+ {
+  "completed_by": "Administrator",
+  "completed_by_role": "PR Creator",
+  "docstatus": 0,
+  "doctype": "Workflow Action",
+  "modified": "2026-01-01 13:23:30.158194",
+  "name": "3u5uo2fdlr",
+  "permitted_roles": [
+   {
+    "parent": "3u5uo2fdlr",
+    "parentfield": "permitted_roles",
+    "parenttype": "Workflow Action",
+    "role": "PR Creator"
+   },
+   {
+    "parent": "3u5uo2fdlr",
+    "parentfield": "permitted_roles",
+    "parenttype": "Workflow Action",
+    "role": "PR Creator"
+   }
+  ],
+  "reference_doctype": "Supplier Quotation",
+  "reference_name": "SAL-QTN-2026-20",
+  "status": "Completed",
+  "user": null,
+  "workflow_state": "Draft"
+ },
+ {
+  "completed_by": "Administrator",
+  "completed_by_role": "CFAO",
+  "docstatus": 0,
+  "doctype": "Workflow Action",
+  "modified": "2026-01-01 13:28:41.952334",
+  "name": "6vjjcjfgnf",
+  "permitted_roles": [
+   {
+    "parent": "6vjjcjfgnf",
+    "parentfield": "permitted_roles",
+    "parenttype": "Workflow Action",
+    "role": "CFAO"
+   },
+   {
+    "parent": "6vjjcjfgnf",
+    "parentfield": "permitted_roles",
+    "parenttype": "Workflow Action",
+    "role": "CFAO"
+   }
+  ],
+  "reference_doctype": "Supplier Quotation",
+  "reference_name": "SAL-QTN-2026-20",
+  "status": "Completed",
+  "user": null,
+  "workflow_state": "Pending CFAO Approval"
+ },
+ {
+  "completed_by": "Administrator",
+  "completed_by_role": "PR Creator",
+  "docstatus": 0,
+  "doctype": "Workflow Action",
+  "modified": "2026-01-05 23:41:23.460084",
+  "name": "svi7dbf6oe",
+  "permitted_roles": [
+   {
+    "parent": "svi7dbf6oe",
+    "parentfield": "permitted_roles",
+    "parenttype": "Workflow Action",
+    "role": "PR Creator"
+   },
+   {
+    "parent": "svi7dbf6oe",
+    "parentfield": "permitted_roles",
+    "parenttype": "Workflow Action",
+    "role": "PR Creator"
+   }
+  ],
+  "reference_doctype": "Material Request",
+  "reference_name": "PR/2025-2026/000016",
+  "status": "Completed",
+  "user": null,
+  "workflow_state": "Draft"
+ },
+ {
+  "completed_by": "Administrator",
+  "completed_by_role": "HOD",
+  "docstatus": 0,
+  "doctype": "Workflow Action",
+  "modified": "2026-01-05 23:41:27.033665",
+  "name": "t0m4o6bltj",
+  "permitted_roles": [
+   {
+    "parent": "t0m4o6bltj",
+    "parentfield": "permitted_roles",
+    "parenttype": "Workflow Action",
+    "role": "HOD"
+   },
+   {
+    "parent": "t0m4o6bltj",
+    "parentfield": "permitted_roles",
+    "parenttype": "Workflow Action",
+    "role": "HOD"
+   }
+  ],
+  "reference_doctype": "Material Request",
+  "reference_name": "PR/2025-2026/000016",
+  "status": "Completed",
+  "user": null,
+  "workflow_state": "Pending HOD Approval"
+ },
+ {
+  "completed_by": "Administrator",
+  "completed_by_role": "CFAO",
+  "docstatus": 0,
+  "doctype": "Workflow Action",
+  "modified": "2026-01-05 23:41:28.677951",
+  "name": "t16kia2bhk",
+  "permitted_roles": [
+   {
+    "parent": "t16kia2bhk",
+    "parentfield": "permitted_roles",
+    "parenttype": "Workflow Action",
+    "role": "CFAO"
+   },
+   {
+    "parent": "t16kia2bhk",
+    "parentfield": "permitted_roles",
+    "parenttype": "Workflow Action",
+    "role": "CFAO"
+   }
+  ],
+  "reference_doctype": "Material Request",
+  "reference_name": "PR/2025-2026/000016",
+  "status": "Completed",
+  "user": null,
+  "workflow_state": "Pending CFAO Approval"
+ },
+ {
+  "completed_by": "Administrator",
+  "completed_by_role": "Procurement",
+  "docstatus": 0,
+  "doctype": "Workflow Action",
+  "modified": "2026-01-05 23:41:30.553887",
+  "name": "t1pufff0f1",
+  "permitted_roles": [
+   {
+    "parent": "t1pufff0f1",
+    "parentfield": "permitted_roles",
+    "parenttype": "Workflow Action",
+    "role": "Procurement"
+   },
+   {
+    "parent": "t1pufff0f1",
+    "parentfield": "permitted_roles",
+    "parenttype": "Workflow Action",
+    "role": "Procurement"
+   }
+  ],
+  "reference_doctype": "Material Request",
+  "reference_name": "PR/2025-2026/000016",
+  "status": "Completed",
+  "user": null,
+  "workflow_state": "Pending Procurement"
+ },
+ {
+  "completed_by": "Administrator",
+  "completed_by_role": "PR Creator",
+  "docstatus": 0,
+  "doctype": "Workflow Action",
+  "modified": "2026-01-06 13:05:38.060833",
+  "name": "k74543r52i",
+  "permitted_roles": [
+   {
+    "parent": "k74543r52i",
+    "parentfield": "permitted_roles",
+    "parenttype": "Workflow Action",
+    "role": "PR Creator"
+   },
+   {
+    "parent": "k74543r52i",
+    "parentfield": "permitted_roles",
+    "parenttype": "Workflow Action",
+    "role": "PR Creator"
+   }
+  ],
+  "reference_doctype": "Material Request",
+  "reference_name": "PR/2025-2026/000016-1",
+  "status": "Completed",
+  "user": null,
+  "workflow_state": "Draft"
+ },
+ {
+  "completed_by": "Administrator",
+  "completed_by_role": "HOD",
+  "docstatus": 0,
+  "doctype": "Workflow Action",
+  "modified": "2026-01-06 13:05:41.507427",
+  "name": "k87ptfgo8q",
+  "permitted_roles": [
+   {
+    "parent": "k87ptfgo8q",
+    "parentfield": "permitted_roles",
+    "parenttype": "Workflow Action",
+    "role": "HOD"
+   },
+   {
+    "parent": "k87ptfgo8q",
+    "parentfield": "permitted_roles",
+    "parenttype": "Workflow Action",
+    "role": "HOD"
+   }
+  ],
+  "reference_doctype": "Material Request",
+  "reference_name": "PR/2025-2026/000016-1",
+  "status": "Completed",
+  "user": null,
+  "workflow_state": "Pending HOD Approval"
+ },
+ {
+  "completed_by": "Administrator",
+  "completed_by_role": "Procurement",
+  "docstatus": 0,
+  "doctype": "Workflow Action",
+  "modified": "2026-01-06 13:05:42.874342",
+  "name": "k8khabju5u",
+  "permitted_roles": [
+   {
+    "parent": "k8khabju5u",
+    "parentfield": "permitted_roles",
+    "parenttype": "Workflow Action",
+    "role": "Procurement"
+   },
+   {
+    "parent": "k8khabju5u",
+    "parentfield": "permitted_roles",
+    "parenttype": "Workflow Action",
+    "role": "Procurement"
+   }
+  ],
+  "reference_doctype": "Material Request",
+  "reference_name": "PR/2025-2026/000016-1",
+  "status": "Completed",
+  "user": null,
+  "workflow_state": "Pending Procurement"
+ },
+ {
+  "completed_by": "Administrator",
+  "completed_by_role": "CFAO",
+  "docstatus": 0,
+  "doctype": "Workflow Action",
+  "modified": "2026-01-06 13:05:43.253500",
+  "name": "k8o34j2v3g",
+  "permitted_roles": [
+   {
+    "parent": "k8o34j2v3g",
+    "parentfield": "permitted_roles",
+    "parenttype": "Workflow Action",
+    "role": "CFAO"
+   },
+   {
+    "parent": "k8o34j2v3g",
+    "parentfield": "permitted_roles",
+    "parenttype": "Workflow Action",
+    "role": "CFAO"
+   }
+  ],
+  "reference_doctype": "Material Request",
+  "reference_name": "PR/2025-2026/000016-1",
+  "status": "Completed",
+  "user": null,
+  "workflow_state": "Pending CFAO Approval"
+ },
+ {
+  "completed_by": "Administrator",
+  "completed_by_role": "Purchase User",
+  "docstatus": 0,
+  "doctype": "Workflow Action",
+  "modified": "2026-01-08 17:22:06.245646",
+  "name": "1vuvk4dg4e",
+  "permitted_roles": [
+   {
+    "parent": "1vuvk4dg4e",
+    "parentfield": "permitted_roles",
+    "parenttype": "Workflow Action",
+    "role": "Purchase User"
+   }
+  ],
+  "reference_doctype": "Purchase Order",
+  "reference_name": "PO/26-27/0014",
+  "status": "Completed",
+  "user": null,
+  "workflow_state": "Draft"
+ },
+ {
+  "completed_by": "Administrator",
+  "completed_by_role": "CFAO",
+  "docstatus": 0,
+  "doctype": "Workflow Action",
+  "modified": "2026-01-08 17:22:10.277293",
+  "name": "216nmh1dpk",
+  "permitted_roles": [
+   {
+    "parent": "216nmh1dpk",
+    "parentfield": "permitted_roles",
+    "parenttype": "Workflow Action",
+    "role": "CFAO"
+   }
+  ],
+  "reference_doctype": "Purchase Order",
+  "reference_name": "PO/26-27/0014",
+  "status": "Completed",
+  "user": null,
+  "workflow_state": "Pending CFAO Approval"
+ },
+ {
+  "completed_by": "Administrator",
+  "completed_by_role": "PR Creator",
+  "docstatus": 0,
+  "doctype": "Workflow Action",
+  "modified": "2026-01-12 14:13:46.826358",
+  "name": "2ks9f9984h",
+  "permitted_roles": [
+   {
+    "parent": "2ks9f9984h",
+    "parentfield": "permitted_roles",
+    "parenttype": "Workflow Action",
+    "role": "PR Creator"
+   }
+  ],
+  "reference_doctype": "Material Request",
+  "reference_name": "PR/26-27/000021",
+  "status": "Completed",
+  "user": null,
+  "workflow_state": "Draft"
+ },
+ {
+  "completed_by": "Administrator",
+  "completed_by_role": "HOD",
+  "docstatus": 0,
+  "doctype": "Workflow Action",
+  "modified": "2026-01-12 14:13:51.041666",
+  "name": "2m6hue2c3f",
+  "permitted_roles": [
+   {
+    "parent": "2m6hue2c3f",
+    "parentfield": "permitted_roles",
+    "parenttype": "Workflow Action",
+    "role": "HOD"
+   }
+  ],
+  "reference_doctype": "Material Request",
+  "reference_name": "PR/26-27/000021",
+  "status": "Completed",
+  "user": null,
+  "workflow_state": "Pending HOD Approval"
+ },
+ {
+  "completed_by": "Administrator",
+  "completed_by_role": "Purchase User",
+  "docstatus": 0,
+  "doctype": "Workflow Action",
+  "modified": "2026-01-12 14:14:45.814354",
+  "name": "37apj3c2f0",
+  "permitted_roles": [
+   {
+    "parent": "37apj3c2f0",
+    "parentfield": "permitted_roles",
+    "parenttype": "Workflow Action",
+    "role": "Purchase User"
+   }
+  ],
+  "reference_doctype": "Purchase Order",
+  "reference_name": "PO/26-27/0015",
+  "status": "Completed",
+  "user": null,
+  "workflow_state": "Draft"
+ },
+ {
+  "completed_by": "Administrator",
+  "completed_by_role": "CFAO",
+  "docstatus": 0,
+  "doctype": "Workflow Action",
+  "modified": "2026-01-12 14:14:50.070523",
+  "name": "38kaaetnmb",
+  "permitted_roles": [
+   {
+    "parent": "38kaaetnmb",
+    "parentfield": "permitted_roles",
+    "parenttype": "Workflow Action",
+    "role": "CFAO"
+   }
+  ],
+  "reference_doctype": "Purchase Order",
+  "reference_name": "PO/26-27/0015",
+  "status": "Completed",
+  "user": null,
+  "workflow_state": "Pending CFAO Approval"
+ },
+ {
+  "completed_by": "Administrator",
+  "completed_by_role": "PR Creator",
+  "docstatus": 0,
+  "doctype": "Workflow Action",
+  "modified": "2026-01-12 14:16:01.407413",
+  "name": "3uudsdfrlm",
+  "permitted_roles": [
+   {
+    "parent": "3uudsdfrlm",
+    "parentfield": "permitted_roles",
+    "parenttype": "Workflow Action",
+    "role": "PR Creator"
+   }
+  ],
+  "reference_doctype": "Material Request",
+  "reference_name": "PR/26-27/000022",
+  "status": "Completed",
+  "user": null,
+  "workflow_state": "Draft"
+ },
+ {
+  "completed_by": "Administrator",
+  "completed_by_role": "HOD",
+  "docstatus": 0,
+  "doctype": "Workflow Action",
+  "modified": "2026-01-12 14:16:07.954244",
+  "name": "40vcah4oi1",
+  "permitted_roles": [
+   {
+    "parent": "40vcah4oi1",
+    "parentfield": "permitted_roles",
+    "parenttype": "Workflow Action",
+    "role": "HOD"
+   }
+  ],
+  "reference_doctype": "Material Request",
+  "reference_name": "PR/26-27/000022",
+  "status": "Completed",
+  "user": null,
+  "workflow_state": "Pending HOD Approval"
+ },
+ {
+  "completed_by": "Administrator",
+  "completed_by_role": "PR Creator",
+  "docstatus": 0,
+  "doctype": "Workflow Action",
+  "modified": "2026-01-12 14:17:34.368298",
+  "name": "4rvoalineo",
+  "permitted_roles": [
+   {
+    "parent": "4rvoalineo",
+    "parentfield": "permitted_roles",
+    "parenttype": "Workflow Action",
+    "role": "PR Creator"
+   }
+  ],
+  "reference_doctype": "Material Request",
+  "reference_name": "PR/26-27/000023",
+  "status": "Completed",
+  "user": null,
+  "workflow_state": "Draft"
+ },
+ {
+  "completed_by": "Administrator",
+  "completed_by_role": "HOD",
+  "docstatus": 0,
+  "doctype": "Workflow Action",
+  "modified": "2026-01-12 14:17:38.929862",
+  "name": "4td9go7eq0",
+  "permitted_roles": [
+   {
+    "parent": "4td9go7eq0",
+    "parentfield": "permitted_roles",
+    "parenttype": "Workflow Action",
+    "role": "HOD"
+   }
+  ],
+  "reference_doctype": "Material Request",
+  "reference_name": "PR/26-27/000023",
+  "status": "Completed",
+  "user": null,
+  "workflow_state": "Pending HOD Approval"
+ },
+ {
+  "completed_by": "Administrator",
+  "completed_by_role": "PR Creator",
+  "docstatus": 0,
+  "doctype": "Workflow Action",
+  "modified": "2026-01-12 14:19:42.825874",
+  "name": "644693cgi4",
+  "permitted_roles": [
+   {
+    "parent": "644693cgi4",
+    "parentfield": "permitted_roles",
+    "parenttype": "Workflow Action",
+    "role": "PR Creator"
+   }
+  ],
+  "reference_doctype": "Material Request",
+  "reference_name": "PR/26-27/000024",
+  "status": "Completed",
+  "user": null,
+  "workflow_state": "Draft"
+ },
+ {
+  "completed_by": "Administrator",
+  "completed_by_role": "HOD",
+  "docstatus": 0,
+  "doctype": "Workflow Action",
+  "modified": "2026-01-12 14:19:46.174104",
+  "name": "6556uhcjhg",
+  "permitted_roles": [
+   {
+    "parent": "6556uhcjhg",
+    "parentfield": "permitted_roles",
+    "parenttype": "Workflow Action",
+    "role": "HOD"
+   }
+  ],
+  "reference_doctype": "Material Request",
+  "reference_name": "PR/26-27/000024",
+  "status": "Completed",
+  "user": null,
+  "workflow_state": "Pending HOD Approval"
+ },
+ {
+  "completed_by": null,
+  "completed_by_role": null,
+  "docstatus": 0,
+  "doctype": "Workflow Action",
+  "modified": "2026-01-12 15:19:30.676914",
+  "name": "95ah8kgimd",
+  "permitted_roles": [
+   {
+    "parent": "95ah8kgimd",
+    "parentfield": "permitted_roles",
+    "parenttype": "Workflow Action",
+    "role": "PR Creator"
+   }
+  ],
+  "reference_doctype": "Material Request",
+  "reference_name": "PR/26-27/000025",
+  "status": "Open",
+  "user": null,
+  "workflow_state": "Draft"
+ },
+ {
+  "completed_by": null,
+  "completed_by_role": null,
+  "docstatus": 0,
+  "doctype": "Workflow Action",
+  "modified": "2026-01-12 15:21:03.858580",
+  "name": "a2etqvcpfk",
+  "permitted_roles": [
+   {
+    "parent": "a2etqvcpfk",
+    "parentfield": "permitted_roles",
+    "parenttype": "Workflow Action",
+    "role": "PR Creator"
+   }
+  ],
+  "reference_doctype": "Material Request",
+  "reference_name": "PR/26-27/000026",
+  "status": "Open",
+  "user": null,
+  "workflow_state": "Draft"
+ },
+ {
+  "completed_by": null,
+  "completed_by_role": null,
+  "docstatus": 0,
+  "doctype": "Workflow Action",
+  "modified": "2026-01-12 15:22:22.424462",
+  "name": "ar02lc0bf5",
+  "permitted_roles": [
+   {
+    "parent": "ar02lc0bf5",
+    "parentfield": "permitted_roles",
+    "parenttype": "Workflow Action",
+    "role": "PR Creator"
+   }
+  ],
+  "reference_doctype": "Material Request",
+  "reference_name": "PR/26-27/000027",
+  "status": "Open",
+  "user": null,
+  "workflow_state": "Draft"
+ },
+ {
+  "completed_by": null,
+  "completed_by_role": null,
+  "docstatus": 0,
+  "doctype": "Workflow Action",
+  "modified": "2026-01-12 15:24:31.340057",
+  "name": "c3966bhdcu",
+  "permitted_roles": [
+   {
+    "parent": "c3966bhdcu",
+    "parentfield": "permitted_roles",
+    "parenttype": "Workflow Action",
+    "role": "PR Creator"
+   }
+  ],
+  "reference_doctype": "Material Request",
+  "reference_name": "PR/26-27/000028",
+  "status": "Open",
+  "user": null,
+  "workflow_state": "Draft"
+ },
+ {
+  "completed_by": "Administrator",
+  "completed_by_role": "PR Creator",
+  "docstatus": 0,
+  "doctype": "Workflow Action",
+  "modified": "2026-01-12 15:28:00.403931",
+  "name": "e4k9gg6mfv",
+  "permitted_roles": [
+   {
+    "parent": "e4k9gg6mfv",
+    "parentfield": "permitted_roles",
+    "parenttype": "Workflow Action",
+    "role": "PR Creator"
+   }
+  ],
+  "reference_doctype": "Material Request",
+  "reference_name": "PR/26-27/000029",
+  "status": "Completed",
+  "user": null,
+  "workflow_state": "Draft"
+ },
+ {
+  "completed_by": "Administrator",
+  "completed_by_role": "HOD",
+  "docstatus": 0,
+  "doctype": "Workflow Action",
+  "modified": "2026-01-12 15:29:32.290851",
+  "name": "f1bb3ji29f",
+  "permitted_roles": [
+   {
+    "parent": "f1bb3ji29f",
+    "parentfield": "permitted_roles",
+    "parenttype": "Workflow Action",
+    "role": "HOD"
+   }
+  ],
+  "reference_doctype": "Material Request",
+  "reference_name": "PR/26-27/000029",
+  "status": "Completed",
+  "user": null,
+  "workflow_state": "Pending HOD Approval"
+ },
+ {
+  "completed_by": null,
+  "completed_by_role": null,
+  "docstatus": 0,
+  "doctype": "Workflow Action",
+  "modified": "2025-12-22 14:32:49.142505",
+  "name": "n1rf2iojua",
+  "permitted_roles": [
+   {
+    "parent": "n1rf2iojua",
+    "parentfield": "permitted_roles",
+    "parenttype": "Workflow Action",
+    "role": "PR Creator"
+   }
+  ],
+  "reference_doctype": "Material Request",
+  "reference_name": "PR/25-26/000003",
+  "status": "Open",
+  "user": null,
+  "workflow_state": "Draft"
+ },
+ {
+  "completed_by": null,
+  "completed_by_role": null,
+  "docstatus": 0,
+  "doctype": "Workflow Action",
+  "modified": "2025-12-22 14:55:22.359148",
+  "name": "48n8crecsd",
+  "permitted_roles": [
+   {
+    "parent": "48n8crecsd",
+    "parentfield": "permitted_roles",
+    "parenttype": "Workflow Action",
+    "role": "PR Creator"
+   }
+  ],
+  "reference_doctype": "Material Request",
+  "reference_name": "PR/25-26/000004",
+  "status": "Open",
+  "user": null,
+  "workflow_state": "Draft"
+ },
+ {
+  "completed_by": "Administrator",
+  "completed_by_role": "PR Creator",
+  "docstatus": 0,
+  "doctype": "Workflow Action",
+  "modified": "2025-12-24 17:22:27.444942",
+  "name": "huilnir1na",
+  "permitted_roles": [
+   {
+    "parent": "huilnir1na",
+    "parentfield": "permitted_roles",
+    "parenttype": "Workflow Action",
+    "role": "PR Creator"
+   },
+   {
+    "parent": "huilnir1na",
+    "parentfield": "permitted_roles",
+    "parenttype": "Workflow Action",
+    "role": "CFAO"
+   }
+  ],
+  "reference_doctype": "Quotation",
+  "reference_name": "SAL-QTN-2025-00001",
+  "status": "Completed",
+  "user": null,
+  "workflow_state": "Draft"
+ },
+ {
+  "completed_by": "Administrator",
+  "completed_by_role": "CFAO",
+  "docstatus": 0,
+  "doctype": "Workflow Action",
+  "modified": "2025-12-24 17:22:57.733630",
+  "name": "i81annjbud",
+  "permitted_roles": [
+   {
+    "parent": "i81annjbud",
+    "parentfield": "permitted_roles",
+    "parenttype": "Workflow Action",
+    "role": "CFAO"
+   }
+  ],
+  "reference_doctype": "Quotation",
+  "reference_name": "SAL-QTN-2025-00001",
+  "status": "Completed",
+  "user": null,
+  "workflow_state": "Pending CFAO Approval"
+ },
+ {
+  "completed_by": "Administrator",
+  "completed_by_role": "PR Creator",
+  "docstatus": 0,
+  "doctype": "Workflow Action",
+  "modified": "2025-12-24 17:24:37.015195",
+  "name": "j72avhjftq",
+  "permitted_roles": [
+   {
+    "parent": "j72avhjftq",
+    "parentfield": "permitted_roles",
+    "parenttype": "Workflow Action",
+    "role": "PR Creator"
+   },
+   {
+    "parent": "j72avhjftq",
+    "parentfield": "permitted_roles",
+    "parenttype": "Workflow Action",
+    "role": "CFAO"
+   }
+  ],
+  "reference_doctype": "Quotation",
+  "reference_name": "SAL-QTN-2025-00002",
+  "status": "Completed",
+  "user": null,
+  "workflow_state": "Draft"
+ },
+ {
+  "completed_by": "Administrator",
+  "completed_by_role": "CFAO",
+  "docstatus": 0,
+  "doctype": "Workflow Action",
+  "modified": "2025-12-24 17:24:41.564562",
+  "name": "j8f8suheir",
+  "permitted_roles": [
+   {
+    "parent": "j8f8suheir",
+    "parentfield": "permitted_roles",
+    "parenttype": "Workflow Action",
+    "role": "CFAO"
+   }
+  ],
+  "reference_doctype": "Quotation",
+  "reference_name": "SAL-QTN-2025-00002",
+  "status": "Completed",
+  "user": null,
+  "workflow_state": "Pending CFAO Approval"
+ },
+ {
+  "completed_by": "Administrator",
+  "completed_by_role": "Purchase User",
+  "docstatus": 0,
+  "doctype": "Workflow Action",
+  "modified": "2025-12-24 17:53:17.788781",
+  "name": "40pf41s3rh",
+  "permitted_roles": [
+   {
+    "parent": "40pf41s3rh",
+    "parentfield": "permitted_roles",
+    "parenttype": "Workflow Action",
+    "role": "Purchase User"
+   }
+  ],
+  "reference_doctype": "Purchase Order",
+  "reference_name": "PO/25-26/0004",
+  "status": "Completed",
+  "user": null,
+  "workflow_state": "Draft"
+ },
+ {
+  "completed_by": "Administrator",
+  "completed_by_role": "CFAO",
+  "docstatus": 0,
+  "doctype": "Workflow Action",
+  "modified": "2025-12-24 17:53:44.701705",
+  "name": "49700hni5v",
+  "permitted_roles": [
+   {
+    "parent": "49700hni5v",
+    "parentfield": "permitted_roles",
+    "parenttype": "Workflow Action",
+    "role": "CFAO"
+   }
+  ],
+  "reference_doctype": "Purchase Order",
+  "reference_name": "PO/25-26/0004",
+  "status": "Completed",
+  "user": null,
+  "workflow_state": "Pending CFAO Approval"
+ },
+ {
+  "completed_by": "Administrator",
+  "completed_by_role": "Purchase User",
+  "docstatus": 0,
+  "doctype": "Workflow Action",
+  "modified": "2025-12-24 17:55:02.405771",
+  "name": "51g9bjkvvu",
+  "permitted_roles": [
+   {
+    "parent": "51g9bjkvvu",
+    "parentfield": "permitted_roles",
+    "parenttype": "Workflow Action",
+    "role": "Purchase User"
+   }
+  ],
+  "reference_doctype": "Purchase Order",
+  "reference_name": "PO/25-26/0005",
+  "status": "Completed",
+  "user": null,
+  "workflow_state": "Draft"
+ },
+ {
+  "completed_by": "Administrator",
+  "completed_by_role": "CFAO",
+  "docstatus": 0,
+  "doctype": "Workflow Action",
+  "modified": "2025-12-24 17:55:07.449789",
+  "name": "532q0grpj8",
+  "permitted_roles": [
+   {
+    "parent": "532q0grpj8",
+    "parentfield": "permitted_roles",
+    "parenttype": "Workflow Action",
+    "role": "CFAO"
+   }
+  ],
+  "reference_doctype": "Purchase Order",
+  "reference_name": "PO/25-26/0005",
+  "status": "Completed",
+  "user": null,
+  "workflow_state": "Pending CFAO Approval"
+ },
+ {
+  "completed_by": null,
+  "completed_by_role": null,
+  "docstatus": 0,
+  "doctype": "Workflow Action",
+  "modified": "2025-12-24 18:00:20.307067",
+  "name": "84rq5ufii3",
+  "permitted_roles": [
+   {
+    "parent": "84rq5ufii3",
+    "parentfield": "permitted_roles",
+    "parenttype": "Workflow Action",
+    "role": "Purchase User"
+   }
+  ],
+  "reference_doctype": "Purchase Order",
+  "reference_name": "PO/25-26/0005",
+  "status": "Open",
+  "user": null,
+  "workflow_state": "Rejected by CFAO"
+ },
+ {
+  "completed_by": "Administrator",
+  "completed_by_role": "PR Creator",
+  "docstatus": 0,
+  "doctype": "Workflow Action",
+  "modified": "2025-12-30 18:47:44.215120",
+  "name": "adiv0uqksi",
+  "permitted_roles": [
+   {
+    "parent": "adiv0uqksi",
+    "parentfield": "permitted_roles",
+    "parenttype": "Workflow Action",
+    "role": "PR Creator"
+   }
+  ],
+  "reference_doctype": "Material Request",
+  "reference_name": "PR/25-26/000005",
+  "status": "Completed",
+  "user": null,
+  "workflow_state": "Draft"
+ },
+ {
+  "completed_by": "Administrator",
+  "completed_by_role": "HOD",
+  "docstatus": 0,
+  "doctype": "Workflow Action",
+  "modified": "2026-01-12 15:55:59.723018",
+  "name": "uhd14i21bc",
+  "permitted_roles": [
+   {
+    "parent": "uhd14i21bc",
+    "parentfield": "permitted_roles",
+    "parenttype": "Workflow Action",
+    "role": "HOD"
+   }
+  ],
+  "reference_doctype": "Material Request",
+  "reference_name": "PR/2025-2026/000028",
+  "status": "Completed",
+  "user": null,
+  "workflow_state": "Pending HOD Approval"
+ },
+ {
+  "completed_by": "Administrator",
+  "completed_by_role": "Purchase User",
+  "docstatus": 0,
+  "doctype": "Workflow Action",
+  "modified": "2026-01-12 15:58:24.878263",
+  "name": "vuojvnjjqf",
+  "permitted_roles": [
+   {
+    "parent": "vuojvnjjqf",
+    "parentfield": "permitted_roles",
+    "parenttype": "Workflow Action",
+    "role": "Purchase User"
+   }
+  ],
+  "reference_doctype": "Purchase Order",
+  "reference_name": "PO/2025-2026/0015",
+  "status": "Completed",
+  "user": null,
+  "workflow_state": "Draft"
+ },
+ {
+  "completed_by": "Administrator",
+  "completed_by_role": "CFAO",
+  "docstatus": 0,
+  "doctype": "Workflow Action",
+  "modified": "2026-01-12 15:58:38.141907",
+  "name": "02t1rmh2j8",
+  "permitted_roles": [
+   {
+    "parent": "02t1rmh2j8",
+    "parentfield": "permitted_roles",
+    "parenttype": "Workflow Action",
+    "role": "CFAO"
+   }
+  ],
+  "reference_doctype": "Purchase Order",
+  "reference_name": "PO/2025-2026/0015",
+  "status": "Completed",
+  "user": null,
+  "workflow_state": "Pending CFAO Approval"
+ },
+ {
+  "completed_by": "Administrator",
+  "completed_by_role": "Provost",
+  "docstatus": 0,
+  "doctype": "Workflow Action",
+  "modified": "2026-01-13 14:39:00.270512",
+  "name": "t5qb78d25d",
+  "permitted_roles": [
+   {
+    "parent": "t5qb78d25d",
+    "parentfield": "permitted_roles",
+    "parenttype": "Workflow Action",
+    "role": "Provost"
+   }
+  ],
+  "reference_doctype": "Material Request",
+  "reference_name": "PR/2025-2026/000026",
+  "status": "Completed",
+  "user": null,
+  "workflow_state": "Pending Provost Approval"
+ },
+ {
+  "completed_by": "Administrator",
+  "completed_by_role": "Provost",
+  "docstatus": 0,
+  "doctype": "Workflow Action",
+  "modified": "2026-01-13 14:39:02.278866",
+  "name": "t6epk49m1p",
+  "permitted_roles": [
+   {
+    "parent": "t6epk49m1p",
+    "parentfield": "permitted_roles",
+    "parenttype": "Workflow Action",
+    "role": "Provost"
+   }
+  ],
+  "reference_doctype": "Material Request",
+  "reference_name": "PR/2025-2026/000026",
+  "status": "Completed",
+  "user": null,
+  "workflow_state": "Rejected by Provost"
+ },
+ {
+  "completed_by": "Administrator",
+  "completed_by_role": "PR Creator",
+  "docstatus": 0,
+  "doctype": "Workflow Action",
+  "modified": "2026-01-13 15:28:00.226465",
+  "name": "psicnf0ukl",
+  "permitted_roles": [
+   {
+    "parent": "psicnf0ukl",
+    "parentfield": "permitted_roles",
+    "parenttype": "Workflow Action",
+    "role": "PR Creator"
+   }
+  ],
+  "reference_doctype": "Supplier Quotation",
+  "reference_name": "SAL-QTN-2026-00002",
+  "status": "Completed",
+  "user": null,
+  "workflow_state": "Draft"
+ },
+ {
+  "completed_by": "Administrator",
+  "completed_by_role": "PR Creator",
+  "docstatus": 0,
+  "doctype": "Workflow Action",
+  "modified": "2026-01-13 15:28:30.431066",
+  "name": "q60ev7vujt",
+  "permitted_roles": [
+   {
+    "parent": "q60ev7vujt",
+    "parentfield": "permitted_roles",
+    "parenttype": "Workflow Action",
+    "role": "PR Creator"
+   }
+  ],
+  "reference_doctype": "Supplier Quotation",
+  "reference_name": "SAL-QTN-2026-00003",
+  "status": "Completed",
+  "user": null,
+  "workflow_state": "Draft"
+ },
+ {
+  "completed_by": "Administrator",
+  "completed_by_role": "CFAO",
+  "docstatus": 0,
+  "doctype": "Workflow Action",
+  "modified": "2026-01-13 15:29:19.224080",
+  "name": "ql822ao2ug",
+  "permitted_roles": [
+   {
+    "parent": "ql822ao2ug",
+    "parentfield": "permitted_roles",
+    "parenttype": "Workflow Action",
+    "role": "CFAO"
+   }
+  ],
+  "reference_doctype": "Supplier Quotation",
+  "reference_name": "SAL-QTN-2026-00003",
+  "status": "Completed",
+  "user": null,
+  "workflow_state": "Pending CFAO Approval"
+ },
+ {
+  "completed_by": "Administrator",
+  "completed_by_role": "CFAO",
+  "docstatus": 0,
+  "doctype": "Workflow Action",
+  "modified": "2026-01-13 15:29:26.110379",
+  "name": "qnd5tm9j4m",
+  "permitted_roles": [
+   {
+    "parent": "qnd5tm9j4m",
+    "parentfield": "permitted_roles",
+    "parenttype": "Workflow Action",
+    "role": "CFAO"
+   }
+  ],
+  "reference_doctype": "Supplier Quotation",
+  "reference_name": "SAL-QTN-2026-00002",
+  "status": "Completed",
+  "user": null,
+  "workflow_state": "Pending CFAO Approval"
+ },
+ {
+  "completed_by": "Administrator",
+  "completed_by_role": "PR Creator",
+  "docstatus": 0,
+  "doctype": "Workflow Action",
+  "modified": "2026-01-15 15:35:59.944693",
+  "name": "m2fk32cre9",
+  "permitted_roles": [
+   {
+    "parent": "m2fk32cre9",
+    "parentfield": "permitted_roles",
+    "parenttype": "Workflow Action",
+    "role": "PR Creator"
+   }
+  ],
+  "reference_doctype": "Material Request",
+  "reference_name": "PR/2025-2026/000029",
+  "status": "Completed",
+  "user": null,
+  "workflow_state": "Draft"
+ },
+ {
+  "completed_by": "Administrator",
+  "completed_by_role": "HOD",
+  "docstatus": 0,
+  "doctype": "Workflow Action",
+  "modified": "2026-01-15 15:36:01.293964",
+  "name": "m2tap7q1ft",
+  "permitted_roles": [
+   {
+    "parent": "m2tap7q1ft",
+    "parentfield": "permitted_roles",
+    "parenttype": "Workflow Action",
+    "role": "HOD"
+   }
+  ],
+  "reference_doctype": "Material Request",
+  "reference_name": "PR/2025-2026/000029",
+  "status": "Completed",
+  "user": null,
+  "workflow_state": "Pending HOD Approval"
+ },
+ {
+  "completed_by": "Administrator",
+  "completed_by_role": "CFAO",
+  "docstatus": 0,
+  "doctype": "Workflow Action",
+  "modified": "2026-01-15 15:36:02.976949",
+  "name": "m3dd2i7g2n",
+  "permitted_roles": [
+   {
+    "parent": "m3dd2i7g2n",
+    "parentfield": "permitted_roles",
+    "parenttype": "Workflow Action",
+    "role": "CFAO"
+   }
+  ],
+  "reference_doctype": "Material Request",
+  "reference_name": "PR/2025-2026/000029",
+  "status": "Completed",
+  "user": null,
+  "workflow_state": "Pending CFAO Approval"
+ },
+ {
+  "completed_by": "Administrator",
+  "completed_by_role": "PR Creator",
+  "docstatus": 0,
+  "doctype": "Workflow Action",
+  "modified": "2026-01-15 19:18:18.045550",
+  "name": "oakn2is2lb",
+  "permitted_roles": [
+   {
+    "parent": "oakn2is2lb",
+    "parentfield": "permitted_roles",
+    "parenttype": "Workflow Action",
+    "role": "PR Creator"
+   }
+  ],
+  "reference_doctype": "Supplier Quotation",
+  "reference_name": "SAL-QTN-2026-00004",
+  "status": "Completed",
+  "user": null,
+  "workflow_state": "Draft"
+ },
+ {
+  "completed_by": "Administrator",
+  "completed_by_role": "PR Creator",
+  "docstatus": 0,
+  "doctype": "Workflow Action",
+  "modified": "2026-01-15 19:18:28.610321",
+  "name": "odujnhspqs",
+  "permitted_roles": [
+   {
+    "parent": "odujnhspqs",
+    "parentfield": "permitted_roles",
+    "parenttype": "Workflow Action",
+    "role": "PR Creator"
+   }
+  ],
+  "reference_doctype": "Supplier Quotation",
+  "reference_name": "SAL-QTN-2026-00005",
+  "status": "Completed",
+  "user": null,
+  "workflow_state": "Draft"
+ },
+ {
+  "completed_by": null,
+  "completed_by_role": null,
+  "docstatus": 0,
+  "doctype": "Workflow Action",
+  "modified": "2026-01-15 19:19:40.365364",
+  "name": "p4bl461ql7",
+  "permitted_roles": [
+   {
+    "parent": "p4bl461ql7",
+    "parentfield": "permitted_roles",
+    "parenttype": "Workflow Action",
+    "role": "CFAO"
+   }
+  ],
+  "reference_doctype": "Supplier Quotation",
+  "reference_name": "SAL-QTN-2026-00005",
+  "status": "Open",
+  "user": null,
+  "workflow_state": "Pending CFAO Approval"
+ },
+ {
+  "completed_by": null,
+  "completed_by_role": null,
+  "docstatus": 0,
+  "doctype": "Workflow Action",
+  "modified": "2026-01-15 19:19:43.848833",
+  "name": "p5eu2p722l",
+  "permitted_roles": [
+   {
+    "parent": "p5eu2p722l",
+    "parentfield": "permitted_roles",
+    "parenttype": "Workflow Action",
+    "role": "CFAO"
+   }
+  ],
+  "reference_doctype": "Supplier Quotation",
+  "reference_name": "SAL-QTN-2026-00004",
+  "status": "Open",
+  "user": null,
+  "workflow_state": "Pending CFAO Approval"
+ },
+ {
+  "completed_by": "Administrator",
+  "completed_by_role": "PR Creator",
+  "docstatus": 0,
+  "doctype": "Workflow Action",
+  "modified": "2026-01-15 22:32:33.983755",
+  "name": "a538j1pv7d",
+  "permitted_roles": [
+   {
+    "parent": "a538j1pv7d",
+    "parentfield": "permitted_roles",
+    "parenttype": "Workflow Action",
+    "role": "PR Creator"
+   }
+  ],
+  "reference_doctype": "Material Request",
+  "reference_name": "PR/2025-2026/000031",
+  "status": "Completed",
+  "user": null,
+  "workflow_state": "Draft"
+ },
+ {
+  "completed_by": "Administrator",
+  "completed_by_role": "HOD",
+  "docstatus": 0,
+  "doctype": "Workflow Action",
+  "modified": "2026-01-15 22:32:43.806976",
+  "name": "a862fthm8h",
+  "permitted_roles": [
+   {
+    "parent": "a862fthm8h",
+    "parentfield": "permitted_roles",
+    "parenttype": "Workflow Action",
+    "role": "HOD"
+   }
+  ],
+  "reference_doctype": "Material Request",
+  "reference_name": "PR/2025-2026/000031",
+  "status": "Completed",
+  "user": null,
+  "workflow_state": "Pending HOD Approval"
+ },
+ {
+  "completed_by": "Administrator",
+  "completed_by_role": "CFAO",
+  "docstatus": 0,
+  "doctype": "Workflow Action",
+  "modified": "2026-01-15 22:32:44.887491",
+  "name": "a8gu6hkauv",
+  "permitted_roles": [
+   {
+    "parent": "a8gu6hkauv",
+    "parentfield": "permitted_roles",
+    "parenttype": "Workflow Action",
+    "role": "CFAO"
+   }
+  ],
+  "reference_doctype": "Material Request",
+  "reference_name": "PR/2025-2026/000031",
+  "status": "Completed",
+  "user": null,
+  "workflow_state": "Pending CFAO Approval"
+ },
+ {
+  "completed_by": "Administrator",
+  "completed_by_role": "PR Creator",
+  "docstatus": 0,
+  "doctype": "Workflow Action",
+  "modified": "2026-01-15 22:33:10.082956",
+  "name": "agce5cfor0",
+  "permitted_roles": [
+   {
+    "parent": "agce5cfor0",
+    "parentfield": "permitted_roles",
+    "parenttype": "Workflow Action",
+    "role": "PR Creator"
+   }
+  ],
+  "reference_doctype": "Supplier Quotation",
+  "reference_name": "SAL-QTN-2026-00006",
+  "status": "Completed",
+  "user": null,
+  "workflow_state": "Draft"
+ },
+ {
+  "completed_by": null,
+  "completed_by_role": null,
+  "docstatus": 0,
+  "doctype": "Workflow Action",
+  "modified": "2026-01-15 22:33:12.653427",
+  "name": "ah6cl6kjgs",
+  "permitted_roles": [
+   {
+    "parent": "ah6cl6kjgs",
+    "parentfield": "permitted_roles",
+    "parenttype": "Workflow Action",
+    "role": "CFAO"
+   }
+  ],
+  "reference_doctype": "Supplier Quotation",
+  "reference_name": "SAL-QTN-2026-00006",
+  "status": "Open",
+  "user": null,
+  "workflow_state": "Pending CFAO Approval"
+ },
+ {
+  "completed_by": "Administrator",
+  "completed_by_role": "PR Creator",
+  "docstatus": 0,
+  "doctype": "Workflow Action",
+  "modified": "2026-01-15 22:33:28.410685",
+  "name": "am4qftuat8",
+  "permitted_roles": [
+   {
+    "parent": "am4qftuat8",
+    "parentfield": "permitted_roles",
+    "parenttype": "Workflow Action",
+    "role": "PR Creator"
+   }
+  ],
+  "reference_doctype": "Supplier Quotation",
+  "reference_name": "SAL-QTN-2026-00007",
+  "status": "Completed",
+  "user": null,
+  "workflow_state": "Draft"
+ },
+ {
+  "completed_by": null,
+  "completed_by_role": null,
+  "docstatus": 0,
+  "doctype": "Workflow Action",
+  "modified": "2026-01-15 22:33:30.105118",
+  "name": "amldb567fu",
+  "permitted_roles": [
+   {
+    "parent": "amldb567fu",
+    "parentfield": "permitted_roles",
+    "parenttype": "Workflow Action",
+    "role": "CFAO"
+   }
+  ],
+  "reference_doctype": "Supplier Quotation",
+  "reference_name": "SAL-QTN-2026-00007",
+  "status": "Open",
+  "user": null,
+  "workflow_state": "Pending CFAO Approval"
+ },
+ {
+  "completed_by": "Administrator",
+  "completed_by_role": "PR Creator",
+  "docstatus": 0,
+  "doctype": "Workflow Action",
+  "modified": "2026-01-17 15:27:19.674208",
+  "name": "8fs5j4t8bi",
+  "permitted_roles": [
+   {
+    "parent": "8fs5j4t8bi",
+    "parentfield": "permitted_roles",
+    "parenttype": "Workflow Action",
+    "role": "PR Creator"
+   }
+  ],
+  "reference_doctype": "Material Request",
+  "reference_name": "PR/2025-2026/000042",
+  "status": "Completed",
+  "user": null,
+  "workflow_state": "Draft"
+ },
+ {
+  "completed_by": "Administrator",
+  "completed_by_role": "HOD",
+  "docstatus": 0,
+  "doctype": "Workflow Action",
+  "modified": "2026-01-17 15:30:20.220776",
+  "name": "a8a2ntecd3",
+  "permitted_roles": [
+   {
+    "parent": "a8a2ntecd3",
+    "parentfield": "permitted_roles",
+    "parenttype": "Workflow Action",
+    "role": "HOD"
+   }
+  ],
+  "reference_doctype": "Material Request",
+  "reference_name": "PR/2025-2026/000042",
+  "status": "Completed",
+  "user": null,
+  "workflow_state": "Pending HOD Approval"
+ },
+ {
+  "completed_by": "Administrator",
+  "completed_by_role": "CFAO",
+  "docstatus": 0,
+  "doctype": "Workflow Action",
+  "modified": "2026-01-17 15:51:26.315862",
+  "name": "mjvt9i3915",
+  "permitted_roles": [
+   {
+    "parent": "mjvt9i3915",
+    "parentfield": "permitted_roles",
+    "parenttype": "Workflow Action",
+    "role": "CFAO"
+   }
+  ],
+  "reference_doctype": "Material Request",
+  "reference_name": "PR/2025-2026/000042",
+  "status": "Completed",
+  "user": null,
+  "workflow_state": "Pending CFAO Approval"
+ },
+ {
+  "completed_by": "Administrator",
+  "completed_by_role": "PR Creator",
+  "docstatus": 0,
+  "doctype": "Workflow Action",
+  "modified": "2026-01-17 20:43:33.886984",
+  "name": "1pa6k4a5hv",
+  "permitted_roles": [
+   {
+    "parent": "1pa6k4a5hv",
+    "parentfield": "permitted_roles",
+    "parenttype": "Workflow Action",
+    "role": "PR Creator"
+   }
+  ],
+  "reference_doctype": "Material Request",
+  "reference_name": "PR/2025-2026/000056",
+  "status": "Completed",
+  "user": null,
+  "workflow_state": "Draft"
+ },
+ {
+  "completed_by": "Administrator",
+  "completed_by_role": "HOD",
+  "docstatus": 0,
+  "doctype": "Workflow Action",
+  "modified": "2026-01-17 20:43:40.922211",
+  "name": "1rhtnf8nec",
+  "permitted_roles": [
+   {
+    "parent": "1rhtnf8nec",
+    "parentfield": "permitted_roles",
+    "parenttype": "Workflow Action",
+    "role": "HOD"
+   }
+  ],
+  "reference_doctype": "Material Request",
+  "reference_name": "PR/2025-2026/000056",
+  "status": "Completed",
+  "user": null,
+  "workflow_state": "Pending HOD Approval"
+ },
+ {
+  "completed_by": "Administrator",
+  "completed_by_role": "CFAO",
+  "docstatus": 0,
+  "doctype": "Workflow Action",
+  "modified": "2026-01-17 20:43:57.011164",
+  "name": "20ibd6j5d7",
+  "permitted_roles": [
+   {
+    "parent": "20ibd6j5d7",
+    "parentfield": "permitted_roles",
+    "parenttype": "Workflow Action",
+    "role": "CFAO"
+   }
+  ],
+  "reference_doctype": "Material Request",
+  "reference_name": "PR/2025-2026/000056",
+  "status": "Completed",
+  "user": null,
+  "workflow_state": "Pending CFAO Approval"
+ },
+ {
+  "completed_by": null,
+  "completed_by_role": null,
+  "docstatus": 0,
+  "doctype": "Workflow Action",
+  "modified": "2026-01-17 20:44:19.611371",
+  "name": "27khs1p9rm",
+  "permitted_roles": [
+   {
+    "parent": "27khs1p9rm",
+    "parentfield": "permitted_roles",
+    "parenttype": "Workflow Action",
+    "role": "Admin"
+   }
+  ],
+  "reference_doctype": "Material Request",
+  "reference_name": "PR/2025-2026/000056",
+  "status": "Open",
+  "user": null,
+  "workflow_state": "Approved"
+ },
+ {
+  "completed_by": null,
+  "completed_by_role": null,
+  "docstatus": 0,
+  "doctype": "Workflow Action",
+  "modified": "2026-01-19 12:04:16.149984",
+  "name": "90h3djmtak",
+  "permitted_roles": [
+   {
+    "parent": "90h3djmtak",
+    "parentfield": "permitted_roles",
+    "parenttype": "Workflow Action",
+    "role": "Purchase User"
+   }
+  ],
+  "reference_doctype": "Purchase Order",
+  "reference_name": "PO/2025-2026/0014",
+  "status": "Open",
+  "user": null,
+  "workflow_state": "Draft"
+ },
+ {
+  "completed_by": "Administrator",
+  "completed_by_role": "PR Creator",
+  "docstatus": 0,
+  "doctype": "Workflow Action",
+  "modified": "2026-01-21 12:29:38.536620",
+  "name": "fc9gckccju",
+  "permitted_roles": [
+   {
+    "parent": "fc9gckccju",
+    "parentfield": "permitted_roles",
+    "parenttype": "Workflow Action",
+    "role": "PR Creator"
+   }
+  ],
+  "reference_doctype": "Material Request",
+  "reference_name": "PR/2025-2026/000057",
+  "status": "Completed",
+  "user": null,
+  "workflow_state": "Draft"
+ },
+ {
+  "completed_by": "Administrator",
+  "completed_by_role": "HOD",
+  "docstatus": 0,
+  "doctype": "Workflow Action",
+  "modified": "2026-01-21 12:29:41.208569",
+  "name": "fd4uerrksr",
+  "permitted_roles": [
+   {
+    "parent": "fd4uerrksr",
+    "parentfield": "permitted_roles",
+    "parenttype": "Workflow Action",
+    "role": "HOD"
+   }
+  ],
+  "reference_doctype": "Material Request",
+  "reference_name": "PR/2025-2026/000057",
+  "status": "Completed",
+  "user": null,
+  "workflow_state": "Pending HOD Approval"
+ },
+ {
+  "completed_by": "Administrator",
+  "completed_by_role": "CFAO",
+  "docstatus": 0,
+  "doctype": "Workflow Action",
+  "modified": "2026-01-21 12:29:44.066009",
+  "name": "fe0c25k368",
+  "permitted_roles": [
+   {
+    "parent": "fe0c25k368",
+    "parentfield": "permitted_roles",
+    "parenttype": "Workflow Action",
+    "role": "CFAO"
+   }
+  ],
+  "reference_doctype": "Material Request",
+  "reference_name": "PR/2025-2026/000057",
+  "status": "Completed",
+  "user": null,
+  "workflow_state": "Pending CFAO Approval"
+ },
+ {
+  "completed_by": null,
+  "completed_by_role": null,
+  "docstatus": 0,
+  "doctype": "Workflow Action",
+  "modified": "2026-01-21 12:29:45.473602",
+  "name": "feeoq4okab",
+  "permitted_roles": [
+   {
+    "parent": "feeoq4okab",
+    "parentfield": "permitted_roles",
+    "parenttype": "Workflow Action",
+    "role": "HOD"
+   }
+  ],
+  "reference_doctype": "Material Request",
+  "reference_name": "PR/2025-2026/000057",
+  "status": "Open",
+  "user": null,
+  "workflow_state": "Rejected by CFAO"
+ },
+ {
+  "completed_by": null,
+  "completed_by_role": null,
+  "docstatus": 0,
+  "doctype": "Workflow Action",
+  "modified": "2026-01-21 15:26:28.406844",
+  "name": "mvs7lgr1n0",
+  "permitted_roles": [
+   {
+    "parent": "mvs7lgr1n0",
+    "parentfield": "permitted_roles",
+    "parenttype": "Workflow Action",
+    "role": "PR Creator"
+   }
+  ],
+  "reference_doctype": "Material Request",
+  "reference_name": "PR/2025-2026/000058",
+  "status": "Open",
+  "user": null,
+  "workflow_state": "Draft"
+ },
+ {
+  "completed_by": "Administrator",
+  "completed_by_role": "HOD",
+  "docstatus": 0,
+  "doctype": "Workflow Action",
+  "modified": "2026-02-02 12:52:40.970049",
+  "name": "9s9seokisj",
+  "permitted_roles": [
+   {
+    "parent": "9s9seokisj",
+    "parentfield": "permitted_roles",
+    "parenttype": "Workflow Action",
+    "role": "HOD"
+   }
+  ],
+  "reference_doctype": "Material Request",
+  "reference_name": "PR/26-27/000008",
+  "status": "Completed",
+  "user": null,
+  "workflow_state": "Draft"
+ },
+ {
+  "completed_by": "Administrator",
+  "completed_by_role": "HOD",
+  "docstatus": 0,
+  "doctype": "Workflow Action",
+  "modified": "2026-02-02 12:52:46.281500",
+  "name": "9tu0et395i",
+  "permitted_roles": [
+   {
+    "parent": "9tu0et395i",
+    "parentfield": "permitted_roles",
+    "parenttype": "Workflow Action",
+    "role": "HOD"
+   }
+  ],
+  "reference_doctype": "Material Request",
+  "reference_name": "PR/26-27/000008",
+  "status": "Completed",
+  "user": null,
+  "workflow_state": "Pending HOD Approval"
+ },
+ {
+  "completed_by": "Administrator",
+  "completed_by_role": "CFAO",
+  "docstatus": 0,
+  "doctype": "Workflow Action",
+  "modified": "2026-02-02 12:52:49.213439",
+  "name": "9usnt4ifai",
+  "permitted_roles": [
+   {
+    "parent": "9usnt4ifai",
+    "parentfield": "permitted_roles",
+    "parenttype": "Workflow Action",
+    "role": "CFAO"
+   }
+  ],
+  "reference_doctype": "Material Request",
+  "reference_name": "PR/26-27/000008",
+  "status": "Completed",
+  "user": null,
+  "workflow_state": "Pending CFAO Approval"
+ },
+ {
+  "completed_by": null,
+  "completed_by_role": null,
+  "docstatus": 0,
+  "doctype": "Workflow Action",
+  "modified": "2026-02-02 12:52:53.437222",
+  "name": "a06gi46pos",
+  "permitted_roles": [
+   {
+    "parent": "a06gi46pos",
+    "parentfield": "permitted_roles",
+    "parenttype": "Workflow Action",
+    "role": "HOD"
+   }
+  ],
+  "reference_doctype": "Comparative Statement",
+  "reference_name": "CS/26-27/0001",
+  "status": "Open",
+  "user": null,
+  "workflow_state": "Draft"
+ },
+ {
+  "completed_by": null,
+  "completed_by_role": null,
+  "docstatus": 0,
+  "doctype": "Workflow Action",
+  "modified": "2026-02-02 12:52:53.473988",
+  "name": "a06vvuns32",
+  "permitted_roles": [
+   {
+    "parent": "a06vvuns32",
+    "parentfield": "permitted_roles",
+    "parenttype": "Workflow Action",
+    "role": "Admin"
+   }
+  ],
+  "reference_doctype": "Material Request",
+  "reference_name": "PR/26-27/000008",
+  "status": "Open",
+  "user": null,
+  "workflow_state": "Approved"
+ },
+ {
+  "completed_by": "Administrator",
+  "completed_by_role": "Purchase User",
+  "docstatus": 0,
+  "doctype": "Workflow Action",
+  "modified": "2026-02-02 12:53:21.836488",
+  "name": "a920tt6ocf",
+  "permitted_roles": [
+   {
+    "parent": "a920tt6ocf",
+    "parentfield": "permitted_roles",
+    "parenttype": "Workflow Action",
+    "role": "Purchase User"
+   }
+  ],
+  "reference_doctype": "Purchase Order",
+  "reference_name": "PO/26-27/0009",
+  "status": "Completed",
+  "user": null,
+  "workflow_state": "Draft"
+ },
+ {
+  "completed_by": "Administrator",
+  "completed_by_role": "CFAO",
+  "docstatus": 0,
+  "doctype": "Workflow Action",
+  "modified": "2026-02-02 12:53:26.297554",
+  "name": "aaf21k0cf7",
+  "permitted_roles": [
+   {
+    "parent": "aaf21k0cf7",
+    "parentfield": "permitted_roles",
+    "parenttype": "Workflow Action",
+    "role": "CFAO"
+   }
+  ],
+  "reference_doctype": "Purchase Order",
+  "reference_name": "PO/26-27/0009",
+  "status": "Completed",
+  "user": null,
+  "workflow_state": "Pending CFAO Approval"
+ },
+ {
+  "completed_by": null,
+  "completed_by_role": null,
+  "docstatus": 0,
+  "doctype": "Workflow Action",
+  "modified": "2026-02-02 12:53:29.232877",
+  "name": "abcgu046rn",
+  "permitted_roles": [
+   {
+    "parent": "abcgu046rn",
+    "parentfield": "permitted_roles",
+    "parenttype": "Workflow Action",
+    "role": "Admin"
+   }
+  ],
+  "reference_doctype": "Purchase Order",
+  "reference_name": "PO/26-27/0009",
+  "status": "Open",
+  "user": null,
+  "workflow_state": "Completed"
+ },
+ {
+  "completed_by": null,
+  "completed_by_role": null,
+  "docstatus": 0,
+  "doctype": "Workflow Action",
+  "modified": "2026-02-02 15:40:43.510479",
+  "name": "cb3nvdqt7u",
+  "permitted_roles": [
+   {
+    "parent": "cb3nvdqt7u",
+    "parentfield": "permitted_roles",
+    "parenttype": "Workflow Action",
+    "role": "All"
+   }
+  ],
+  "reference_doctype": "Delivery Note",
+  "reference_name": "DO/26-27/0001",
+  "status": "Open",
+  "user": null,
+  "workflow_state": "Draft"
+ },
+ {
+  "completed_by": "Administrator",
+  "completed_by_role": "HOD",
+  "docstatus": 0,
+  "doctype": "Workflow Action",
+  "modified": "2026-02-02 16:06:36.191675",
+  "name": "rg9rr8u0rg",
+  "permitted_roles": [
+   {
+    "parent": "rg9rr8u0rg",
+    "parentfield": "permitted_roles",
+    "parenttype": "Workflow Action",
+    "role": "HOD"
+   }
+  ],
+  "reference_doctype": "Material Request",
+  "reference_name": "PR/26-27/000009",
+  "status": "Completed",
+  "user": null,
+  "workflow_state": "Draft"
+ },
+ {
+  "completed_by": "Administrator",
+  "completed_by_role": "HOD",
+  "docstatus": 0,
+  "doctype": "Workflow Action",
+  "modified": "2026-02-02 16:06:47.775053",
+  "name": "rjte6dtook",
+  "permitted_roles": [
+   {
+    "parent": "rjte6dtook",
+    "parentfield": "permitted_roles",
+    "parenttype": "Workflow Action",
+    "role": "HOD"
+   }
+  ],
+  "reference_doctype": "Material Request",
+  "reference_name": "PR/26-27/000009",
+  "status": "Completed",
+  "user": null,
+  "workflow_state": "Pending HOD Approval"
+ },
+ {
+  "completed_by": "Administrator",
+  "completed_by_role": "CFAO",
+  "docstatus": 0,
+  "doctype": "Workflow Action",
+  "modified": "2026-02-02 16:06:50.606328",
+  "name": "rkqkl2slnh",
+  "permitted_roles": [
+   {
+    "parent": "rkqkl2slnh",
+    "parentfield": "permitted_roles",
+    "parenttype": "Workflow Action",
+    "role": "CFAO"
+   }
+  ],
+  "reference_doctype": "Material Request",
+  "reference_name": "PR/26-27/000009",
+  "status": "Completed",
+  "user": null,
+  "workflow_state": "Pending CFAO Approval"
+ },
+ {
+  "completed_by": null,
+  "completed_by_role": null,
+  "docstatus": 0,
+  "doctype": "Workflow Action",
+  "modified": "2026-02-02 16:06:53.957468",
+  "name": "rlrc52i0n0",
+  "permitted_roles": [
+   {
+    "parent": "rlrc52i0n0",
+    "parentfield": "permitted_roles",
+    "parenttype": "Workflow Action",
+    "role": "HOD"
+   }
+  ],
+  "reference_doctype": "Comparative Statement",
+  "reference_name": "CS/26-27/0002",
+  "status": "Open",
+  "user": null,
+  "workflow_state": "Draft"
+ },
+ {
+  "completed_by": null,
+  "completed_by_role": null,
+  "docstatus": 0,
+  "doctype": "Workflow Action",
+  "modified": "2026-02-02 16:06:53.967689",
+  "name": "rlrge35eqt",
+  "permitted_roles": [
+   {
+    "parent": "rlrge35eqt",
+    "parentfield": "permitted_roles",
+    "parenttype": "Workflow Action",
+    "role": "Admin"
+   }
+  ],
+  "reference_doctype": "Material Request",
+  "reference_name": "PR/26-27/000009",
+  "status": "Open",
+  "user": null,
+  "workflow_state": "Approved"
+ },
+ {
+  "completed_by": "Administrator",
+  "completed_by_role": "Purchase User",
+  "docstatus": 0,
+  "doctype": "Workflow Action",
+  "modified": "2026-02-02 16:07:28.652218",
+  "name": "s0mbrr6dlp",
+  "permitted_roles": [
+   {
+    "parent": "s0mbrr6dlp",
+    "parentfield": "permitted_roles",
+    "parenttype": "Workflow Action",
+    "role": "Purchase User"
+   }
+  ],
+  "reference_doctype": "Purchase Order",
+  "reference_name": "PO/26-27/0010",
+  "status": "Completed",
+  "user": null,
+  "workflow_state": "Draft"
+ },
+ {
+  "completed_by": "Administrator",
+  "completed_by_role": "CFAO",
+  "docstatus": 0,
+  "doctype": "Workflow Action",
+  "modified": "2026-02-02 16:07:33.202314",
+  "name": "s24lpd3fo8",
+  "permitted_roles": [
+   {
+    "parent": "s24lpd3fo8",
+    "parentfield": "permitted_roles",
+    "parenttype": "Workflow Action",
+    "role": "CFAO"
+   }
+  ],
+  "reference_doctype": "Purchase Order",
+  "reference_name": "PO/26-27/0010",
+  "status": "Completed",
+  "user": null,
+  "workflow_state": "Pending CFAO Approval"
+ },
+ {
+  "completed_by": null,
+  "completed_by_role": null,
+  "docstatus": 0,
+  "doctype": "Workflow Action",
+  "modified": "2026-02-02 16:07:35.951896",
+  "name": "s2vf80fk5i",
+  "permitted_roles": [
+   {
+    "parent": "s2vf80fk5i",
+    "parentfield": "permitted_roles",
+    "parenttype": "Workflow Action",
+    "role": "Admin"
+   }
+  ],
+  "reference_doctype": "Purchase Order",
+  "reference_name": "PO/26-27/0010",
+  "status": "Open",
+  "user": null,
+  "workflow_state": "Completed"
+ },
+ {
+  "completed_by": "Administrator",
+  "completed_by_role": "HOD",
+  "docstatus": 0,
+  "doctype": "Workflow Action",
+  "modified": "2026-02-02 16:44:49.550303",
+  "name": "hsvsdpjkg0",
+  "permitted_roles": [
+   {
+    "parent": "hsvsdpjkg0",
+    "parentfield": "permitted_roles",
+    "parenttype": "Workflow Action",
+    "role": "HOD"
+   }
+  ],
+  "reference_doctype": "Material Request",
+  "reference_name": "PR/26-27/000010",
+  "status": "Completed",
+  "user": null,
+  "workflow_state": "Draft"
+ },
+ {
+  "completed_by": "Administrator",
+  "completed_by_role": "HOD",
+  "docstatus": 0,
+  "doctype": "Workflow Action",
+  "modified": "2026-02-02 16:44:56.523992",
+  "name": "hv5h9urp0a",
+  "permitted_roles": [
+   {
+    "parent": "hv5h9urp0a",
+    "parentfield": "permitted_roles",
+    "parenttype": "Workflow Action",
+    "role": "HOD"
+   }
+  ],
+  "reference_doctype": "Material Request",
+  "reference_name": "PR/26-27/000010",
+  "status": "Completed",
+  "user": null,
+  "workflow_state": "Pending HOD Approval"
+ },
+ {
+  "completed_by": "Administrator",
+  "completed_by_role": "CFAO",
+  "docstatus": 0,
+  "doctype": "Workflow Action",
+  "modified": "2026-02-02 16:45:00.571344",
+  "name": "i0dmvvj2ss",
+  "permitted_roles": [
+   {
+    "parent": "i0dmvvj2ss",
+    "parentfield": "permitted_roles",
+    "parenttype": "Workflow Action",
+    "role": "CFAO"
+   }
+  ],
+  "reference_doctype": "Material Request",
+  "reference_name": "PR/26-27/000010",
+  "status": "Completed",
+  "user": null,
+  "workflow_state": "Pending CFAO Approval"
+ },
+ {
+  "completed_by": null,
+  "completed_by_role": null,
+  "docstatus": 0,
+  "doctype": "Workflow Action",
+  "modified": "2026-02-02 16:45:03.831651",
+  "name": "i1ek0gkfmk",
+  "permitted_roles": [
+   {
+    "parent": "i1ek0gkfmk",
+    "parentfield": "permitted_roles",
+    "parenttype": "Workflow Action",
+    "role": "HOD"
+   }
+  ],
+  "reference_doctype": "Comparative Statement",
+  "reference_name": "CS/26-27/0003",
+  "status": "Open",
+  "user": null,
+  "workflow_state": "Draft"
+ },
+ {
+  "completed_by": null,
+  "completed_by_role": null,
+  "docstatus": 0,
+  "doctype": "Workflow Action",
+  "modified": "2026-02-02 16:45:03.840683",
+  "name": "i1e8afds8b",
+  "permitted_roles": [
+   {
+    "parent": "i1e8afds8b",
+    "parentfield": "permitted_roles",
+    "parenttype": "Workflow Action",
+    "role": "Admin"
+   }
+  ],
+  "reference_doctype": "Material Request",
+  "reference_name": "PR/26-27/000010",
+  "status": "Open",
+  "user": null,
+  "workflow_state": "Approved"
+ },
+ {
+  "completed_by": "Administrator",
+  "completed_by_role": "Purchase User",
+  "docstatus": 0,
+  "doctype": "Workflow Action",
+  "modified": "2026-02-02 16:45:47.102774",
+  "name": "ievrheb6ij",
+  "permitted_roles": [
+   {
+    "parent": "ievrheb6ij",
+    "parentfield": "permitted_roles",
+    "parenttype": "Workflow Action",
+    "role": "Purchase User"
+   }
+  ],
+  "reference_doctype": "Purchase Order",
+  "reference_name": "PO/26-27/0011",
+  "status": "Completed",
+  "user": null,
+  "workflow_state": "Draft"
+ },
+ {
+  "completed_by": "Administrator",
+  "completed_by_role": "CFAO",
+  "docstatus": 0,
+  "doctype": "Workflow Action",
+  "modified": "2026-02-02 17:07:04.243639",
+  "name": "uu2coku3s0",
+  "permitted_roles": [
+   {
+    "parent": "uu2coku3s0",
+    "parentfield": "permitted_roles",
+    "parenttype": "Workflow Action",
+    "role": "CFAO"
+   }
+  ],
+  "reference_doctype": "Purchase Order",
+  "reference_name": "PO/26-27/0011",
+  "status": "Completed",
+  "user": null,
+  "workflow_state": "Pending CFAO Approval"
+ },
+ {
+  "completed_by": "Administrator",
+  "completed_by_role": "Admin",
+  "docstatus": 0,
+  "doctype": "Workflow Action",
+  "modified": "2026-02-02 17:24:54.487037",
+  "name": "9cg9b08jmm",
+  "permitted_roles": [
+   {
+    "parent": "9cg9b08jmm",
+    "parentfield": "permitted_roles",
+    "parenttype": "Workflow Action",
+    "role": "Admin"
+   }
+  ],
+  "reference_doctype": "Purchase Order",
+  "reference_name": "PO/26-27/0011",
+  "status": "Completed",
+  "user": null,
+  "workflow_state": "Completed"
+ },
+ {
+  "completed_by": "Administrator",
+  "completed_by_role": "Purchase User",
+  "docstatus": 0,
+  "doctype": "Workflow Action",
+  "modified": "2026-02-02 17:26:13.493364",
+  "name": "a5657auqj6",
+  "permitted_roles": [
+   {
+    "parent": "a5657auqj6",
+    "parentfield": "permitted_roles",
+    "parenttype": "Workflow Action",
+    "role": "Purchase User"
+   }
+  ],
+  "reference_doctype": "Purchase Order",
+  "reference_name": "PO/26-27/0012",
+  "status": "Completed",
+  "user": null,
+  "workflow_state": "Draft"
+ },
+ {
+  "completed_by": "Administrator",
+  "completed_by_role": "CFAO",
+  "docstatus": 0,
+  "doctype": "Workflow Action",
+  "modified": "2026-02-02 17:26:17.310293",
+  "name": "a6dfg7envh",
+  "permitted_roles": [
+   {
+    "parent": "a6dfg7envh",
+    "parentfield": "permitted_roles",
+    "parenttype": "Workflow Action",
+    "role": "CFAO"
+   }
+  ],
+  "reference_doctype": "Purchase Order",
+  "reference_name": "PO/26-27/0012",
+  "status": "Completed",
+  "user": null,
+  "workflow_state": "Pending CFAO Approval"
+ },
+ {
+  "completed_by": "Administrator",
+  "completed_by_role": "Admin",
+  "docstatus": 0,
+  "doctype": "Workflow Action",
+  "modified": "2026-02-02 17:26:23.509426",
+  "name": "a8bj0fu9dt",
+  "permitted_roles": [
+   {
+    "parent": "a8bj0fu9dt",
+    "parentfield": "permitted_roles",
+    "parenttype": "Workflow Action",
+    "role": "Admin"
+   }
+  ],
+  "reference_doctype": "Purchase Order",
+  "reference_name": "PO/26-27/0012",
+  "status": "Completed",
+  "user": null,
+  "workflow_state": "Completed"
+ },
+ {
+  "completed_by": "Administrator",
+  "completed_by_role": "Purchase User",
+  "docstatus": 0,
+  "doctype": "Workflow Action",
+  "modified": "2026-02-02 17:34:51.167117",
+  "name": "f6v8e31dpk",
+  "permitted_roles": [
+   {
+    "parent": "f6v8e31dpk",
+    "parentfield": "permitted_roles",
+    "parenttype": "Workflow Action",
+    "role": "Purchase User"
+   }
+  ],
+  "reference_doctype": "Purchase Order",
+  "reference_name": "PO/26-27/0041",
+  "status": "Completed",
+  "user": null,
+  "workflow_state": "Draft"
+ },
+ {
+  "completed_by": "Administrator",
+  "completed_by_role": "CFAO",
+  "docstatus": 0,
+  "doctype": "Workflow Action",
+  "modified": "2026-02-02 17:35:29.485978",
+  "name": "fiuec9mhg7",
+  "permitted_roles": [
+   {
+    "parent": "fiuec9mhg7",
+    "parentfield": "permitted_roles",
+    "parenttype": "Workflow Action",
+    "role": "CFAO"
+   }
+  ],
+  "reference_doctype": "Purchase Order",
+  "reference_name": "PO/26-27/0041",
+  "status": "Completed",
+  "user": null,
+  "workflow_state": "Pending CFAO Approval"
+ },
+ {
+  "completed_by": "Administrator",
+  "completed_by_role": "Admin",
+  "docstatus": 0,
+  "doctype": "Workflow Action",
+  "modified": "2026-02-02 17:35:33.544739",
+  "name": "fk787k18pe",
+  "permitted_roles": [
+   {
+    "parent": "fk787k18pe",
+    "parentfield": "permitted_roles",
+    "parenttype": "Workflow Action",
+    "role": "Admin"
+   }
+  ],
+  "reference_doctype": "Purchase Order",
+  "reference_name": "PO/26-27/0041",
+  "status": "Completed",
+  "user": null,
+  "workflow_state": "Completed"
+ },
+ {
+  "completed_by": "Administrator",
+  "completed_by_role": "Purchase User",
+  "docstatus": 0,
+  "doctype": "Workflow Action",
+  "modified": "2026-02-02 17:45:33.904947",
+  "name": "lfrru49cc1",
+  "permitted_roles": [
+   {
+    "parent": "lfrru49cc1",
+    "parentfield": "permitted_roles",
+    "parenttype": "Workflow Action",
+    "role": "Purchase User"
+   }
+  ],
+  "reference_doctype": "Purchase Order",
+  "reference_name": "PO/26-27/0042",
+  "status": "Completed",
+  "user": null,
+  "workflow_state": "Draft"
+ },
+ {
+  "completed_by": "Administrator",
+  "completed_by_role": "CFAO",
+  "docstatus": 0,
+  "doctype": "Workflow Action",
+  "modified": "2026-02-02 17:45:47.047715",
+  "name": "ljuu992gda",
+  "permitted_roles": [
+   {
+    "parent": "ljuu992gda",
+    "parentfield": "permitted_roles",
+    "parenttype": "Workflow Action",
+    "role": "CFAO"
+   }
+  ],
+  "reference_doctype": "Purchase Order",
+  "reference_name": "PO/26-27/0042",
+  "status": "Completed",
+  "user": null,
+  "workflow_state": "Pending CFAO Approval"
+ },
+ {
+  "completed_by": "Administrator",
+  "completed_by_role": "Admin",
+  "docstatus": 0,
+  "doctype": "Workflow Action",
+  "modified": "2026-02-02 17:46:05.461272",
+  "name": "lpmvtln744",
+  "permitted_roles": [
+   {
+    "parent": "lpmvtln744",
+    "parentfield": "permitted_roles",
+    "parenttype": "Workflow Action",
+    "role": "Admin"
+   }
+  ],
+  "reference_doctype": "Purchase Order",
+  "reference_name": "PO/26-27/0042",
+  "status": "Completed",
+  "user": null,
+  "workflow_state": "Completed"
+ },
+ {
+  "completed_by": "Administrator",
+  "completed_by_role": "Purchase User",
+  "docstatus": 0,
+  "doctype": "Workflow Action",
+  "modified": "2026-02-02 17:51:35.871342",
+  "name": "p0ufnj1meh",
+  "permitted_roles": [
+   {
+    "parent": "p0ufnj1meh",
+    "parentfield": "permitted_roles",
+    "parenttype": "Workflow Action",
+    "role": "Purchase User"
+   }
+  ],
+  "reference_doctype": "Purchase Order",
+  "reference_name": "PO/26-27/0043",
+  "status": "Completed",
+  "user": null,
+  "workflow_state": "Draft"
+ },
+ {
+  "completed_by": null,
+  "completed_by_role": null,
+  "docstatus": 0,
+  "doctype": "Workflow Action",
+  "modified": "2026-02-02 18:04:15.919968",
+  "name": "0efgkq0sht",
+  "permitted_roles": [
+   {
+    "parent": "0efgkq0sht",
+    "parentfield": "permitted_roles",
+    "parenttype": "Workflow Action",
+    "role": "CFAO"
+   }
+  ],
+  "reference_doctype": "Purchase Order",
+  "reference_name": "PO/26-27/0043",
+  "status": "Open",
+  "user": null,
+  "workflow_state": "Pending CFAO Approval"
+ }
+]

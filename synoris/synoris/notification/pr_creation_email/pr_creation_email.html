@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>ANU Notification: PR Number {{ doc.name }}</title>
+</head>
+
+<body style="margin:0;padding:0;background:#f5f5f5;font-family:Arial, Helvetica, sans-serif;">
+
+<table width="100%" cellpadding="0" cellspacing="0" style="background:#f5f5f5;padding:20px 0;">
+  <tr>
+    <td align="center">
+
+      <!-- MAIN CONTAINER -->
+      <table width="700" cellpadding="0" cellspacing="0" style="background:#ffffff;border:1px solid #ddd;">
+
+        <!-- HEADER -->
+        <tr>
+          <td style="padding:15px 20px;border-bottom:2px solid #f2a900;">
+            <b style="font-size:14px;color:#333;">
+              ANU Notification: PR Number : {{ doc.name }}
+            </b>
+          </td>
+        </tr>
+
+        <!-- MESSAGE -->
+        <tr>
+          <td style="padding:20px;font-size:13px;color:#333;">
+            <p>Dear Sir/Madam,</p>
+            <p><b>Your new Procurement Requisition has been raised.</b></p>
+          </td>
+        </tr>
+
+        <!-- SUMMARY SECTION -->
+        <tr>
+          <td style="padding:10px 20px;">
+            <table width="100%" cellpadding="0" cellspacing="0">
+              <tr align="center" style="font-size:12px;color:#555;">
+
+                <td width="33%">
+                  <b>Solution Name</b><br>
+                  Procurement and Inventory
+                </td>
+
+                <td width="33%">
+                  <b>Transaction Date</b><br>
+                  {{ doc.transaction_date }}
+                </td>
+
+                <td width="33%">
+                  <b>Entity Name</b><br>
+                  Procurement Requisition
+                </td>
+
+              </tr>
+            </table>
+          </td>
+        </tr>
+
+        <!-- PR DETAILS -->
+        <tr>
+          <td style="padding:20px;">
+            <table width="100%" cellpadding="6" cellspacing="0"
+                   style="border:1px solid #ccc;font-size:12px;color:#333;">
+
+              <tr style="background:#f7f7f7;">
+                <td colspan="2"><b>Procurement Requisition Details</b></td>
+              </tr>
+
+              <tr>
+                <td width="50%">
+                  <b>PR Number:</b> {{ doc.name }}
+                </td>
+                <td width="50%">
+                  <b>Requested By:</b> {{ doc.owner }}
+                </td>
+              </tr>
+
+              <tr>
+                <td>
+                  <b>Source Site:</b> Anant National University
+                </td>
+                <td>
+                  <b>Delivery Site:</b> Anant National University
+                </td>
+              </tr>
+
+              <tr>
+                <td>
+                  <b>WF Status:</b> {{ doc.workflow_state or "Submitted" }}
+                </td>
+                <td></td>
+              </tr>
+
+            </table>
+
+            <p style="margin-top:10px;font-size:12px;">
+              For Preconfigured report :
+              <a href="{{ frappe.utils.get_url() }}/app/material-request/{{ doc.name }}" style="color:#7a1fa2;">Click here</a>
+            </p>
+          </td>
+        </tr>
+
+        <!-- NOTE -->
+        <tr>
+          <td style="padding:15px 20px;font-size:11px;color:#b36b00;">
+            <b>Note :</b> Please ensure you have the individual's explicit consent before entering his or her personal data.
+            This consent is required for the collection and use of personal data for identified purposes.
+          </td>
+        </tr>
+
+        <!-- FOOTER -->
+        <tr>
+          <td style="padding:15px 20px;border-top:1px solid #ddd;font-size:11px;color:#555;">
+            <b>To Contact ANU Procurement</b><br>
+            Email: purchase@anu.edu.in
+          </td>
+        </tr>
+
+        <!-- POWERED BY -->
+        <tr>
+          <td align="right" style="padding:10px 20px;font-size:11px;color:#777;">
+            Powered by <b>ANU</b>
+          </td>
+        </tr>
+
+      </table>
+      <!-- END MAIN CONTAINER -->
+
+    </td>
+  </tr>
+</table>
+
+</body>
+</html>

@@ -1,0 +1,182 @@
+[
+ {
+  "docstatus": 0,
+  "doctype": "Workflow State",
+  "icon": "ok-sign",
+  "modified": "2025-12-22 10:23:08.596575",
+  "name": "Approved",
+  "style": "Success",
+  "workflow_state_name": "Approved"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Workflow State",
+  "icon": "question-sign",
+  "modified": "2025-12-22 10:23:08.593340",
+  "name": "Pending",
+  "style": "",
+  "workflow_state_name": "Pending"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Workflow State",
+  "icon": "",
+  "modified": "2025-12-24 15:34:13.133985",
+  "name": "Processing",
+  "style": "",
+  "workflow_state_name": "Processing"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Workflow State",
+  "icon": "",
+  "modified": "2025-12-24 15:34:56.467401",
+  "name": "Returned",
+  "style": "",
+  "workflow_state_name": "Returned"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Workflow State",
+  "icon": "",
+  "modified": "2025-12-24 16:55:50.413947",
+  "name": "CFAO Approved",
+  "style": "",
+  "workflow_state_name": "CFAO Approved"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Workflow State",
+  "icon": "",
+  "modified": "2025-12-24 16:56:44.837156",
+  "name": "Provost Approved",
+  "style": "",
+  "workflow_state_name": "Provost Approved"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Workflow State",
+  "icon": "",
+  "modified": "2025-12-24 16:41:23.226259",
+  "name": "PO Submitted",
+  "style": "",
+  "workflow_state_name": "PO Submitted"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Workflow State",
+  "icon": "",
+  "modified": "2025-12-24 15:34:33.622823",
+  "name": "Completed",
+  "style": "",
+  "workflow_state_name": "Completed"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Workflow State",
+  "icon": "",
+  "modified": "2025-12-18 18:17:20.459339",
+  "name": "Pending Procurement",
+  "style": "",
+  "workflow_state_name": "Pending Procurement"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Workflow State",
+  "icon": "remove",
+  "modified": "2025-12-22 10:23:08.599518",
+  "name": "Rejected",
+  "style": "Danger",
+  "workflow_state_name": "Rejected"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Workflow State",
+  "icon": "",
+  "modified": "2025-12-24 17:04:24.333435",
+  "name": "Rejected by CFAO",
+  "style": "",
+  "workflow_state_name": "Rejected by CFAO"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Workflow State",
+  "icon": "",
+  "modified": "2025-12-26 19:07:59.576358",
+  "name": "Rejected by HOD",
+  "style": "",
+  "workflow_state_name": "Rejected by HOD"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Workflow State",
+  "icon": "",
+  "modified": "2025-12-25 18:39:55.364297",
+  "name": "Rejected by Provost",
+  "style": "",
+  "workflow_state_name": "Rejected by Provost"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Workflow State",
+  "icon": "",
+  "modified": "2026-01-15 12:00:09.700728",
+  "name": "Pending Admin Approval",
+  "style": "",
+  "workflow_state_name": "Pending Admin Approval"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Workflow State",
+  "icon": "",
+  "modified": "2025-12-24 15:35:33.496634",
+  "name": "Cancelled",
+  "style": "",
+  "workflow_state_name": "Cancelled"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Workflow State",
+  "icon": "",
+  "modified": "2025-12-19 17:09:46.971081",
+  "name": "Pending Provost Approval",
+  "style": "",
+  "workflow_state_name": "Pending Provost Approval"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Workflow State",
+  "icon": "",
+  "modified": "2025-12-18 18:16:16.848588",
+  "name": "Pending HOD Approval",
+  "style": "",
+  "workflow_state_name": "Pending HOD Approval"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Workflow State",
+  "icon": "",
+  "modified": "2025-12-18 18:16:55.770210",
+  "name": "Pending CFAO Approval",
+  "style": "",
+  "workflow_state_name": "Pending CFAO Approval"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Workflow State",
+  "icon": "",
+  "modified": "2026-01-15 12:00:33.893433",
+  "name": "Rejected by Admin",
+  "style": "",
+  "workflow_state_name": "Rejected by Admin"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Workflow State",
+  "icon": "",
+  "modified": "2025-12-22 13:17:06.848493",
+  "name": "Draft",
+  "style": "Primary",
+  "workflow_state_name": "Draft"
+ }
+]

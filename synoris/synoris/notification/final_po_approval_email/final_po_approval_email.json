@@ -1,0 +1,35 @@
+{
+ "attach_files": "",
+ "attach_print": 0,
+ "channel": "Email",
+ "condition": "doc.workflow_state == \"Approved by Provost\"\r\n",
+ "creation": "2026-01-06 00:30:50.117756",
+ "days_in_advance": 0,
+ "docstatus": 0,
+ "doctype": "Notification",
+ "document_type": "Purchase Order",
+ "enabled": 1,
+ "event": "Submit",
+ "idx": 0,
+ "is_standard": 1,
+ "message": "<!DOCTYPE html>\r\n<html>\r\n<head>\r\n  <meta charset=\"UTF-8\">\r\n  <title>ANU Notification: PO Number {{ doc.name }}</title>\r\n</head>\r\n\r\n<body style=\"margin:0;padding:0;background:#f5f5f5;font-family:Arial, Helvetica, sans-serif;\">\r\n\r\n<table width=\"100%\" cellpadding=\"0\" cellspacing=\"0\" style=\"background:#f5f5f5;padding:20px 0;\">\r\n  <tr>\r\n    <td align=\"center\">\r\n\r\n      <table width=\"700\" cellpadding=\"0\" cellspacing=\"0\" style=\"background:#ffffff;border:1px solid #ddd;\">\r\n\r\n        <!-- HEADER -->\r\n        <tr>\r\n          <td style=\"padding:15px 20px;border-bottom:2px solid #28a745;\">\r\n            <b style=\"font-size:14px;color:#333;\">\r\n              ANU Notification: PO Number : {{ doc.name }}\r\n            </b>\r\n          </td>\r\n        </tr>\r\n\r\n        <!-- MESSAGE -->\r\n        <tr>\r\n          <td style=\"padding:20px;font-size:13px;color:#333;\">\r\n            <p>Dear Sir/Madam,</p>\r\n            <p>\r\n              <b style=\"color:#28a745;\">\r\n                Purchase Order has been approved after final approval.\r\n              </b>\r\n            </p>\r\n            <p>\r\n              <b>PO Status:</b> {{ doc.workflow_state }}\r\n            </p>\r\n          </td>\r\n        </tr>\r\n\r\n        <!-- SUMMARY -->\r\n        <tr>\r\n          <td style=\"padding:10px 20px;\">\r\n            <table width=\"100%\" cellpadding=\"0\" cellspacing=\"0\">\r\n              <tr align=\"center\" style=\"font-size:12px;color:#555;\">\r\n                <td width=\"33%\">\r\n                  <b>Solution Name</b><br>\r\n                  Procurement and Inventory\r\n                </td>\r\n                <td width=\"33%\">\r\n                  <b>Transaction Date</b><br>\r\n                  {{ doc.transaction_date }}\r\n                </td>\r\n                <td width=\"33%\">\r\n                  <b>Entity Name</b><br>\r\n                  Purchase Order\r\n                </td>\r\n              </tr>\r\n            </table>\r\n          </td>\r\n        </tr>\r\n\r\n        <!-- PO DETAILS -->\r\n        <tr>\r\n          <td style=\"padding:20px;\">\r\n            <table width=\"100%\" cellpadding=\"6\" cellspacing=\"0\"\r\n                   style=\"border:1px solid #ccc;font-size:12px;color:#333;\">\r\n\r\n              <tr style=\"background:#f7f7f7;\">\r\n                <td colspan=\"2\"><b>Purchase Order Details</b></td>\r\n              </tr>\r\n\r\n              <tr>\r\n                <td width=\"50%\">\r\n                  <b>PO Number:</b> {{ doc.name }}\r\n                </td>\r\n                <td width=\"50%\">\r\n                  <b>Supplier:</b> {{ doc.supplier_name }}\r\n                </td>\r\n              </tr>\r\n\r\n              <tr>\r\n                <td>\r\n                  <b>PO Amount:</b> {{ doc.grand_total }}\r\n                </td>\r\n                <td>\r\n                  <b>Delivery Date:</b> {{ doc.schedule_date or \"NA\" }}\r\n                </td>\r\n              </tr>\r\n\r\n            </table>\r\n\r\n            <p style=\"margin-top:10px;font-size:12px;\">\r\n              You may proceed with further processing of this Purchase Order.\r\n            </p>\r\n          </td>\r\n        </tr>\r\n\r\n        <!-- FOOTER -->\r\n        <tr>\r\n          <td style=\"padding:15px 20px;border-top:1px solid #ddd;font-size:11px;color:#555;\">\r\n            <b>To Contact ANU Procurement</b><br>\r\n            Email: purchase@anu.edu.in\r\n          </td>\r\n        </tr>\r\n\r\n        <tr>\r\n          <td align=\"right\" style=\"padding:10px 20px;font-size:11px;color:#777;\">\r\n            Powered by <b>ANU</b>\r\n          </td>\r\n        </tr>\r\n\r\n      </table>\r\n\r\n    </td>\r\n  </tr>\r\n</table>\r\n\r\n</body>\r\n</html>\r\n",
+ "message_type": "HTML",
+ "modified": "2026-01-06 00:30:50.117756",
+ "modified_by": "Administrator",
+ "module": "synoris",
+ "name": "Final PO Approval Email",
+ "owner": "Administrator",
+ "recipients": [
+  {
+   "receiver_by_role": "Procurement"
+  },
+  {
+   "receiver_by_role": "PR Creator"
+  }
+ ],
+ "send_system_notification": 1,
+ "send_to_all_assignees": 0,
+ "sender": "Synoris",
+ "sender_email": "synoris.sales@gmail.com",
+ "subject": "ANU Notification: PO {{ doc.name }} Approved"
+}

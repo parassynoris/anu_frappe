@@ -1,0 +1,34 @@
+{
+ "attach_files": "",
+ "attach_print": 0,
+ "channel": "Email",
+ "condition": "doc.docstatus == 0 and doc.workflow_state not in [\"Approved\", \"Rejected\"]",
+ "creation": "2026-01-06 11:02:04.407226",
+ "date_changed": "creation",
+ "days_in_advance": 1,
+ "docstatus": 0,
+ "doctype": "Notification",
+ "document_type": "Material Request",
+ "enabled": 1,
+ "event": "Days After",
+ "idx": 0,
+ "is_standard": 1,
+ "message": "<p>\ud83d\udea8 <strong>Purchase Requisition Approval Delayed</strong></p>\n\n<p>PR <strong>{{ doc.name }}</strong> has been pending for approval for more than <strong>2 days</strong>.</p>\n\n<p><strong>Current Status:</strong> {{ doc.workflow_state }}<br />\n<strong>Created On:</strong> {{ doc.creation }}</p>\n\n<p>Please review and take necessary action.</p>\n",
+ "message_type": "HTML",
+ "modified": "2026-01-19 11:11:14.787434",
+ "modified_by": "Administrator",
+ "module": "synoris",
+ "name": "PR Approval Delay",
+ "owner": "Administrator",
+ "recipients": [
+  {
+   "receiver_by_document_field": "owner",
+   "receiver_by_role": "CFAO"
+  }
+ ],
+ "send_system_notification": 1,
+ "send_to_all_assignees": 1,
+ "sender": "Synoris",
+ "sender_email": "synoris.sales@gmail.com",
+ "subject": "Delayed Purchase Requisition Approval for {{doc.name}}"
+}

@@ -1,0 +1,178 @@
+[
+ {
+  "docstatus": 0,
+  "doctype": "Client Script",
+  "dt": "Material Request",
+  "enabled": 1,
+  "modified": "2026-02-03 16:46:29.621791",
+  "module": "synoris",
+  "name": "PR Doctype Hide Unwanted options",
+  "script": "frappe.ui.form.on('Material Request', {\r\n\tonload_post_render(frm) {\r\n\t\tfrappe.after_ajax(() => {\r\n\t\t\tfrm.page.remove_inner_button(\"Request for Quotation\", \"Create\");\r\n\t\t\tfrm.page.remove_inner_button(\"Sales Order\", \"Get Items From\");\r\n\t\t\tfrm.page.remove_inner_button(\"Bill of Materials\", \"Get Items From\");\r\n\t\t\tfrm.page.remove_inner_button(\"Product Bundle\", \"Get Items From\");\r\n\t\t});\r\n\t}\r\n});\r\n",
+  "view": "Form"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Client Script",
+  "dt": "Purchase Order",
+  "enabled": 1,
+  "modified": "2026-02-03 16:49:12.292699",
+  "module": "synoris",
+  "name": "PO unwanted Options",
+  "script": "frappe.ui.form.on('Purchase Order', {\n\tonload_post_render(frm) {\n\t\tfrappe.after_ajax(() => {\n\t\t\tfrm.page.remove_inner_button(\"Product Bundle\", \"Get Items From\");\n\t\t\tfrm.page.remove_inner_button(\"Purchase Receipt\", \"Create\");\n\t\t    frm.page.remove_inner_button(\"Purchase Invoice\", \"Create\");\n\t\t    frm.page.remove_inner_button(\"Payment\", \"Create\");\n\t\t    frm.page.remove_inner_button(\"Payment Request\", \"Create\");\n\t\t});\n\t}\n});",
+  "view": "Form"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Client Script",
+  "dt": "Supplier Quotation",
+  "enabled": 1,
+  "modified": "2026-02-03 17:30:57.479305",
+  "module": "synoris",
+  "name": "Supplier Quotation Unwanted Options",
+  "script": "frappe.ui.form.on('Supplier Quotation', {\n\tonload_post_render(frm) {\n\t\tfrappe.after_ajax(() => {\n\t\t    frm.page.remove_inner_button(\"Quotation\", \"Create\");\n\t\t});\n\t}\n})",
+  "view": "Form"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Client Script",
+  "dt": "Item",
+  "enabled": 0,
+  "modified": "2026-01-21 19:36:00.334037",
+  "module": "synoris",
+  "name": "Item quick entry",
+  "script": "function handle_item_type(frm, selected) {\r\n\r\n\tconst fields = [\"maintain_stock\", \"is_fixed_asset\", \"is_service\"];\r\n\r\n\tfields.forEach(field => {\r\n\t\tif (field !== selected) {\r\n\t\t\tfrm.set_value(field, 0);\r\n\t\t}\r\n\t});\r\n}\r\n\r\nfrappe.ui.form.on(\"Item\", {\r\n\r\n\tmaintain_stock(frm) {\r\n\t\tif (frm.doc.maintain_stock) {\r\n\t\t\thandle_item_type(frm, \"maintain_stock\");\r\n\t\t}\r\n\t},\r\n\r\n\tis_fixed_asset(frm) {\r\n\t\tif (frm.doc.is_fixed_asset) {\r\n\t\t\thandle_item_type(frm, \"is_fixed_asset\");\r\n\t\t}\r\n\t},\r\n\r\n\tis_service(frm) {\r\n\t\tif (frm.doc.is_service) {\r\n\t\t\thandle_item_type(frm, \"is_service\");\r\n\t\t}\r\n\t}\r\n});\r\n",
+  "view": "Form"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Client Script",
+  "dt": "Purchase Order",
+  "enabled": 1,
+  "modified": "2026-01-21 14:43:46.295764",
+  "module": "synoris",
+  "name": "item fetch for po",
+  "script": "frappe.ui.form.on(\"Purchase Order\", {\r\n\r\n    custom_procurement_requisition(frm) {\r\n\r\n        if (!frm.doc.custom_procurement_requisition) return;\r\n\r\n        frappe.call({\r\n            method: \"synoris.api.po_util.fetch_pr_items\",\r\n            args: {\r\n                pr: frm.doc.custom_procurement_requisition\r\n            },\r\n            callback(r) {\r\n\r\n                if (!r.message) return;\r\n\r\n                frm.clear_table(\"items\");\r\n\r\n                r.message.items.forEach(row => {\r\n                    let child = frm.add_child(\"items\");\r\n\r\n                    Object.assign(child, row);\r\n\r\n                    // ✅ FORCE CALCULATION\r\n                    frappe.model.set_value(\r\n                        child.doctype,\r\n                        child.name,\r\n                        \"amount\",\r\n                        flt(child.qty) * flt(child.rate)\r\n                    );\r\n                });\r\n\r\n                frm.refresh_field(\"items\");\r\n\r\n                // ✅ recalc totals\r\n                frm.trigger(\"calculate_taxes_and_totals\");\r\n            },\r\n            error() {\r\n                frm.set_value(\"custom_procurement_requisition\", \"\");\r\n                frm.clear_table(\"items\");\r\n                frm.refresh_field(\"items\");\r\n            }\r\n        });\r\n    }\r\n});\r\n",
+  "view": "Form"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Client Script",
+  "dt": "Purchase Order",
+  "enabled": 1,
+  "modified": "2026-01-20 12:06:14.760521",
+  "module": "synoris",
+  "name": "hide series in po",
+  "script": "frappe.ui.form.on('Purchase Order', {\r\n    onload_post_render(frm) {\r\n        frm.set_df_property('naming_series', 'hidden', 1);\r\n    },\r\n    refresh(frm) {\r\n        setTimeout(() => {\r\n            frm.set_df_property('naming_series', 'hidden', 1);\r\n        }, 200);\r\n    }\r\n});",
+  "view": "Form"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Client Script",
+  "dt": "Purchase Order",
+  "enabled": 1,
+  "modified": "2026-01-28 12:23:22.467438",
+  "module": "synoris",
+  "name": "Rejection reason on Purchase order",
+  "script": "frappe.ui.form.on('Purchase Order', {\r\n\tbefore_workflow_action(frm) {\r\n\t\tif (frm.selected_workflow_action !== \"Reject\") {\r\n\t\t\treturn;\r\n\t\t}\r\n\r\n\t\t// store action and stop default workflow\r\n\t\tconst action = frm.selected_workflow_action;\r\n\t\tfrm.selected_workflow_action = null;\r\n\r\n\t\tlet d = new frappe.ui.Dialog({\r\n\t\t\ttitle: \"Reason for Rejection\",\r\n\t\t\tfields: [\r\n\t\t\t\t{\r\n\t\t\t\t\tlabel: \"Reason\",\r\n\t\t\t\t\tfieldname: \"reason\",\r\n\t\t\t\t\tfieldtype: \"Small Text\",\r\n\t\t\t\t\treqd: 1\r\n\t\t\t\t}\r\n\t\t\t],\r\n\t\t\tprimary_action_label: \"Submit\",\r\n\t\t\tprimary_action(values) {\r\n\t\t\t\t// set rejection remark\r\n\t\t\t\tfrm.set_value(\"custom_rejection_remark\", values.reason);\r\n\r\n\t\t\t\td.hide();\r\n\r\n\t\t\t\t// IMPORTANT: save first\r\n\t\t\t\tfrm.save()\r\n\t\t\t\t\t.then(() => {\r\n\t\t\t\t\t\t// restore workflow action\r\n\t\t\t\t\t\tfrm.selected_workflow_action = action;\r\n\r\n\t\t\t\t\t\t// trigger workflow properly\r\n\t\t\t\t\t\tfrm.script_manager.trigger(\"workflow_action\");\r\n\t\t\t\t\t});\r\n\t\t\t}\r\n\t\t});\r\n\r\n\t\td.show();\r\n\t\treturn false; // stop default workflow execution\r\n\t}\r\n});\r\n",
+  "view": "Form"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Client Script",
+  "dt": "Supplier Quotation",
+  "enabled": 1,
+  "modified": "2026-01-28 12:23:13.506928",
+  "module": "synoris",
+  "name": "supplier quotation rejection remark",
+  "script": "frappe.ui.form.on('Supplier Quotation', {\r\n\tbefore_workflow_action(frm) {\r\n\t\tif (frm.selected_workflow_action !== \"Reject\") {\r\n\t\t\treturn;\r\n\t\t}\r\n\r\n\t\t// store action and stop default workflow\r\n\t\tconst action = frm.selected_workflow_action;\r\n\t\tfrm.selected_workflow_action = null;\r\n\r\n\t\tlet d = new frappe.ui.Dialog({\r\n\t\t\ttitle: \"Reason for Rejection\",\r\n\t\t\tfields: [\r\n\t\t\t\t{\r\n\t\t\t\t\tlabel: \"Reason\",\r\n\t\t\t\t\tfieldname: \"reason\",\r\n\t\t\t\t\tfieldtype: \"Small Text\",\r\n\t\t\t\t\treqd: 1\r\n\t\t\t\t}\r\n\t\t\t],\r\n\t\t\tprimary_action_label: \"Submit\",\r\n\t\t\tprimary_action(values) {\r\n\t\t\t\t// set rejection remark\r\n\t\t\t\tfrm.set_value(\"custom_rejection_remark\", values.reason);\r\n\r\n\t\t\t\td.hide();\r\n\r\n\t\t\t\t// IMPORTANT: save first\r\n\t\t\t\tfrm.save()\r\n\t\t\t\t\t.then(() => {\r\n\t\t\t\t\t\t// restore workflow action\r\n\t\t\t\t\t\tfrm.selected_workflow_action = action;\r\n\r\n\t\t\t\t\t\t// trigger workflow properly\r\n\t\t\t\t\t\tfrm.script_manager.trigger(\"workflow_action\");\r\n\t\t\t\t\t});\r\n\t\t\t}\r\n\t\t});\r\n\r\n\t\td.show();\r\n\t\treturn false; // stop default workflow execution\r\n\t}\r\n});\r\n",
+  "view": "Form"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Client Script",
+  "dt": "Material Request",
+  "enabled": 1,
+  "modified": "2026-01-28 12:23:02.805544",
+  "module": "synoris",
+  "name": "rejection reson",
+  "script": "frappe.ui.form.on('Material Request', {\r\n\tbefore_workflow_action(frm) {\r\n\t\tif (frm.selected_workflow_action !== \"Reject\") {\r\n\t\t\treturn;\r\n\t\t}\r\n\r\n\t\tconst action = frm.selected_workflow_action;\r\n\t\tfrm.selected_workflow_action = null;\r\n\r\n\t\tlet d = new frappe.ui.Dialog({\r\n\t\t\ttitle: \"Reason for Rejection\",\r\n\t\t\tfields: [\r\n\t\t\t\t{\r\n\t\t\t\t\tlabel: \"Reason\",\r\n\t\t\t\t\tfieldname: \"reason\",\r\n\t\t\t\t\tfieldtype: \"Small Text\",\r\n\t\t\t\t\treqd: 1\r\n\t\t\t\t}\r\n\t\t\t],\r\n\t\t\tprimary_action_label: \"Submit\",\r\n\t\t\tprimary_action(values) {\r\n\t\t\t\t// set remark\r\n\t\t\t\tfrm.set_value(\"custom_rejection_remark\", values.reason);\r\n\r\n\t\t\t\td.hide();\r\n\r\n\t\t\t\t// SAVE first\r\n\t\t\t\tfrm.save()\r\n\t\t\t\t\t.then(() => {\r\n\t\t\t\t\t\t// restore workflow action\r\n\t\t\t\t\t\tfrm.selected_workflow_action = action;\r\n\r\n\t\t\t\t\t\t// trigger workflow AFTER save\r\n\t\t\t\t\t\tfrm.script_manager.trigger(\"workflow_action\");\r\n\t\t\t\t\t});\r\n\t\t\t}\r\n\t\t});\r\n\r\n\t\td.show();\r\n\t\treturn false;\r\n\t}\r\n});\r\n",
+  "view": "Form"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Client Script",
+  "dt": "Material Request",
+  "enabled": 1,
+  "modified": "2026-01-23 14:14:18.823046",
+  "module": "synoris",
+  "name": "hide series in pr",
+  "script": "frappe.ui.form.on('Material Request', {\n\tonload_post_render(frm) {\n        frm.set_df_property('naming_series', 'hidden', 1);\n    },\n    refresh(frm) {\n        setTimeout(() => {\n            frm.set_df_property('naming_series', 'hidden', 1);\n        }, 200);\n    }\n})",
+  "view": "Form"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Client Script",
+  "dt": "Supplier",
+  "enabled": 1,
+  "modified": "2026-01-23 17:17:57.718291",
+  "module": "synoris",
+  "name": "hide series in supplier",
+  "script": "frappe.ui.form.on('Supplier', {\n\tonload_post_render(frm) {\n        frm.set_df_property('naming_series', 'hidden', 1);\n    },\n    refresh(frm) {\n        setTimeout(() => {\n            frm.set_df_property('naming_series', 'hidden', 1);\n        }, 200);\n    }\n})",
+  "view": "Form"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Client Script",
+  "dt": "Item",
+  "enabled": 1,
+  "modified": "2026-01-26 14:52:10.795056",
+  "module": "synoris",
+  "name": "Item Code",
+  "script": "frappe.ui.form.on(\"Item\", {\r\n    refresh(frm) {\r\n        frm.toggle_reqd(\"item_code\", false);\r\n    }\r\n});\r\n",
+  "view": "Form"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Client Script",
+  "dt": "Supplier Quotation",
+  "enabled": 1,
+  "modified": "2026-01-28 00:46:30.509589",
+  "module": "synoris",
+  "name": "supplier quotation hide series",
+  "script": "frappe.ui.form.on('Supplier Quotation', {\n\tonload_post_render(frm) {\n        frm.set_df_property('naming_series', 'hidden', 1);\n    },\n    refresh(frm) {\n        setTimeout(() => {\n            frm.set_df_property('naming_series', 'hidden', 1);\n        }, 200);\n    }\n})",
+  "view": "Form"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Client Script",
+  "dt": "Material Request",
+  "enabled": 1,
+  "modified": "2026-01-30 10:07:16.988582",
+  "module": "synoris",
+  "name": "Others Supplier Option",
+  "script": "frappe.ui.form.on('Material Request', {\r\n    refresh(frm) {\r\n        toggle_other_vendor(frm);\r\n    },\r\n\r\n    custom_preferred_vendor(frm) {\r\n        toggle_other_vendor(frm);\r\n    }\r\n});\r\n\r\nfunction toggle_other_vendor(frm) {\r\n    if (!frm.doc.custom_preferred_vendor) {\r\n        hide_other_vendor(frm);\r\n        return;\r\n    }\r\n\r\n    frappe.db.get_value(\r\n        'Supplier',\r\n        frm.doc.custom_preferred_vendor, // this is SUP-2026-00004\r\n        'supplier_name',\r\n        (r) => {\r\n            if (r && r.supplier_name === \"Others\") {\r\n                frm.set_df_property('custom_other_vendor', 'hidden', 0);\r\n                frm.set_df_property('custom_other_vendor', 'reqd', 1);\r\n            } else {\r\n                hide_other_vendor(frm);\r\n            }\r\n        }\r\n    );\r\n}\r\n\r\nfunction hide_other_vendor(frm) {\r\n    frm.set_df_property('custom_other_vendor', 'hidden', 1);\r\n    frm.set_value('custom_other_vendor', '');\r\n    frm.set_df_property('custom_other_vendor', 'reqd', 0);\r\n}\r\n",
+  "view": "Form"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Client Script",
+  "dt": "Material Request",
+  "enabled": 1,
+  "modified": "2026-01-30 09:36:48.965208",
+  "module": "synoris",
+  "name": "Others Option Validation",
+  "script": "frappe.ui.form.on('Material Request', {\r\n    validate(frm) {\r\n        if (\r\n            frm.doc.custom_preferred_vendor === \"Others\" &&\r\n            !frm.doc.custom_other_vendor\r\n        ) {\r\n            frappe.throw(\"Please enter Vendor Name for 'Others'.\");\r\n        }\r\n    }\r\n});\r\n",
+  "view": "Form"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Client Script",
+  "dt": "Delivery Note",
+  "enabled": 1,
+  "modified": "2026-02-02 14:57:29.629396",
+  "module": "synoris",
+  "name": "delivery note series hide",
+  "script": "frappe.ui.form.on('Delivery Note', {\n\tonload_post_render(frm) {\n        frm.set_df_property('naming_series', 'hidden', 1);\n    },\n    refresh(frm) {\n        setTimeout(() => {\n            frm.set_df_property('naming_series', 'hidden', 1);\n        }, 200);\n    }\n})",
+  "view": "Form"
+ }
+]

@@ -1,0 +1,42 @@
+<p>Dear Team,</p>
+
+<p>
+A <strong>Supplier Quotation</strong> has been added to the
+<strong>procurement Requisition {{ doc.custom_procurement_requisition }}</strong>,
+updating the <strong>Comparative Statement</strong>.
+</p>
+
+<p><strong>Quotation Details:</strong></p>
+<ul>
+  <li><strong>Quotation No:</strong> {{ doc.name }}</li>
+  <li><strong>Supplier:</strong> {{ doc.supplier }}</li>
+  <li><strong>Quotation Date:</strong> {{ doc.transaction_date }}</li>
+  <li><strong>Grand Total:</strong> {{ doc.grand_total }}</li>
+</ul>
+
+<p>
+You may review and compare the quotations using the links below:
+</p>
+
+<p>
+<a href="{{ frappe.utils.get_url() }}/app/material-request/{{ doc.custom_procurement_requisition }}"
+   style="background:#0f766e;color:#fff;
+          padding:8px 14px;
+          text-decoration:none;
+          border-radius:4px;">
+  View Procurement Requisition
+</a>
+&nbsp;
+<a href="{{ frappe.utils.get_url() }}/app/supplier-quotation/{{ doc.name }}"
+   style="background:#2563eb;color:#fff;
+          padding:8px 14px;
+          text-decoration:none;
+          border-radius:4px;">
+  View Quotation
+</a>
+</p>
+
+<p>
+Regards,<br>
+<strong>Procurement System</strong>
+</p>

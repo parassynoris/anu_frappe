@@ -1,0 +1,21 @@
+/* Hide dashboard chart and number card actions for non-administrators */
+body:not(.administrator-user) .widget .widget-head .dropdown,
+body:not(.administrator-user) .widget .widget-head .btn-xs,
+body:not(.administrator-user) .widget .widget-head .widget-control,
+body:not(.administrator-user) .number-card-container .dropdown,
+body:not(.administrator-user) .number-card-container .card-actions {
+	display: none !important;
+}
+
+/* Additional selectors for chart filter buttons */
+body:not(.administrator-user) .widget .widget-head .btn-filter,
+body:not(.administrator-user) .widget .widget-head button[data-action="filter"],
+body:not(.administrator-user) .widget .widget-head .filter-button {
+	display: none !important;
+}
+
+/* Hide chart menu buttons */
+body:not(.administrator-user) .widget .widget-head .btn-chart-menu,
+body:not(.administrator-user) .widget .widget-head .chart-menu {
+	display: none !important;
+}

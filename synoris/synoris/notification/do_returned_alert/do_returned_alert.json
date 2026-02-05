@@ -1,0 +1,38 @@
+{
+ "attach_files": "",
+ "attach_print": 0,
+ "channel": "Email",
+ "condition": "doc.docstatus == 1 and doc.is_return == 1\r\n",
+ "creation": "2026-01-01 13:36:01.294320",
+ "days_in_advance": 0,
+ "docstatus": 0,
+ "doctype": "Notification",
+ "document_type": "Delivery Note",
+ "enabled": 1,
+ "event": "Submit",
+ "idx": 0,
+ "is_standard": 1,
+ "message": "<p>Dear Team,</p>\r\n\r\n<p>\r\nThe <strong>Delivery Order (DO)</strong>\r\n<strong>{{ doc.name }}</strong> has been\r\n<strong>returned and recorded</strong>.\r\n</p>\r\n\r\n<p><strong>Return Details:</strong></p>\r\n<ul>\r\n  <li><strong>Customer:</strong> {{ doc.customer }}</li>\r\n  <li><strong>Posting Date:</strong> {{ doc.posting_date }}</li>\r\n  <li><strong>Return Against:</strong> {{ doc.return_against or \"Original DO\" }}</li>\r\n</ul>\r\n\r\n<p>\r\n<a href=\"{{ frappe.utils.get_url() }}/app/delivery-note/{{ doc.name }}\"\r\n   style=\"background:#dc2626;color:#fff;\r\n          padding:8px 14px;\r\n          text-decoration:none;\r\n          border-radius:4px;\">\r\n  View Returned DO\r\n</a>\r\n</p>\r\n\r\n<p>\r\nPlease review and take necessary corrective or inventory actions.\r\n</p>\r\n\r\n<p>\r\nRegards,<br>\r\n<strong>Procurement System</strong>\r\n</p>\r\n",
+ "message_type": "HTML",
+ "modified": "2026-01-01 13:36:01.294320",
+ "modified_by": "Administrator",
+ "module": "synoris",
+ "name": "DO Returned Alert",
+ "owner": "Administrator",
+ "recipients": [
+  {
+   "receiver_by_role": "Procurement"
+  },
+  {
+   "receiver_by_role": "Stores"
+  },
+  {
+   "receiver_by_role": "PR Creator"
+  }
+ ],
+ "send_system_notification": 1,
+ "send_to_all_assignees": 0,
+ "sender": "Synoris",
+ "sender_email": "synoris.sales@gmail.com",
+ "subject": "Delivery Order {{ doc.name }} Returned"
+}

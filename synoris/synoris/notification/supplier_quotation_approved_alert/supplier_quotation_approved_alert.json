@@ -1,0 +1,35 @@
+{
+ "attach_files": "",
+ "attach_print": 0,
+ "channel": "Email",
+ "condition": "doc.workflow_state == \"Approved\"\r\n",
+ "creation": "2026-01-01 12:05:07.993116",
+ "days_in_advance": 0,
+ "docstatus": 0,
+ "doctype": "Notification",
+ "document_type": "Supplier Quotation",
+ "enabled": 1,
+ "event": "Value Change",
+ "idx": 0,
+ "is_standard": 1,
+ "message": "<p>Dear Procurement Team,</p>\n\n<p>\nThe <strong>Supplier Quotation</strong>\n<strong>{{ doc.name }}</strong> has been\n<strong>approved</strong>.\n</p>\n\n<p><strong>Quotation Details:</strong></p>\n<ul>\n  <li><strong>Supplier:</strong> {{ doc.supplier }}</li>\n  <li><strong>Quotation Date:</strong> {{ doc.transaction_date }}</li>\n  <li><strong>Total Amount:</strong> {{ doc.grand_total }}</li>\n</ul>\n\n<p>\n<a href=\"{{ frappe.utils.get_url() }}/app/supplier-quotation/{{ doc.name }}\"\n   style=\"background:#2563eb;color:#fff;\n          padding:8px 14px;text-decoration:none;\n          border-radius:4px;\">\n  View Supplier Quotation\n</a>\n</p>\n\n<p>\nRegards,<br>\n<strong>Procurement System</strong>\n</p>\n",
+ "message_type": "HTML",
+ "modified": "2026-01-01 12:07:09.082811",
+ "modified_by": "Administrator",
+ "module": "synoris",
+ "name": "Supplier Quotation Approved Alert",
+ "owner": "Administrator",
+ "recipients": [
+  {
+   "receiver_by_document_field": "",
+   "receiver_by_role": "Procurement"
+  }
+ ],
+ "send_system_notification": 1,
+ "send_to_all_assignees": 0,
+ "sender": "Synoris",
+ "sender_email": "synoris.sales@gmail.com",
+ "set_property_after_alert": "",
+ "subject": "Supplier Quotation {{ doc.name }} Approved",
+ "value_changed": "workflow_state"
+}

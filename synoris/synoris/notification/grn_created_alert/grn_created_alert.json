@@ -1,0 +1,32 @@
+{
+ "attach_files": "",
+ "attach_print": 0,
+ "channel": "Email",
+ "condition": "doc.docstatus == 1\r\n",
+ "creation": "2026-01-06 11:02:04.549731",
+ "days_in_advance": 0,
+ "docstatus": 0,
+ "doctype": "Notification",
+ "document_type": "Goods Receive Note",
+ "enabled": 1,
+ "event": "Submit",
+ "idx": 0,
+ "is_standard": 1,
+ "message": "<p>Dear Procurement & Stores Team,</p>\n\n<p>\nThe <strong>Goods Receive Note (GRN)</strong>\n<strong>{{ doc.name }}</strong> has been\n<strong>successfully created and submitted</strong>.\n</p>\n\n<p><strong>GRN Details:</strong></p>\n<ul>\n  <li><strong>Supplier:</strong> {{ doc.supplier }}</li>\n  <li><strong>Posting Date:</strong> {{ doc.grn_date }}</li>\n  <li><strong>Purchase Order:</strong> {{ doc.purchase_order or \"N/A\" }}</li>\n  <li><strong>Total Accepted Quantity:</strong>{{doc.items| map(attribute=\"qty\")| sum}}</li>\n</ul>\n\n<p>\n<a href=\"{{ frappe.utils.get_url() }}/app/goods-receive-note/{{ doc.name }}\"\n   style=\"background:#16a34a;color:#fff;\n          padding:8px 14px;\n          text-decoration:none;\n          border-radius:4px;\">\n  View GRN\n</a>\n</p>\n\n<p>\nPlease proceed with inventory and procurement actions.\n</p>\n\n<p>\nRegards,<br>\n<strong>Procurement System</strong>\n</p>\n",
+ "message_type": "HTML",
+ "modified": "2026-01-27 14:56:17.584038",
+ "modified_by": "Administrator",
+ "module": "synoris",
+ "name": "GRN Created Alert",
+ "owner": "Administrator",
+ "recipients": [
+  {
+   "receiver_by_role": "Procurement"
+  }
+ ],
+ "send_system_notification": 1,
+ "send_to_all_assignees": 0,
+ "sender": "Synoris",
+ "sender_email": "synoris.sales@gmail.com",
+ "subject": "GRN {{ doc.name }} Created"
+}

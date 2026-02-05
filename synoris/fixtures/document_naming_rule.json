@@ -1,0 +1,107 @@
+[
+ {
+  "conditions": [],
+  "counter": 7,
+  "disabled": 0,
+  "docstatus": 0,
+  "doctype": "Document Naming Rule",
+  "document_type": "Material Request",
+  "modified": "2026-01-27 23:23:36.936039",
+  "name": "7rhppc4thl",
+  "prefix": "PR/.FY./.",
+  "prefix_digits": 6,
+  "priority": 0
+ },
+ {
+  "conditions": [],
+  "counter": 8,
+  "disabled": 0,
+  "docstatus": 0,
+  "doctype": "Document Naming Rule",
+  "document_type": "Purchase Order",
+  "modified": "2026-01-28 18:10:29.961869",
+  "name": "ho951sgv3j",
+  "prefix": "PO/.FY./.",
+  "prefix_digits": 4,
+  "priority": 0
+ },
+ {
+  "conditions": [],
+  "counter": 0,
+  "disabled": 0,
+  "docstatus": 0,
+  "doctype": "Document Naming Rule",
+  "document_type": "Delivery Note",
+  "modified": "2026-01-07 11:38:40.122875",
+  "name": "aedjqcqaat",
+  "prefix": "DO/.FY./.",
+  "prefix_digits": 4,
+  "priority": 0
+ },
+ {
+  "conditions": [
+   {
+    "condition": "=",
+    "field": "is_stock_item",
+    "parent": "l7dhgclsjh",
+    "parentfield": "conditions",
+    "parenttype": "Document Naming Rule",
+    "value": "1"
+   }
+  ],
+  "counter": 3,
+  "disabled": 1,
+  "docstatus": 0,
+  "doctype": "Document Naming Rule",
+  "document_type": "Item",
+  "modified": "2026-01-27 19:02:16.431433",
+  "name": "l7dhgclsjh",
+  "prefix": "INV/.",
+  "prefix_digits": 6,
+  "priority": 0
+ },
+ {
+  "conditions": [
+   {
+    "condition": "=",
+    "field": "is_fixed_asset",
+    "parent": "m84tvromd5",
+    "parentfield": "conditions",
+    "parenttype": "Document Naming Rule",
+    "value": "1"
+   }
+  ],
+  "counter": 0,
+  "disabled": 1,
+  "docstatus": 0,
+  "doctype": "Document Naming Rule",
+  "document_type": "Item",
+  "modified": "2026-01-27 19:02:19.939601",
+  "name": "m84tvromd5",
+  "prefix": " FA/.",
+  "prefix_digits": 6,
+  "priority": 0
+ },
+ {
+  "conditions": [
+   {
+    "condition": "=",
+    "field": "custom_is_service",
+    "parent": "n2tak08gtn",
+    "parentfield": "conditions",
+    "parenttype": "Document Naming Rule",
+    "value": "1"
+   }
+  ],
+  "counter": 1,
+  "disabled": 1,
+  "docstatus": 0,
+  "doctype": "Document Naming Rule",
+  "document_type": "Item",
+  "modified": "2026-01-27 19:02:13.024131",
+  "name": "n2tak08gtn",
+  "prefix": " SR/.",
+  "prefix_digits": 6,
+  "priority": 0
+ }
+]
